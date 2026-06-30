@@ -1,0 +1,118 @@
+PMID- 39773574
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251003
+LR  - 20251005
+IS  - 1572-0241 (Electronic)
+IS  - 0002-9270 (Print)
+IS  - 0002-9270 (Linking)
+VI  - 120
+IP  - 10
+DP  - 2025 Oct 1
+TI  - Obesity Is Independently Associated With Increased Risk of Fecal Incontinence and 
+      Altered Rectal Sensitivity.
+PG  - 2373-2381
+LID - 10.14309/ajg.0000000000003308 [doi]
+AB  - INTRODUCTION: Hindgut symptoms are poorly understood complications of obesity. 
+      The impact of obesity on fecal incontinence (FI) and anorectal physiology remains 
+      unclear, with inconsistent results in prior studies. We aimed to evaluate the 
+      relationship between obesity and FI, and the physiological changes in anorectal 
+      function. METHODS: This was a retrospective cohort study of consecutive adults 
+      who underwent high-resolution anorectal manometry (HRAM) at a tertiary center for 
+      anorectal symptoms. Demographics, clinical history, surgical/obstetric history, 
+      medications, and HRAM findings were reviewed. Patients were classified as 
+      nonobese (body mass index [BMI] <25 kg/m 2 ), overweight (BMI 25-29.9 kg/m 2 ), 
+      class I obesity (30-34.9 kg/m 2 ), and class II + III obesity (>35 kg/m 2 ). The 
+      Fisher exact/Student t test for univariate analyses and logistic/general linear 
+      regression for multivariable analyses were performed. RESULTS: A total of 552 
+      adults were included. The mean BMI was higher among patients with FI (27.5 vs 
+      25.9 kg/m 2 , P = 0.013). Compared with the nonobese group, FI was more prevalent 
+      in class II + III obesity (31.7% vs 13.2%, P = 0.0024), but not class I obesity 
+      or overweight groups. On multivariable analysis controlling for potential 
+      confounders, class II + III obesity (adjusted odds ratio 2.89, 95% confidence 
+      interval 1.28-6.50, P = 0.02) remained an independent risk factor of FI. Among 
+      patients with FI, both BMI (β-coefficient 1.09, P = 0.016) and class II + III 
+      obesity (β-coefficient 18.9, P = 0.027) independently predicted increased first 
+      rectal sensation volume on HRAM on multivariable regression. DISCUSSION: Classes 
+      II + III obesity was an independent risk factor of FI. Among patients with FI, 
+      increasing BMI and class II + III obesity were associated with altered rectal 
+      sensitivity. Anorectal function testing should be considered to help guide 
+      management of FI among patients with obesity.
+CI  - Copyright © 2025 by The American College of Gastroenterology.
+FAU - Lodhia, Nayna A
+AU  - Lodhia NA
+AUID- ORCID: 0000-0003-2095-228
+AD  - Division of Gastroenterology, Hepatology and Endoscopy, Brigham and Women's 
+      Hospital, Boston, Massachusetts, USA.
+AD  - Harvard Medical School, Boston, Massachusetts, USA.
+FAU - Hiramoto, Brent
+AU  - Hiramoto B
+AUID- ORCID: 0009-0009-6669-0685
+AD  - Division of Gastroenterology, Hepatology and Endoscopy, Brigham and Women's 
+      Hospital, Boston, Massachusetts, USA.
+AD  - Harvard Medical School, Boston, Massachusetts, USA.
+FAU - Horton, Laura
+AU  - Horton L
+AUID- ORCID: 0000-0002-7098-3650
+AD  - Harvard Medical School, Boston, Massachusetts, USA.
+AD  - Department of Medicine, Brigham and Women's Hospital, Boston, Massachusetts, USA 
+      .
+FAU - Goldin, Alison H
+AU  - Goldin AH
+AD  - Division of Gastroenterology, Hepatology and Endoscopy, Brigham and Women's 
+      Hospital, Boston, Massachusetts, USA.
+AD  - Harvard Medical School, Boston, Massachusetts, USA.
+FAU - Chan, Walter W
+AU  - Chan WW
+AUID- ORCID: 0000-0002-1709-8230
+AD  - Division of Gastroenterology, Hepatology and Endoscopy, Brigham and Women's 
+      Hospital, Boston, Massachusetts, USA.
+AD  - Harvard Medical School, Boston, Massachusetts, USA.
+LA  - eng
+GR  - T32 DK135449/DK/NIDDK NIH HHS/United States
+GR  - T32DK135449/DK/NIDDK NIH HHS/United States
+GR  - T32DK135449/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+DEP - 20250108
+PL  - United States
+TA  - Am J Gastroenterol
+JT  - The American journal of gastroenterology
+JID - 0421030
+SB  - IM
+MH  - Humans
+MH  - *Fecal Incontinence/physiopathology/etiology/epidemiology
+MH  - Female
+MH  - *Obesity/complications/physiopathology/epidemiology
+MH  - Retrospective Studies
+MH  - Male
+MH  - Middle Aged
+MH  - Manometry
+MH  - Body Mass Index
+MH  - *Rectum/physiopathology
+MH  - Adult
+MH  - *Anal Canal/physiopathology
+MH  - Risk Factors
+MH  - Aged
+PMC - PMC12234804
+MID - NIHMS2046351
+OTO - NOTNLM
+OT  - anorectal manometry
+OT  - fecal incontinence
+OT  - obesity
+OT  - rectal hyposensitivity
+OT  - rectal sensation
+EDAT- 2025/01/08 18:21
+MHDA- 2025/10/03 18:28
+PMCR- 2026/01/08
+CRDT- 2025/01/08 15:22
+PHST- 2024/09/03 00:00 [received]
+PHST- 2024/12/23 00:00 [accepted]
+PHST- 2026/01/08 00:00 [pmc-release]
+PHST- 2025/10/03 18:28 [medline]
+PHST- 2025/01/08 18:21 [pubmed]
+PHST- 2025/01/08 15:22 [entrez]
+AID - 00000434-990000000-01536 [pii]
+AID - 10.14309/ajg.0000000000003308 [doi]
+PST - ppublish
+SO  - Am J Gastroenterol. 2025 Oct 1;120(10):2373-2381. doi: 
+      10.14309/ajg.0000000000003308. Epub 2025 Jan 8.

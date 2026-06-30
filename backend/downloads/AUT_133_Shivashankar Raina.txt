@@ -1,0 +1,587 @@
+PMID- 41067312
+OWN - NLM
+STAT- Publisher
+LR  - 20251012
+IS  - 2213-3763 (Electronic)
+IS  - 0019-4832 (Linking)
+DP  - 2025 Oct 9
+TI  - Cardiovascular risk profile among industrial workers in North India: A 
+      cross-sectional study.
+LID - S0019-4832(25)00178-6 [pii]
+LID - 10.1016/j.ihj.2025.10.001 [doi]
+AB  - BACKGROUND: Cardiovascular diseases (CVDs) in industrial workers are a 
+      significant but overlooked public health problem, and present study was planned 
+      to assess the prevalence of risk factors related to CVDs in industrial workers, 
+      so that active interventions can be undertaken to decrease disease burden. 
+      METHODOLOGY: This cross-sectional, field-based survey was conducted among 
+      industrial workers in Ludhiana, following approval from the Institutional Ethics 
+      Committee. Random sampling of industries from the two industrial clusters was 
+      conducted, involving the collection of data on demography, migration status, 
+      anthropometric measurements, and cardiovascular risk factors by a trained task 
+      force. Quantitative data were described in terms of frequencies, range, and 
+      mean ± SD, whereas categorical data were compared by Chi square (χ2) test. A 
+      probability value less than 0.05 was considered statistically significant. 
+      RESULTS: Mean age of the industrial workers (n = 15527) was 34.95 ± 10.96 years, 
+      and 72 % of the workforce were from outside Punjab. On screening, 22 % (n = 3395) 
+      of the study population were hypertensive, and 4.1 % (n = 644) were diabetic 
+      (DM). Out of the hypertensives, 15 % (n = 503) were previously known to have 
+      hypertension (HT), whereas 85 % (n = 2892) were newly diagnosed during the study. 
+      Among previously known HT, 56 % had uncontrolled HT, and 45 % had uncontrolled 
+      diabetic status. Alcohol intake, chewing tobacco and smoking were the most common 
+      behavioral risk factors, whereas HT and DM were the most common Cardiovascular 
+      disease-related risk factors in the study population. Prevalence of HT and DM was 
+      found to be higher in native industrial workers as compared to the migrant 
+      workers. Age ≥30 years, male gender, substance abuse (alcohol and smoking) and 
+      increased BMI were significantly associated with HT and DM. CONCLUSIONS: 
+      Screening of the industrial workforce for cardiovascular risk factors is 
+      imperative to decrease the risk of CVDs, and it requires a multifaceted approach 
+      that combines workplace interventions, policy changes, and individual-level 
+      support.
+CI  - Copyright © 2025. Published by Elsevier, a division of RELX India, Pvt. Ltd.
+FAU - Mohan, Bishav
+AU  - Mohan B
+FAU - Batta, Akash
+AU  - Batta A
+FAU - Sharma, Sarit
+AU  - Sharma S
+FAU - Satija, Tarun
+AU  - Satija T
+FAU - Arora, Geeti Puri
+AU  - Arora GP
+FAU - Ramanathan, Sarvotham
+AU  - Ramanathan S
+FAU - Singhania, Anusha
+AU  - Singhania A
+FAU - Sharma, Sumeet
+AU  - Sharma S
+FAU - Kishore, Navneet
+AU  - Kishore N
+FAU - Soni, R K
+AU  - Soni RK
+FAU - Singal, Gautam
+AU  - Singal G
+FAU - Gupta, Anshuman
+AU  - Gupta A
+FAU - Tandon, Rohit
+AU  - Tandon R
+FAU - Goyal, Abhishek
+AU  - Goyal A
+FAU - Chhabra, Shibba Takkar
+AU  - Chhabra ST
+FAU - Aslam, Naved
+AU  - Aslam N
+FAU - Shivashankar, Roopa
+AU  - Shivashankar R
+FAU - Singh, Kavita
+AU  - Singh K
+FAU - Sharma, Meenkashi
+AU  - Sharma M
+FAU - Wander, Gurpreet Singh
+AU  - Wander GS
+LA  - eng
+PT  - Journal Article
+DEP - 20251009
+PL  - India
+TA  - Indian Heart J
+JT  - Indian heart journal
+JID - 0374675
+SB  - IM
+OTO - NOTNLM
+OT  - Cardiovascular disease
+OT  - Diabetes
+OT  - Hypertension
+OT  - Industrial worker
+OT  - Migration
+COIS- Declaration of competing interest We all have no conflict of interest.
+EDAT- 2025/10/10 00:30
+MHDA- 2025/10/10 00:30
+CRDT- 2025/10/09 19:32
+PHST- 2025/08/19 00:00 [received]
+PHST- 2025/10/02 00:00 [revised]
+PHST- 2025/10/07 00:00 [accepted]
+PHST- 2025/10/10 00:30 [pubmed]
+PHST- 2025/10/10 00:30 [medline]
+PHST- 2025/10/09 19:32 [entrez]
+AID - S0019-4832(25)00178-6 [pii]
+AID - 10.1016/j.ihj.2025.10.001 [doi]
+PST - aheadofprint
+SO  - Indian Heart J. 2025 Oct 9:S0019-4832(25)00178-6. doi: 10.1016/j.ihj.2025.10.001.
+
+PMID- 41314840
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251128
+LR  - 20251203
+IS  - 2044-6055 (Electronic)
+IS  - 2044-6055 (Linking)
+VI  - 15
+IP  - 11
+DP  - 2025 Nov 28
+TI  - Scaling India Hypertension Control Initiative strategies to 15 states-treatment 
+      outcomes and risk factors for uncontrolled blood pressure, India: a cohort study, 
+      2018-2021.
+PG  - e106372
+LID - 10.1136/bmjopen-2025-106372 [doi]
+LID - e106372
+AB  - OBJECTIVES: To estimate the treatment outcomes among individuals treated for 
+      hypertension in the public sector in 89 districts across 15 states in India and 
+      to identify the risk factors for uncontrolled blood pressure (BP). DESIGN: An 
+      analysis of a cohort of people with hypertension from 2018 to 2022 from public 
+      sector health facilities. SETTING: All India Hypertension Control Initiative 
+      (IHCI) implementing districts using digital information systems across 15 states 
+      of India, namely Andhra Pradesh, Bihar, Goa, Gujarat, Jharkhand, Karnataka, 
+      Maharashtra, Nagaland, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Uttar 
+      Pradesh and West Bengal. PARTICIPANTS: Individuals aged 30 years or older, who 
+      were diagnosed with hypertension or on medication at the time of registration 
+      between 1 January 2018 and 31 December 2021 were included in the study. OUTCOME 
+      MEASURES: Treatment outcomes were controlled BP, uncontrolled BP and missed 
+      visits in the reporting quarter (1 January 2022-31 March 2022). We analysed the 
+      risk factors for uncontrolled BP. RESULTS: Out of 1, 235, 453 hypertensive 
+      individuals enrolled in the IHCI project across 15 states, 1, 046, 512 remained 
+      under care, with 44% BP control. The control varied from 26% to 57% in various 
+      types of facilities. The states of Maharashtra, Punjab and Rajasthan had above 
+      50% control, while Nagaland, Jharkhand and Bihar had below 25%. BP control 
+      declined from 68% when defined using a single recent reading to 52% when defined 
+      using the two-visit readings. Younger individuals (<45 years) (adjusted risk 
+      ratio, aRR2=1.05, 95% CI 1.03 to 1.06), males (aRR2=1.08, 95% CI 1.07 to 1.09), 
+      diabetics (aRR2=1.11, 95% CI 1.11 to 1.12) and those in higher-level facilities 
+      had a greater risk of uncontrolled BP. CONCLUSIONS: We documented the 
+      implementation of IHCI strategies at scale and measured treatment outcomes in a 
+      large cohort. Overall, BP control improved with variations across states. We need 
+      focused strategies to improve control in higher-level facilities, among males and 
+      people with diabetes. Using two BP readings may support consistent treatment 
+      adherence.
+CI  - © World Health Organization 2025. Licensee BMJ.
+FAU - Kaur, Prabhdeep
+AU  - Kaur P
+AD  - Isaac Centre for Public Health, Indian Institute of Science, Bengaluru, 
+      Karnataka, India.
+FAU - Kriina, Mosoniro
+AU  - Kriina M
+AD  - ICMR - National Institute of Epidemiology, Chennai, Tamil Nadu, India.
+FAU - Ganeshkumar, Parasuraman
+AU  - Ganeshkumar P
+AUID- ORCID: 0000-0001-7466-7965
+AD  - ICMR - National Institute of Epidemiology, Chennai, Tamil Nadu, India 
+      ganeshkumardr@gmail.com.
+FAU - Kunwar, Abhishek
+AU  - Kunwar A
+AD  - World Health Organisation Country Office for India, New Delhi, Delhi, India.
+FAU - Sharma, Meenakshi
+AU  - Sharma M
+AD  - Indian Council of Medical Research, New Delhi, Delhi, India.
+FAU - Shivashankar, Roopa
+AU  - Shivashankar R
+AD  - Indian Council of Medical Research, New Delhi, Delhi, India.
+CN  - India Hypertension Control Initiative Collaboration
+FAU - Bhargava, Balram
+AU  - Bhargava B
+AD  - Indian Council of Medical Research, New Delhi, Delhi, India.
+LA  - eng
+PT  - Journal Article
+DEP - 20251128
+PL  - England
+TA  - BMJ Open
+JT  - BMJ open
+JID - 101552874
+RN  - 0 (Antihypertensive Agents)
+SB  - IM
+MH  - Humans
+MH  - *Hypertension/epidemiology/drug therapy
+MH  - India/epidemiology
+MH  - Male
+MH  - Female
+MH  - Middle Aged
+MH  - Risk Factors
+MH  - Adult
+MH  - *Antihypertensive Agents/therapeutic use
+MH  - Treatment Outcome
+MH  - Cohort Studies
+MH  - Aged
+MH  - Blood Pressure
+PMC - PMC12666080
+OTO - NOTNLM
+OT  - Cardiovascular Disease
+OT  - Epidemiology
+OT  - Health policy
+OT  - Hypertension
+COIS- Competing interests: The funder did not influence the results/outcomes of the 
+      study despite author affiliations with the funder. All other authors have no 
+      competing interest to declare.
+FIR - Kadia, Abhinav
+IR  - Kadia A
+FIR - Devanga, Akshita
+IR  - Devanga A
+FIR - Sharma, Alka
+IR  - Sharma A
+FIR - Wankhede, Amol
+IR  - Wankhede A
+FIR - Pathni, Anupam K
+IR  - Pathni AK
+FIR - Ao, Aonungdok Tushi
+IR  - Ao AT
+FIR - Vashishtha, Arun
+IR  - Vashishtha A
+FIR - Gupta, Ashu
+IR  - Gupta A
+FIR - Azarudeen, M J
+IR  - Azarudeen MJ
+FIR - Das, Bidisha
+IR  - Das B
+FIR - Joshi, Chakshu
+IR  - Joshi C
+FIR - Prasadini, Geetha
+IR  - Prasadini G
+FIR - Sambandam, Gopinath T
+IR  - Sambandam GT
+FIR - Jagadeesan, M
+IR  - Jagadeesan M
+FIR - Hayat, Javed
+IR  - Hayat J
+FIR - Raikar, Khedar N
+IR  - Raikar KN
+FIR - Sarode, Lalit
+IR  - Sarode L
+FIR - Pathak, Lalit R
+IR  - Pathak LR
+FIR - Sisodia, Lalita
+IR  - Sisodia L
+FIR - Raimule, Madhur
+IR  - Raimule M
+FIR - Kumar, Navneet
+IR  - Kumar N
+FIR - Shah, Nitesh
+IR  - Shah N
+FIR - Jogewar, Padmaja
+IR  - Jogewar P
+FIR - Gupta, Piyush Kumar
+IR  - Gupta PK
+FIR - Pragya, Pragati
+IR  - Pragya P
+FIR - Chittimella, Raghavendra Patel
+IR  - Chittimella RP
+FIR - Rangaswamy, H V
+IR  - Rangaswamy HV
+FIR - Lhamu, Rinzing
+IR  - Lhamu R
+FIR - Bitragunta, Sailaja
+IR  - Bitragunta S
+FIR - Parashar, Saket
+IR  - Parashar S
+FIR - Bangar, Sampada D
+IR  - Bangar SD
+FIR - Gill, Sandeep S
+IR  - Gill SS
+FIR - Pradhan, Sangeetha
+IR  - Pradhan S
+FIR - Hazare, Sarita
+IR  - Hazare S
+FIR - Das, Shubhabrata
+IR  - Das S
+FIR - Bandari, Subashish
+IR  - Bandari S
+FIR - Dutta, Subhranshu
+IR  - Dutta S
+FIR - Khedkar, Suhas N
+IR  - Khedkar SN
+FIR - Sahoo, Swagata
+IR  - Sahoo S
+FIR - Chavan, Tejpalsinh
+IR  - Chavan T
+FIR - Venkatasamy, Vettrichelvan
+IR  - Venkatasamy V
+FIR - Bharadwaj, Vishwajit
+IR  - Bharadwaj V
+FIR - Bhatkar, Yuga
+IR  - Bhatkar Y
+EDAT- 2025/11/29 02:21
+MHDA- 2025/11/29 02:22
+PMCR- 2025/11/28
+CRDT- 2025/11/28 21:43
+PHST- 2025/11/29 02:22 [medline]
+PHST- 2025/11/29 02:21 [pubmed]
+PHST- 2025/11/28 21:43 [entrez]
+PHST- 2025/11/28 00:00 [pmc-release]
+AID - bmjopen-2025-106372 [pii]
+AID - 10.1136/bmjopen-2025-106372 [doi]
+PST - epublish
+SO  - BMJ Open. 2025 Nov 28;15(11):e106372. doi: 10.1136/bmjopen-2025-106372.
+
+PMID- 41146104
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251028
+LR  - 20251030
+IS  - 1471-2458 (Electronic)
+IS  - 1471-2458 (Linking)
+VI  - 25
+IP  - 1
+DP  - 2025 Oct 27
+TI  - Changing patterns in health-seeking behaviour and prescription practices for 
+      treatment of hypertension in nine districts - insights from India Hypertension 
+      Control Initiative, 2018-19 and 2023-24.
+PG  - 3621
+LID - 10.1186/s12889-025-24898-0 [doi]
+LID - 3621
+AB  - The India Hypertension Control Initiative (IHCI) aimed to strengthen public 
+      sector primary care for hypertension treatment and control. Our study describes 
+      changes in health-seeking behaviour, prescription practices, and key predictors 
+      influencing treatment adoption in the public sector using data from IHCI repeat 
+      cross-sectional surveys. We conducted baseline (2018-19) and follow-up (2023-24) 
+      surveys in nine districts across five Phase I states in India - two districts 
+      each from Punjab, Madhya Pradesh, Telangana, and Kerala, and one from 
+      Maharashtra. We conducted the survey among 3,900 adults (18-69 years) per 
+      district at two time points. We computed frequencies and proportions for 
+      socio-demographic variables, healthcare utilisation, blood pressure (BP) control, 
+      drug availability, medication costs, and prescription practices. We used a 
+      log-binomial model to estimate unadjusted and adjusted prevalence ratios (PRs, 
+      APRs) with 95% confidence intervals for factors influencing care-seeking for 
+      hypertension in government facilities. Among 2,873 baseline and 3,276 follow-up 
+      respondents, the proportion seeking treatment at government facilities increased 
+      from 20% to 32%. Individuals on treatment were 1.5 times more likely to use 
+      government facilities in 2023-24 than in 2018-19 (aPR 1.54, 95% CI: 1.4-1.7). BP 
+      control improved in government (37% to 48%) and non-government (35% to 47%) 
+      facilities. Drug availability (always available) in government facilities rose 
+      from 72% (425/588) to 81% (844/1041), with Amlodipine 5 mg remaining the most 
+      prescribed drug (18%). The proportion of individuals paying for medications 
+      dropped from 47% to 9%. There was increased public sector use, improved BP 
+      control, enhanced drug availability, and reduced costs, possibly due to IHCI 
+      interventions. We recommend using representative surveys for NCD surveillance to 
+      monitor healthcare utilisation patterns and assess the impact of interventions on 
+      hypertension outcomes. KeywordsBlood Pressure; Hypertension; Public Sector; 
+      Primary Health Care; Drug Prescriptions; Patient Acceptance of Health Care; 
+      India.
+CI  - © 2025. The Author(s).
+FAU - Kaur, Prabhdeep
+AU  - Kaur P
+AUID- ORCID: 0000-0002-2605-3739
+AD  - Indian Institute of Science (IISc), Bangalore, India.
+FAU - Sailesh, Kalyani
+AU  - Sailesh K
+AUID- ORCID: 0009-0002-8066-8723
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Krishna, Navaneeth S
+AU  - Krishna NS
+AUID- ORCID: 0009-0008-7142-2223
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Kriina, Mosoniro
+AU  - Kriina M
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Venkatesan, Santhiya
+AU  - Venkatesan S
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Krishnan, Lakshmi
+AU  - Krishnan L
+AD  - Indian Institute of Science (IISc), Bangalore, India.
+FAU - Kalva, Jayashree
+AU  - Kalva J
+AUID- ORCID: 0009-0006-4379-7357
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Rajagopalan, Maanasa
+AU  - Rajagopalan M
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Chandrasekharan, Prajitha Kannamkottapilly
+AU  - Chandrasekharan PK
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Venkatasamy, Vettrichelvan
+AU  - Venkatasamy V
+AUID- ORCID: 0000-0001-5142-9673
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Sait, Sonie
+AU  - Sait S
+AUID- ORCID: 0009-0005-1256-9418
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Somasundaram, Jayashree
+AU  - Somasundaram J
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - A, Sugavathy
+AU  - A S
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Bitragunta, Sailaja
+AU  - Bitragunta S
+AD  - ICMR-National Institute of Epidemiology, Chennai, India.
+FAU - Sharma, Meenakshi
+AU  - Sharma M
+AD  - Division of Noncommunicable Diseases, Indian Council of Medical Research, New 
+      Delhi, India.
+FAU - Shivashankar, Roopa
+AU  - Shivashankar R
+AUID- ORCID: 0000-0002-4361-9423
+AD  - Division of Noncommunicable Diseases, Indian Council of Medical Research, New 
+      Delhi, India.
+FAU - Pragya, Pragati
+AU  - Pragya P
+AD  - Division of Noncommunicable Diseases, Indian Council of Medical Research, New 
+      Delhi, India.
+FAU - Bangar, Sampada D
+AU  - Bangar SD
+AD  - Division of Epidemiology and Biostatistics, ICMR-National AIDS Research 
+      Institute, Pune, India.
+FAU - Chakma, Tapas
+AU  - Chakma T
+AD  - Division of Noncommunicable diseases, ICMR-National Institute of Research in 
+      Tribal Health, Jabalpur, India.
+FAU - Kunwar, Abhishek
+AU  - Kunwar A
+AD  - Department of Noncommunicable Diseases, WHO Country Office for India, New Delhi, 
+      India.
+FAU - Wankhede, Amol
+AU  - Wankhede A
+AD  - IHCI project, WHO Country Office for India, New Delhi, India.
+FAU - Bharadwaj, Rupali
+AU  - Bharadwaj R
+AD  - IHCI Project, District NCD Cell, Chhindwara, Madhya Pradesh, WHO, India.
+FAU - Bharadwaj, Vishwajit
+AU  - Bharadwaj V
+AD  - IHCI Project, District NCD Cell, Wardha, Maharashtra, WHO, India.
+FAU - Reddy T, Sravan Kumar
+AU  - Reddy T SK
+AD  - IHCI Project, State NCD Cell, Hyderabad, Telangana, WHO, India.
+FAU - Kishore, Navneet
+AU  - Kishore N
+AD  - State NCD Cell, Punjab, Chandigarh, WHO, India.
+FAU - Das, Bidisha
+AU  - Das B
+AD  - IHCI Project, District NCD Cell, Bhatinda, Punjab, WHO, India.
+FAU - Puthussery, Yannick
+AU  - Puthussery Y
+AD  - IHCI Project, District NCD Cell, Thrissur, Kerala, WHO, India.
+FAU - Chandran, Deenadayalan
+AU  - Chandran D
+AD  - IHCI Project, District NCD Cell, Kannur, Kerala, WHO, India.
+FAU - A, Branch Immanuel
+AU  - A BI
+AD  - IHCI Project, District NCD Cell, Thiruvananthapuram, Kerala, WHO, India.
+FAU - Gill, Sandeep S
+AU  - Gill SS
+AD  - State NCD Cell, Department of Health and Family Welfare, Government of Punjab, 
+      Chandigarh, India.
+FAU - Gupta, Ashu
+AU  - Gupta A
+AD  - State NCD Cell, Department of Health and Family Welfare, Government of Punjab, 
+      Chandigarh, India.
+FAU - Gopal, Bipin
+AU  - Gopal B
+AD  - State NCD Cell, Directorate of Health Services, Government of Kerala, 
+      Thiruvananthapuram, India.
+FAU - Kodirekkala, Ramakrishna
+AU  - Kodirekkala R
+AD  - Department of Health and Family Welfare Commissioner, Government of Telangana, 
+      Hyderabad, India.
+FAU - Reddy M, Jagannath
+AU  - Reddy M J
+AD  - Department of Health and Family Welfare Commissioner, Government of Telangana, 
+      Hyderabad, India.
+FAU - Hazare, Sarita
+AU  - Hazare S
+AD  - State NCD Cell, Directorate of Health Services, Government of Maharashtra, 
+      Mumbai, India.
+FAU - Neelkanth, Namita
+AU  - Neelkanth N
+AD  - State NCD Cell, Directorate of Health Services, Ministry of Health and Family 
+      Welfare, Government of Madhya Pradesh, Bhopal, India.
+FAU - Grover, Gagandeep Singh
+AU  - Grover GS
+AD  - State NCD Cell, Department of Health and Family Welfare, Government of Punjab, 
+      Chandigarh, India.
+FAU - Pathni, Anupam Khungar
+AU  - Pathni AK
+AUID- ORCID: 0000-0001-7582-0861
+AD  - , IHCI project, Resolve to Save Lives, New Delhi, India.
+FAU - Ganeshkumar, Parasuraman
+AU  - Ganeshkumar P
+AUID- ORCID: 0000-0001-7466-7965
+AD  - ICMR-National Institute of Epidemiology, Chennai, India. ganeshkumardr@gmail.com.
+LA  - eng
+PT  - Journal Article
+DEP - 20251027
+PL  - England
+TA  - BMC Public Health
+JT  - BMC public health
+JID - 100968562
+RN  - 0 (Antihypertensive Agents)
+SB  - IM
+MH  - Humans
+MH  - India
+MH  - *Hypertension/drug therapy
+MH  - Adult
+MH  - Middle Aged
+MH  - Male
+MH  - Female
+MH  - Cross-Sectional Studies
+MH  - Aged
+MH  - *Patient Acceptance of Health Care/statistics & numerical data
+MH  - *Antihypertensive Agents/therapeutic use
+MH  - Adolescent
+MH  - Young Adult
+MH  - Surveys and Questionnaires
+PMC - PMC12560275
+COIS- Declarations. Ethics approval and consent to participate: The study was approved 
+      by the Institutional Human Ethics Committee of ICMR National Institute of 
+      Epidemiology, Chennai (NIE/IHEC/201709-02). We obtained written informed consent 
+      from the respondents before data collection. We used unique identifiers for the 
+      data collection and analysis. Identification details were not collected. 
+      Confidentiality of all the participants was maintained. Our study complied with 
+      the ethical principles outlined in the Declaration of Helsinki and applicable 
+      national guidelines, ensuring the protection of participants’ rights, safety, and 
+      well-being. Consent for publication: Not applicable. Competing interests: The 
+      authors declare no competing interests.
+EDAT- 2025/10/28 06:29
+MHDA- 2025/10/28 06:30
+PMCR- 2025/10/27
+CRDT- 2025/10/28 00:57
+PHST- 2025/06/02 00:00 [received]
+PHST- 2025/09/12 00:00 [accepted]
+PHST- 2025/10/28 06:30 [medline]
+PHST- 2025/10/28 06:29 [pubmed]
+PHST- 2025/10/28 00:57 [entrez]
+PHST- 2025/10/27 00:00 [pmc-release]
+AID - 10.1186/s12889-025-24898-0 [pii]
+AID - 24898 [pii]
+AID - 10.1186/s12889-025-24898-0 [doi]
+PST - epublish
+SO  - BMC Public Health. 2025 Oct 27;25(1):3621. doi: 10.1186/s12889-025-24898-0.
+
+PMID- 41412136
+OWN - NLM
+STAT- Publisher
+LR  - 20251218
+IS  - 2213-8595 (Electronic)
+IS  - 2213-8587 (Linking)
+DP  - 2025 Dec 15
+TI  - Embracing multiplicity in global diabetes estimation methods.
+LID - S2213-8587(25)00336-5 [pii]
+LID - 10.1016/S2213-8587(25)00336-5 [doi]
+FAU - Patel, Shivani A
+AU  - Patel SA
+AD  - Emory Global Diabetes Research Center and Rollins School of Public Health, Emory 
+      University, Atlanta, GA 30322, USA. Electronic address: s.a.patel@emory.edu.
+FAU - Pathak, Ishaan
+AU  - Pathak I
+AD  - Emory Global Diabetes Research Center and Rollins School of Public Health, Emory 
+      University, Atlanta, GA 30322, USA.
+FAU - Shivashankar, Roopa
+AU  - Shivashankar R
+AD  - Indian Council of Medical Research-Head Quarters, Delhi, India.
+LA  - eng
+PT  - Journal Article
+DEP - 20251215
+PL  - England
+TA  - Lancet Diabetes Endocrinol
+JT  - The lancet. Diabetes & endocrinology
+JID - 101618821
+SB  - IM
+COIS- We declare no competing interests.
+EDAT- 2025/12/19 01:45
+MHDA- 2025/12/19 01:45
+CRDT- 2025/12/18 18:52
+PHST- 2025/10/28 00:00 [received]
+PHST- 2025/10/29 00:00 [accepted]
+PHST- 2025/12/19 01:45 [medline]
+PHST- 2025/12/19 01:45 [pubmed]
+PHST- 2025/12/18 18:52 [entrez]
+AID - S2213-8587(25)00336-5 [pii]
+AID - 10.1016/S2213-8587(25)00336-5 [doi]
+PST - aheadofprint
+SO  - Lancet Diabetes Endocrinol. 2025 Dec 15:S2213-8587(25)00336-5. doi: 
+      10.1016/S2213-8587(25)00336-5.

@@ -1,0 +1,341 @@
+PMID- 40971924
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251209
+LR  - 20251211
+IS  - 1536-4844 (Electronic)
+IS  - 1078-0998 (Print)
+IS  - 1078-0998 (Linking)
+VI  - 31
+IP  - 12
+DP  - 2025 Dec 1
+TI  - Ustekinumab Intravenous Reinduction after Secondary Loss of Response in Patients 
+      with Crohn's Disease.
+PG  - 3286-3297
+LID - 10.1093/ibd/izaf163 [doi]
+AB  - BACKGROUND: The POWER study (NCT03782376) evaluated efficacy and safety of a 
+      single ustekinumab intravenous (IV) reinduction dose versus placebo under 
+      continued ustekinumab subcutaneous (SC) treatment in adult patients with 
+      moderately to severely active Crohn's disease who demonstrated a secondary loss 
+      of response to ustekinumab every 8 weeks (q8w) maintenance therapy. METHODS: 
+      Patients were randomly assigned 1:1 at Week 0 to ustekinumab IV reinduction 
+      (ustekinumab ∼6 mg/kg and SC placebo) or continuous maintenance (IV placebo and 
+      SC ustekinumab 90 mg q8w). Clinical and biomarker assessments occurred at Weeks 
+      0, 8, 16, and 24 with optional ileocolonoscopy at Weeks 0 and16. The primary 
+      endpoint was clinical response (≥100-point decrease from baseline Crohn's Disease 
+      Activity Index [CDAI] score or CDAI <150) at Week 16. Safety events were analyzed 
+      through Week 36 and serum samples were collected for pharmacokinetic analyses and 
+      anti-ustekinumab antibody detection. RESULTS: Overall, 215 patients were 
+      randomized: 108 to the IV reinduction group and 107 to the SC group. In the IV 
+      reinduction group, 49.1% achieved clinical response at Week 16 versus 37.4% in 
+      the SC group (adjusted treatment difference 11.5% [95% CI: -1.5%, 24.5%; 
+      P = .089]). Proportions of patients with endoscopic remission and improvement, 
+      normalization of inflammatory biomarkers, and improvement in IBDQ score were 
+      greater in the IV reinduction group vs the SC group. No new safety signals were 
+      identified. CONCLUSIONS: Although the primary endpoint of clinical response was 
+      not met at Week 16, ustekinumab IV reinduction showed numerical improvements in 
+      objective endpoints including inflammatory biomarkers and endoscopic outcomes 
+      compared with SC maintenance therapy. Safety and immunogenicity results were 
+      consistent with the established profile of ustekinumab.
+CI  - © The Author(s) 2025. Published by Oxford University Press on behalf of Crohn’s & 
+      Colitis Foundation.
+FAU - Schreiber, Stefan
+AU  - Schreiber S
+AUID- ORCID: 0000-0002-6807-9822
+AD  - Department of Internal Medicine I, Christian-Albrechts-University and University 
+      Hospital Schleswig-Holstein, Kiel, Germany.
+FAU - Lee, Scott D
+AU  - Lee SD
+AUID- ORCID: 0000-0001-8936-8052
+AD  - Division of Gastroenterology, University of Washington, Seattle, WA, United 
+      States.
+FAU - van der Woude, C Janneke
+AU  - van der Woude CJ
+AD  - Department of Gastroenterology and Hepatology, Erasmus University Medical Center, 
+      Rotterdam, The Netherlands.
+FAU - Marín-Jiménez, Ignacio
+AU  - Marín-Jiménez I
+AD  - Gastroenterology Unit, Hospital Universitario Gregorio Marañón, IiSGM, 
+      Universidad Complutense, Madrid, Spain.
+FAU - Wolf, Douglas C
+AU  - Wolf DC
+AD  - Center for Crohn's Disease & Ulcerative Colitis, Atlanta Gastroenterology 
+      Associates, Atlanta, GA, United States.
+FAU - Schnoy, Elisabeth
+AU  - Schnoy E
+AD  - Internal Medicine III, Gastroenterology, University Hospital of Augsburg, 
+      Augsburg, Germany.
+FAU - Salzberg, Bruce
+AU  - Salzberg B
+AD  - Atlanta Gastroenterology Specialists PC, IBD Center of Atlanta, Atlanta, GA, 
+      United States.
+FAU - Busse, Christopher
+AU  - Busse C
+AD  - Johnson & Johnson, Horsham, PA, United States.
+FAU - Nazar, Maciej
+AU  - Nazar M
+AD  - Johnson & Johnson, Warsaw, Poland.
+FAU - Ma, Tony
+AU  - Ma T
+AD  - Johnson & Johnson, Horsham, PA, United States.
+FAU - Borghorst, Stephan
+AU  - Borghorst S
+AD  - Johnson & Johnson, Neuss, Germany.
+FAU - Gasink, Christopher
+AU  - Gasink C
+AD  - Johnson & Johnson, Horsham, PA, United States.
+FAU - Baker, Thomas
+AU  - Baker T
+AD  - Johnson & Johnson, Spring House, PA, United States.
+FAU - Godwin, Bridget
+AU  - Godwin B
+AD  - Johnson & Johnson, Spring House, PA, United States.
+FAU - Adedokun, Omoniyi J
+AU  - Adedokun OJ
+AD  - Johnson & Johnson, Spring House, PA, United States.
+FAU - Feagan, Brian G
+AU  - Feagan BG
+AD  - Division of Gastroenterology, Department of Medicine, University of Western 
+      Ontario, London, ON, Canada.
+CN  - POWER Study Group
+LA  - eng
+GR  - Johnson & Johnson/
+PT  - Journal Article
+PT  - Multicenter Study
+PT  - Randomized Controlled Trial
+PL  - England
+TA  - Inflamm Bowel Dis
+JT  - Inflammatory bowel diseases
+JID - 9508162
+RN  - FU77B4U5Z0 (Ustekinumab)
+RN  - 0 (Biomarkers)
+SB  - IM
+CIN - doi: 10.1093/ibd/izaf179
+MH  - Humans
+MH  - *Ustekinumab/administration & dosage/pharmacokinetics/therapeutic use
+MH  - *Crohn Disease/drug therapy/pathology
+MH  - Female
+MH  - Adult
+MH  - Male
+MH  - Double-Blind Method
+MH  - Middle Aged
+MH  - Treatment Outcome
+MH  - Young Adult
+MH  - Biomarkers
+MH  - Remission Induction
+MH  - Administration, Intravenous
+MH  - Severity of Illness Index
+PMC - PMC12688074
+OAB - Some patients with Crohn’s disease who respond to biologic treatment may lose 
+      response over time. The POWER study evaluated the efficacy and safety of 
+      receiving an additional intravenous dose of ustekinumab in patients who initially 
+      lost response to ustekinumab.
+OABL- eng
+OTO - NOTNLM
+OT  - Crohn’s disease
+OT  - intravenous reinduction
+OT  - ustekinumab
+COIS- S. Schreiber has received personal fees from AbbVie, Amgen, Arena, Biogen, 
+      Bristol Myers Squibb, Celgene, Celltrion Healthcare, Dr Falk Pharma, Fresenius, 
+      Galapagos/Gilead, I-Mab, Hikma, Johnson & Johnson, MSD, Mylan, Pfizer, 
+      Protagonist, ProventionBio, Takeda and Theravance Biopharma. SD Lee served as a 
+      consultant for Applied Molecular Transport, Arena, Boehringer Ingelheim, Bridge 
+      Biotherapeutics, Bristol-Myers Squibb, Celgene, Celltrion Healthcare, 
+      Cornerstones Health, Eli Lilly and Company, Johnson & Johnson, KCRN Research, 
+      Samsung Bioepis and UCB; and received research grants from AbbVie, AbGenomics, 
+      Arena, Celgene, Johnson & Johnson, Salix, Takeda and UCB. C.J van der Woude 
+      received grant support from Falk Ben-elux, Ferring and Pfizer; received speaker 
+      fees from AbbVie, Takeda, Ferring, Dr Falk Pharma, Pfizer; and served as a 
+      consultant for Johnson & Johnson. I Marín-Jiménez has served as a consultant, 
+      advisory member, speaker or has received research funding from AbbVie, Chiesi, 
+      Faes Farma, FalkPharma, Ferring, Gebro Pharma, Hospira, Johnson & Johnson, MSD, 
+      Otsuka Pharmaceutical, Pfizer, Shire, Takeda, Tillots and UCB Pharma. D Wolf has 
+      received honoraria as a speaker, consultant and/or advisory board member from 
+      AbbVie, Arena, Celgene/Bristol Myers Squibb, Johnson & Johnson, Pfizer and 
+      Takeda. E Schnoy reports funding from AbbVie, Bristol Myers Squibb, Celltrion 
+      Healthcare, Dr Falk Pharma, Galapagos/Gilead, I-Mab, Johnson & Johnson, Eli 
+      Lilly, Pfizer, Pharmacosmos, Takeda, and Tillotts Pharma. B Salzberg served as a 
+      consultant for Johnson & Johnson and has received honoraria as a speaker from 
+      AbbVie, Bristol-Myers Squibb, and Johnson & Johnson. M. Nazar is an employee of 
+      Johnson & Johnson and has restricted stocks. C Busse, T Ma, C Gasink, T Baker, B 
+      Godwin, and OJ Adedokun report employment with Johnson & Johnson and stock 
+      ownership in Johnson & Johnson. S Borghorst was an employee of Johnson & Johnson 
+      at the time of the study and has restricted stocks. B Feagan received 
+      grant/research support from AbbVie, Amgen, AstraZeneca/MedImmune, Atlantic 
+      Pharmaceuticals Ltd, Boehringer-Ingelheim, Celgene Corporation, Celltech, 
+      Genentech Inc/Hoffmann-La Roche Ltd, Gilead Sciences Inc., GlaxoSmithKline (GSK), 
+      Johnson & Johnson Pfizer, Receptos Inc./Celgene International, Sanofi, Santarus 
+      Inc., Takeda Development Center Americas Inc., Tillotts Pharma AG and UCB; was a 
+      consultant for Abbott/AbbVie, AdMIRx Inc., Akebia Therapeutics, Allergan, Amgen, 
+      Applied Molecular Transport Inc., Aptevo Therapeutics, Asta Pharma, Astra Zeneca, 
+      Atlantic Pharma, Avir Pharma, Biogen Idec, BioMx Israel, Boehringer-Ingelheim, 
+      Boston Pharmaceuticals, Bristol Myers Squibb, Calypso Biotech, Celgene, 
+      Elan/Biogen, EnGene, Ferring Pharma, Roche/Genentech, Galapagos, Galen/Atlantica, 
+      GiCare Pharma, Gilead, Gossamer Pharma, GSK, Inception IBD Inc, Intact 
+      Therapeutics, Johnson & Johnson, Kyowa Kakko Kirin Co Ltd, Lexicon, Eli Lilly, 
+      Lycera BioTech, Merck, Mesoblast Pharma, Millennium, Nestles, Nextbiotix, 
+      Novonordisk, ParImmune, Parvus Therapeutics Inc., Pfizer, Prometheus Therapeutics 
+      and Diagnostics, Progenity, Protagonist, Qu Biologics, Rebiotix, Receptos, Salix 
+      Pharma, Shire, Sienna Biologics, Sigmoid Pharma, Sterna Biologicals, Synergy 
+      Pharma Inc., Takeda, Teva Pharma, TiGenix, Tillotts, UCB Pharma, Vertex Pharma, 
+      Vivelix Pharma, VHsquared Ltd and Zyngenia; was a member of the speakers bureau 
+      for Abbott/AbbVie, Johnson & Johnson, Eli Lilly, Takeda, Tillotts, and UCB 
+      Pharma; a member of the scientific advisory board for Abbott/AbbVie, Allergan, 
+      Amgen, Astra Zeneca, Atlantic Pharma, Avaxia Biologics Inc., 
+      Boehringer-Ingelheim, Bristol-Myers Squibb, Celgene, Elan/Biogen, Galapagos, 
+      Genentech/Roche, Johnson & Johnson, Merck, Nestles, Novartis, Novonordisk, 
+      Pfizer, Prometheus Laboratories, Protagonist, Salix Pharma, Sterna Biologicals, 
+      Takeda, Teva, TiGenix, Tillotts Pharma AG, and UCB Pharma; and was a Senior 
+      Scientific Officer for Robarts Clinical Trials Inc.
+FIR - Lee, Scott
+IR  - Lee S
+FIR - Wolf, Douglas
+IR  - Wolf D
+FIR - Salzberg, Bruce
+IR  - Salzberg B
+FIR - Schnoy, Elisabeth
+IR  - Schnoy E
+FIR - Schreiber, Stefan
+IR  - Schreiber S
+FIR - Klaus, Jochen
+IR  - Klaus J
+FIR - Deppe, Herbert
+IR  - Deppe H
+FIR - Afzali, Anita
+IR  - Afzali A
+FIR - Krause, Thomas
+IR  - Krause T
+FIR - Bouhnik, Yoram
+IR  - Bouhnik Y
+FIR - Kucharzik, Torsten
+IR  - Kucharzik T
+FIR - Shchukina, Oksana
+IR  - Shchukina O
+FIR - Schmelz, Renate
+IR  - Schmelz R
+FIR - Lukas, Milan
+IR  - Lukas M
+FIR - Nancey, Stephane
+IR  - Nancey S
+FIR - Ye, Byong Duk
+IR  - Ye BD
+FIR - DuVall, George
+IR  - DuVall G
+FIR - Howaldt, Stefanie
+IR  - Howaldt S
+FIR - Flavio, Caprioli
+IR  - Flavio C
+FIR - Kim, Hyo-Jong
+IR  - Kim HJ
+FIR - Patel, Kamal
+IR  - Patel K
+FIR - Bouhnik, Yoram
+IR  - Bouhnik Y
+FIR - Blanc, Pierre
+IR  - Blanc P
+FIR - Blumenstein, Irina
+IR  - Blumenstein I
+FIR - Kaur, Manreet
+IR  - Kaur M
+FIR - Limdi, Jimmy
+IR  - Limdi J
+FIR - Krummenerl, Annette
+IR  - Krummenerl A
+FIR - Hasselblatt, Peter
+IR  - Hasselblatt P
+FIR - Serrano, Pilar Lopez
+IR  - Serrano PL
+FIR - Helwig, Ulf
+IR  - Helwig U
+FIR - Armuzzi, Alessandro
+IR  - Armuzzi A
+FIR - Echarri, Ana
+IR  - Echarri A
+FIR - Navaneethan, Udayakumar
+IR  - Navaneethan U
+FIR - Siegmund, Britta
+IR  - Siegmund B
+FIR - Calvo, Xavier Calvet
+IR  - Calvo XC
+FIR - Dulai, Parambir
+IR  - Dulai P
+FIR - Biroulet, Laurent Peyrin
+IR  - Biroulet LP
+FIR - Reindl, Wolfgang
+IR  - Reindl W
+FIR - Jansen, Jeroen
+IR  - Jansen J
+FIR - Jimenez, Ignacio Marin
+IR  - Jimenez IM
+FIR - Gutierrez, Cristina Rodriquez
+IR  - Gutierrez CR
+FIR - Lidon, Raquel Vincente
+IR  - Lidon RV
+FIR - Allegretti, Jessica
+IR  - Allegretti J
+FIR - Török, Helga
+IR  - Török H
+FIR - Park, Ji-Hye
+IR  - Park JH
+FIR - Leemreis, Desirée
+IR  - Leemreis D
+FIR - Fedorishina, Olga
+IR  - Fedorishina O
+FIR - Beaulieu, Dawn
+IR  - Beaulieu D
+FIR - Glover, Sarah
+IR  - Glover S
+FIR - Randall, Charles
+IR  - Randall C
+FIR - Rocca, Rodolfo
+IR  - Rocca R
+FIR - Lördal, Mikael
+IR  - Lördal M
+FIR - Holderman, William
+IR  - Holderman W
+FIR - Iskandar, Heba
+IR  - Iskandar H
+FIR - Loy, Laura
+IR  - Loy L
+FIR - Saibeni, Simone
+IR  - Saibeni S
+FIR - Arranz, Maria Dolores Martin
+IR  - Arranz MDM
+FIR - Tirado, Montserrat Rivero
+IR  - Tirado MR
+FIR - Abraham, Bincy
+IR  - Abraham B
+FIR - Hirten, Robert
+IR  - Hirten R
+FIR - Vanasek, Tomas
+IR  - Vanasek T
+FIR - Boughen, Guillaume
+IR  - Boughen G
+FIR - Desreumaux, Pierre
+IR  - Desreumaux P
+FIR - Mohl, Wolfgang
+IR  - Mohl W
+FIR - Kim, Taeoh
+IR  - Kim T
+FIR - van der Meulen, Andrea
+IR  - van der Meulen A
+FIR - Makarchuk, Pavel
+IR  - Makarchuk P
+FIR - Farraye, Francis
+IR  - Farraye F
+FIR - Kent, Alexandra
+IR  - Kent A
+EDAT- 2025/09/19 18:31
+MHDA- 2025/12/09 19:19
+PMCR- 2025/09/02
+CRDT- 2025/09/19 17:23
+PHST- 2025/03/03 00:00 [received]
+PHST- 2025/12/09 19:19 [medline]
+PHST- 2025/09/19 18:31 [pubmed]
+PHST- 2025/09/19 17:23 [entrez]
+PHST- 2025/09/02 00:00 [pmc-release]
+AID - 8255564 [pii]
+AID - izaf163 [pii]
+AID - 10.1093/ibd/izaf163 [doi]
+PST - ppublish
+SO  - Inflamm Bowel Dis. 2025 Dec 1;31(12):3286-3297. doi: 10.1093/ibd/izaf163.

@@ -1,0 +1,730 @@
+PMID- 40842294
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251215
+LR  - 20251217
+IS  - 1552-5775 (Electronic)
+IS  - 1552-5767 (Print)
+IS  - 1552-5767 (Linking)
+VI  - 29
+IP  - 4
+DP  - 2025 Dec 15
+TI  - Back to the Future: Long-Term Leadership Lessons From the COVID-19 Pandemic.
+PG  - 20-28
+LID - 10.7812/TPP/25.030 [doi]
+AB  - INTRODUCTION: The loss of 50,000,000 people during the 1918 influenza pandemic 
+      was blamed on war, unsanitary conditions, and lack of vaccines and preparation. 
+      Nine decades later, a similar virus (H1N1) killed 285,000 people, and again, the 
+      response was that preparation was ineffective, inefficient, and inequitable. Less 
+      than a decade later, preparedness for the coronavirus disease 2019 (COVID-19) 
+      outbreak revealed the United States was not prepared. This study's objectives 
+      were: 1) to develop a deeper understanding of leadership practices that led to 
+      successful responses to the COVID-19 pandemic, and 2) to learn about the 
+      underlying principles and practices that may help in preparing for the next 
+      pandemic. METHODS: Senior leaders (14/23 or 61%) from across a multisite, 
+      multicountry integrated health system were recruited using maximum variation 
+      sampling. Individual recorded interviews (averaging 20 minutes) were based on 
+      principles of Appreciative Inquiry and critical incident reporting. Iterative 
+      consensus coding produced 6 major themes: self- and situation awareness, 
+      teamwork, readiness, inspirational leadership, internal communication, and 
+      external communication. RESULTS: Beyond individual leadership decisions, 
+      organizational culture, shared cognition, and history may play a major role in 
+      shaping system-wide responses to catastrophic events like the COVID-19 pandemic. 
+      DISCUSSION: Lack of preparation for dealing with novel events and one-way 
+      communication may be risk factors for chaotic and ineffective responses. 
+      CONCLUSION: Senior leaders must balance clinical necessity with humanistic values 
+      and purpose. Situation awareness and attention to organizational culture may 
+      improve the quality, timeliness, and effectiveness of responses to the next 
+      pandemic threat.
+FAU - Frankel, Richard
+AU  - Frankel R
+AUID- ORCID: 0000-0003-4132-4506
+AD  - Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, 
+      USA.
+AD  - Education Institute, Cleveland Clinic, Cleveland, OH, USA.
+FAU - Brogley Webb, Jordan
+AU  - Brogley Webb J
+AD  - Department of Family Medicine, Akron General Hospital, Akron, OH, USA.
+AD  - Cleveland Clinic, Cleveland, OH, USA.
+FAU - Bowen, John
+AU  - Bowen J
+AD  - Cleveland Clinic Archives, Cleveland Clinic, Cleveland, OH, USA.
+FAU - Mehta, Neil
+AU  - Mehta N
+AD  - Cleveland Clinic Lerner College of Medicine, Case Western Reserve University, 
+      Cleveland, OH, USA.
+FAU - Isaacson, J Harry
+AU  - Isaacson JH
+AUID- ORCID: 0000-0002-6791-7898
+AD  - Cleveland Clinic Lerner College of Medicine, Case Western Reserve University, 
+      Cleveland, OH, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20250822
+PL  - United States
+TA  - Perm J
+JT  - The Permanente journal
+JID - 9800474
+SB  - IM
+MH  - *Leadership
+MH  - Humans
+MH  - *COVID-19/epidemiology
+MH  - United States/epidemiology
+MH  - SARS-CoV-2
+MH  - *Pandemics
+MH  - Male
+PMC - PMC12703523
+OTO - NOTNLM
+OT  - COVID
+OT  - distributed cognition
+OT  - leadership
+OT  - organizational culture
+OT  - pandemic
+COIS- Conflicts of Interest None declared
+EDAT- 2025/08/22 08:44
+MHDA- 2025/12/15 06:28
+PMCR- 2025/08/22
+CRDT- 2025/08/22 03:03
+PHST- 2025/12/15 06:28 [medline]
+PHST- 2025/08/22 08:44 [pubmed]
+PHST- 2025/08/22 03:03 [entrez]
+PHST- 2025/08/22 00:00 [pmc-release]
+AID - TPJ-25-030 [pii]
+AID - 10.7812/TPP/25.030 [doi]
+PST - ppublish
+SO  - Perm J. 2025 Dec 15;29(4):20-28. doi: 10.7812/TPP/25.030. Epub 2025 Aug 22.
+
+PMID- 41207888
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20251112
+LR  - 20251112
+IS  - 2054-958X (Print)
+IS  - 2054-958X (Electronic)
+IS  - 2054-958X (Linking)
+VI  - 11
+IP  - 1
+DP  - 2025 Nov 10
+TI  - Maternal and neonatal outcomes in singleton pregnancies conceived using donor 
+      oocytes: a retrospective cohort study.
+PG  - 39
+LID - 10.1186/s40748-025-00212-z [doi]
+LID - 39
+AB  - BACKGROUND: This study aimed to determine whether donor oocyte versus autologous 
+      oocyte use is associated with adverse maternal or neonatal outcomes in singleton 
+      live births conceived using assisted reproductive technology. METHODS: This was a 
+      retrospective cohort study of singleton live births conceived using assisted 
+      reproductive technology and delivered within a tertiary-care university health 
+      system between January 2014 and August 2019. Multiple gestations and cases with 
+      missing data were excluded. Adverse maternal and neonatal outcomes were compared 
+      between live births conceived using donor versus autologous oocytes utilizing 
+      multivariate backwards-stepwise logistic regression to adjust for potential 
+      confounders. Data are presented as adjusted odds ratios (OR) with 95% confidence 
+      intervals (CI) with p <.05 considered statistically significant. RESULTS: Among 
+      1,015 singleton gestations, 97 (9.6%) were conceived using donor and 918 (90.4%) 
+      using autologous oocytes. Women using donor oocytes were older (42.5y vs. 35.4y, 
+      p <.001), more likely to have pre-gestational diabetes (5.2% vs. 0.7%, p =.001), 
+      more likely to utilize fresh embryo transfers, (29.9% vs. 18.9%, p =.01) and less 
+      likely to utilize PGT-A (25.8% vs. 51.3%, p <.001). A greater odds of a 5-minute 
+      APGAR score < 7 was noted among the donor oocyte group (4.1% vs. 0.9%, OR 4.64 
+      [95% CI 1.30-14.45]). There were no other significant differences in maternal or 
+      neonatal outcomes between the two groups. CONCLUSIONS: In singleton gestations 
+      conceived using assisted reproductive technology, donor oocyte use does not 
+      appear to be associated with an increased risk of adverse maternal or neonatal 
+      outcomes. This may be reassuring for patients hoping to achieve a live birth 
+      through use of donor oocytes.
+CI  - © 2025. The Author(s).
+FAU - Frankel, Robyn A
+AU  - Frankel RA
+AD  - Department of Obstetrics and Gynaecology, Donald and Barbara Zucker School of 
+      Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA. 
+      rfrankel1@northwell.edu.
+AD  - Division of Reproductive Endocrinology and Infertility, Department of Obstetrics 
+      and Gynaecology, North Shore University Hospital-Donald and Barbara Zucker School 
+      of Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA. 
+      rfrankel1@northwell.edu.
+FAU - Peyser, Alexandra
+AU  - Peyser A
+AD  - Division of Reproductive Endocrinology and Infertility, Department of Obstetrics 
+      and Gynaecology, North Shore University Hospital-Donald and Barbara Zucker School 
+      of Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+FAU - Gulersen, Moti
+AU  - Gulersen M
+AD  - Division of Maternal Fetal Medicine, Department of Obstetrics and Gynaecology, 
+      North Shore University Hospital-Donald and Barbara Zucker School of Medicine at 
+      Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+FAU - Ferraro, Amanda
+AU  - Ferraro A
+AD  - Department of Obstetrics and Gynaecology, Donald and Barbara Zucker School of 
+      Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+FAU - Li, Xueying
+AU  - Li X
+AD  - Biostatistics, Eurofins NTD, 80 Ruland Road, Suite 1, Melville, NY, 11747, USA.
+FAU - Krantz, David
+AU  - Krantz D
+AD  - Biostatistics, Eurofins NTD, 80 Ruland Road, Suite 1, Melville, NY, 11747, USA.
+FAU - Rochelson, Burton
+AU  - Rochelson B
+AD  - Division of Maternal Fetal Medicine, Department of Obstetrics and Gynaecology, 
+      North Shore University Hospital-Donald and Barbara Zucker School of Medicine at 
+      Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+FAU - Bornstein, Eran
+AU  - Bornstein E
+AD  - Division of Maternal Fetal Medicine, Department of Obstetrics and Gynaecology, 
+      Lenox Hill Hospital-Donald and Barbara Zucker School of Medicine at 
+      Hofstra/Northwell, 130 East 77th Street, 2nd floor, New York, NY, 10075, USA.
+FAU - Goldman, Randi
+AU  - Goldman R
+AD  - Division of Reproductive Endocrinology and Infertility, Department of Obstetrics 
+      and Gynaecology, North Shore University Hospital-Donald and Barbara Zucker School 
+      of Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+FAU - Mullin, Christine
+AU  - Mullin C
+AD  - Division of Reproductive Endocrinology and Infertility, Department of Obstetrics 
+      and Gynaecology, North Shore University Hospital-Donald and Barbara Zucker School 
+      of Medicine at Hofstra/Northwell, 300 Community Drive, Manhasset, NY, 11030, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20251110
+PL  - England
+TA  - Matern Health Neonatol Perinatol
+JT  - Maternal health, neonatology and perinatology
+JID - 101655194
+PMC - PMC12599045
+OTO - NOTNLM
+OT  - Assisted reproductive technology (ART)
+OT  - Autologous oocytes
+OT  - Donor oocytes
+OT  - Maternal outcomes
+OT  - Neonatal outcomes
+COIS- Declarations. Ethics approval and consent to participate: The Northwell Health 
+      Feinstein Institutes for Medical Research Institutional Review Board (IRB) 
+      approved this study. All participants provided written informed consent. Consent 
+      for publication: Not applicable. Competing interests: RG is a reviewer for 
+      UpToDate®. The remaining authors declare that they have no competing interests.
+EDAT- 2025/11/10 00:53
+MHDA- 2025/11/10 00:54
+PMCR- 2025/11/10
+CRDT- 2025/11/09 23:12
+PHST- 2025/01/17 00:00 [received]
+PHST- 2025/03/28 00:00 [accepted]
+PHST- 2025/11/10 00:54 [medline]
+PHST- 2025/11/10 00:53 [pubmed]
+PHST- 2025/11/09 23:12 [entrez]
+PHST- 2025/11/10 00:00 [pmc-release]
+AID - 10.1186/s40748-025-00212-z [pii]
+AID - 212 [pii]
+AID - 10.1186/s40748-025-00212-z [doi]
+PST - epublish
+SO  - Matern Health Neonatol Perinatol. 2025 Nov 10;11(1):39. doi: 
+      10.1186/s40748-025-00212-z.
+
+PMID- 41268086
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20251121
+LR  - 20251123
+IS  - 2772-9303 (Electronic)
+IS  - 2772-9303 (Linking)
+VI  - 4
+IP  - 10Part A
+DP  - 2025 Oct
+TI  - Simultaneous Percutaneous Ventricular Septal Closure and Mitral Valve Repair in 
+      Postinfarction Mechanical Complications: Case Report.
+PG  - 103825
+LID - 10.1016/j.jscai.2025.103825 [doi]
+LID - 103825
+AB  - Ventricular septal rupture (VSR) and papillary muscle rupture are lethal 
+      complications of acute myocardial infarction. We present the case of a 
+      76-year-old woman presenting with chest pain with electrocardiogram showing 
+      ST-segment elevation in the inferior leads. Angiography showed chronic right 
+      coronary artery occlusion. A VSR and partially torn papillary muscle was seen on 
+      echocardiogram. Percutaneous VSR closure with an Amplatzer device (Abbott) and 
+      mitral valve repair with a MitraClip (Abbott) were successfully performed 
+      simultaneously, and she was discharged to a skilled nursing facility. 
+      Percutaneous intervention seems a promising alternative, even for VSR and 
+      papillary muscle rupture in a single setting.
+CI  - © 2025 The Author(s).
+FAU - Naeem, Azka
+AU  - Naeem A
+AD  - Department of Internal Medicine, Maimonides Medical Center, Brooklyn, New York.
+FAU - Giverts, Ilya
+AU  - Giverts I
+AD  - Department of Internal Medicine, Maimonides Medical Center, Brooklyn, New York.
+FAU - Khan, Muhammad Hashim
+AU  - Khan MH
+AD  - Department of Internal Medicine, Maimonides Medical Center, Brooklyn, New York.
+FAU - Shetty, Aakash
+AU  - Shetty A
+AD  - Department of Oncology, Rutgers, the State University of New Jersey, New 
+      Brunswick, New Jersey.
+FAU - Shetty, Vijay
+AU  - Shetty V
+AD  - Department of Internal Medicine, Maimonides Medical Center, Brooklyn, New York.
+FAU - Youdelman, Benjamin
+AU  - Youdelman B
+AD  - Division of Cardiothoracic Surgery, Maimonides Medical Center, Brooklyn, New 
+      York.
+FAU - Frankel, Robert
+AU  - Frankel R
+AD  - Department of Cardiovascular Medicine, Maimonides Medical Center, Brooklyn, New 
+      York.
+FAU - Saunders, Paul
+AU  - Saunders P
+AD  - Division of Cardiothoracic Surgery, Maimonides Medical Center, Brooklyn, New 
+      York.
+FAU - Chera, Habib-Hymie
+AU  - Chera HH
+AD  - Department of Cardiovascular Medicine, Maimonides Medical Center, Brooklyn, New 
+      York.
+LA  - eng
+PT  - Case Reports
+PT  - Journal Article
+DEP - 20250821
+PL  - United States
+TA  - J Soc Cardiovasc Angiogr Interv
+JT  - Journal of the Society for Cardiovascular Angiography & Interventions
+JID - 9918419271306676
+PMC - PMC12629710
+OTO - NOTNLM
+OT  - acute myocardial infarction
+OT  - amplatzer device
+OT  - cardiogenic shock
+OT  - case report
+OT  - mitral regurgitation
+OT  - papillary muscle rupture
+OT  - transcatheter edge-to-edge mitral valve repair
+EDAT- 2025/11/21 06:27
+MHDA- 2025/11/21 06:28
+PMCR- 2025/08/21
+CRDT- 2025/11/21 04:19
+PHST- 2025/02/15 00:00 [received]
+PHST- 2025/06/17 00:00 [revised]
+PHST- 2025/06/18 00:00 [accepted]
+PHST- 2025/11/21 06:28 [medline]
+PHST- 2025/11/21 06:27 [pubmed]
+PHST- 2025/11/21 04:19 [entrez]
+PHST- 2025/08/21 00:00 [pmc-release]
+AID - S2772-9303(25)01267-0 [pii]
+AID - 103825 [pii]
+AID - 10.1016/j.jscai.2025.103825 [doi]
+PST - epublish
+SO  - J Soc Cardiovasc Angiogr Interv. 2025 Aug 21;4(10Part A):103825. doi: 
+      10.1016/j.jscai.2025.103825. eCollection 2025 Oct.
+
+PMID- 40773696
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251222
+LR  - 20251222
+IS  - 1557-2501 (Electronic)
+IS  - 1042-3931 (Linking)
+VI  - 37
+IP  - 12
+DP  - 2025 Dec
+TI  - Operator radiation dose comparing left radial artery and right radial artery 
+      approaches among patients with subclavian tortuosity.
+LID - 10.25270/jic/25.00143 [doi]
+AB  - BACKGROUND: Operator radiation exposure (ORE) is one of the most adverse 
+      occupational hazards faced by interventional cardiologists. The presence of 
+      subclavian tortuosity can influence ORE. METHODS: This single-center 
+      retrospective study compared the cumulative radiation (CR) exposure in μSv and 
+      normalized radiation exposure (CR/DAP) of the primary operator during cardiac 
+      catheterization of all patients with subclavian tortuosity from left (LRA) and 
+      right radial artery approaches (RRA). ORE was measured at 4 anatomical locations: 
+      thorax, abdomen, left eye, and right eye. RESULTS: CR dose was significantly 
+      higher in the RRA group than in the LRA group at the left eye (P = .004), right 
+      eye (P = .01), thorax (P = .01) and abdomen (P = .01). CR/DAP dose was 
+      significantly higher in the RRA group than in the LRA group at the left eye (P = 
+      .04) and right eye (P = .03). CONCLUSIONS: In cases with subclavian tortuosity, 
+      the LRA was associated with less CR to the operator than the RRA. The LRA was 
+      also associated with less CR/DAP that persisted at the anatomical location of the 
+      left eye. The authors recommend operators have time thresholds to exchange for 
+      appropriate catheters in patients with subclavian tortuosity. Furthermore, 
+      operators should consider time thresholds to change access sites to avoid 
+      potential procedural complications and excessive fluoroscopic times.
+FAU - Casazza, Richard
+AU  - Casazza R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York. Email: 
+      rcasazza@maimo.org.
+FAU - Malik, Bilal
+AU  - Malik B
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Hashmi, Arsalan
+AU  - Hashmi A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Fogel, Joshua
+AU  - Fogel J
+AD  - Department of Management, Marketing, and Entrepreneurship, Brooklyn College, 
+      Brooklyn, New York.
+FAU - Montagna, Enrico
+AU  - Montagna E
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Gibson, Darren
+AU  - Gibson D
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Palacio, Andres
+AU  - Palacio A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Beginyazova, Habiba
+AU  - Beginyazova H
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Frankel, Robert
+AU  - Frankel R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Shani, Jacob
+AU  - Shani J
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+LA  - eng
+PT  - Comparative Study
+PT  - Journal Article
+PL  - United States
+TA  - J Invasive Cardiol
+JT  - The Journal of invasive cardiology
+JID - 8917477
+SB  - IM
+MH  - Humans
+MH  - *Radial Artery/diagnostic imaging
+MH  - Retrospective Studies
+MH  - *Subclavian Artery/abnormalities/diagnostic imaging
+MH  - Male
+MH  - Female
+MH  - *Cardiac Catheterization/methods/adverse effects
+MH  - Middle Aged
+MH  - *Occupational Exposure/adverse effects/analysis
+MH  - Radiation Dosage
+MH  - *Radiation Exposure/adverse effects
+MH  - Aged
+OTO - NOTNLM
+OT  - radial artery
+OT  - radiation exposure
+OT  - tortuosity
+EDAT- 2025/08/07 18:27
+MHDA- 2025/12/22 19:42
+CRDT- 2025/08/07 16:03
+PHST- 2025/12/22 19:42 [medline]
+PHST- 2025/08/07 18:27 [pubmed]
+PHST- 2025/08/07 16:03 [entrez]
+AID - 10.25270/jic/25.00143 [doi]
+PST - ppublish
+SO  - J Invasive Cardiol. 2025 Dec;37(12). doi: 10.25270/jic/25.00143.
+
+PMID- 40359581
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251010
+LR  - 20251010
+IS  - 1557-2501 (Electronic)
+IS  - 1042-3931 (Linking)
+VI  - 37
+IP  - 10
+DP  - 2025 Oct
+TI  - Ocular radiation exposure of the primary operator performing selective coronary 
+      angiography from a radial artery approach.
+LID - 10.25270/jic/25.00074 [doi]
+AB  - BACKGROUND: Radiation exposure is one of the most adverse occupational hazards 
+      faced by interventional cardiologists. The lens of the eye is considered highly 
+      radiosensitive. The left eye (LE) is at considerably more risk of 
+      radiation-induced cataracts than the right eye (RE) due to its proximity to the 
+      radiation source during cardiac catheterization. METHODS: This single-center 
+      retrospective study (n = 534) assessed the cumulative radiation (CR) exposure in 
+      microsieverts (μSv) and the normalized radiation exposure (CR/DAP) to the LE and 
+      RE of the primary operator when using a radial artery approach. RESULTS: In the 
+      whole sample, median CR (LE: 3 vs RE: 1, P less than .001) and median CR/DAP (LE: 
+      0.11 vs RE: 0.03, P les than .001) were higher for the LE than the RE. This same 
+      pattern occurred in separate analyses of both radial artery approaches, 
+      regardless of patient sex, height, or body mass index. CONCLUSIONS: Radiation 
+      exposure to the LE compared with the RE of interventional cardiologists is 
+      significantly more during selective coronary angiography using a radial artery 
+      approach. The authors recommend the use of radioprotective glasses in conjunction 
+      with an optimally placed ceiling-mounted shield to minimize ocular radiation 
+      exposure.
+FAU - Casazza, Richard
+AU  - Casazza R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York. Email: 
+      rcasazza@maimonidesmed.org.
+FAU - Malik, Bilal
+AU  - Malik B
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Hashmi, Arsalan
+AU  - Hashmi A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Fogel, Joshua
+AU  - Fogel J
+AD  - Department of Management, Marketing, and Entrepreneurship, Brooklyn College, 
+      Brooklyn, New York.
+FAU - Montagna, Enrico
+AU  - Montagna E
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Gibson, Darren
+AU  - Gibson D
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Palacio, Andres
+AU  - Palacio A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Beginyazova, Habiba
+AU  - Beginyazova H
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Frankel, Robert
+AU  - Frankel R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Shani, Jacob
+AU  - Shani J
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+LA  - eng
+PT  - Journal Article
+PL  - United States
+TA  - J Invasive Cardiol
+JT  - The Journal of invasive cardiology
+JID - 8917477
+SB  - IM
+MH  - Humans
+MH  - *Radial Artery/diagnostic imaging
+MH  - *Coronary Angiography/adverse effects/methods
+MH  - Retrospective Studies
+MH  - Male
+MH  - *Occupational Exposure/adverse effects/prevention & control
+MH  - Female
+MH  - *Radiation Exposure/adverse effects/prevention & control
+MH  - Middle Aged
+MH  - Aged
+MH  - Cardiac Catheterization/methods/adverse effects
+MH  - Radiation Dosage
+MH  - *Radiation Injuries/prevention & control/etiology
+MH  - *Cardiologists
+MH  - Radiation Protection/methods
+OTO - NOTNLM
+OT  - body mass index
+OT  - cardiac catheterization
+OT  - radial artery
+OT  - radiation exposure
+EDAT- 2025/05/13 18:40
+MHDA- 2025/10/10 17:32
+CRDT- 2025/05/13 17:53
+PHST- 2025/10/10 17:32 [medline]
+PHST- 2025/05/13 18:40 [pubmed]
+PHST- 2025/05/13 17:53 [entrez]
+AID - 10.25270/jic/25.00074 [doi]
+PST - ppublish
+SO  - J Invasive Cardiol. 2025 Oct;37(10). doi: 10.25270/jic/25.00074.
+
+PMID- 40334929
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250822
+LR  - 20250822
+IS  - 1879-1913 (Electronic)
+IS  - 0002-9149 (Linking)
+VI  - 251
+DP  - 2025 Sep 15
+TI  - The Influence of Height on Occupational Radiation Exposure of Interventional 
+      Cardiologists During Selective Coronary Angiography Using a Radial Artery 
+      Approach.
+PG  - 1-8
+LID - S0002-9149(25)00285-1 [pii]
+LID - 10.1016/j.amjcard.2025.04.027 [doi]
+AB  - Radiation exposure is one of the most adverse occupational hazards faced by 
+      interventional cardiologists. Operator height can influence operator radiation 
+      exposure. This single-center retrospective study (n = 534) assessed the 
+      cumulative radiation (CR) exposure in μSv and normalized radiation exposure 
+      (CR/DAP) using three different ranges of height (short, regular, and tall) of the 
+      primary operator at four anatomical locations when using a radial artery 
+      approach. A multivariate linear regression analyses for cumulative operator 
+      radiation dose found that tall operator height had significantly lesser values 
+      than regular operator height for the thorax (p <0.001), abdomen (p = 0.01), left 
+      eye (p <0.001), and right eye (p <0.001). Short operator height did not 
+      significantly differ from regular operator height. Multivariate linear regression 
+      analyses for normalized operator radiation dose found that tall operator height 
+      had significantly lesser values than regular operator height for the thorax (p 
+      <0.001), abdomen (p = 0.01), left eye (p <0.001), and right eye (p = 0.002). 
+      Short operator height did not significantly differ from regular operator height. 
+      In conclusion, there was an association of lower operator radiation dose in the 
+      thorax, abdomen, left eye, and right eye for tall operators as compared to 
+      regular height operators. We recommend regular height operators be exceedingly 
+      vigilant with their personal radiation protection techniques. Furthermore, these 
+      same protection techniques should be considered with patients that have a higher 
+      likelihood of generating greater dose-area-products.
+CI  - Copyright © 2025 Elsevier Inc. All rights reserved.
+FAU - Casazza, Richard
+AU  - Casazza R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York. 
+      Electronic address: rcasazza@maimo.org.
+FAU - Malik, Bilal
+AU  - Malik B
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Hashmi, Arsalan
+AU  - Hashmi A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Fogel, Joshua
+AU  - Fogel J
+AD  - Department of Management, Marketing, and Entrepreneurship, Brooklyn College, 
+      Brooklyn, New York.
+FAU - Montagna, Enrico
+AU  - Montagna E
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Gibson, Darren
+AU  - Gibson D
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Palacio, Andres
+AU  - Palacio A
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Beginyazova, Habiba
+AU  - Beginyazova H
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Frankel, Robert
+AU  - Frankel R
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+FAU - Shani, Jacob
+AU  - Shani J
+AD  - Department of Cardiology, Maimonides Medical Center, Brooklyn, New York.
+LA  - eng
+PT  - Journal Article
+DEP - 20250505
+PL  - United States
+TA  - Am J Cardiol
+JT  - The American journal of cardiology
+JID - 0207277
+SB  - IM
+MH  - Humans
+MH  - *Occupational Exposure
+MH  - Retrospective Studies
+MH  - *Radiation Exposure
+MH  - *Radial Artery
+MH  - Male
+MH  - Female
+MH  - *Coronary Angiography/methods
+MH  - *Cardiologists
+MH  - Radiation Dosage
+MH  - Middle Aged
+MH  - *Body Height
+MH  - *Radiography, Interventional
+MH  - Adult
+OTO - NOTNLM
+OT  - body height
+OT  - radial artery
+OT  - radiation exposure
+COIS- Declaration of competing interest The authors declare the following financial 
+      interests/personal relationships which may be considered as potential competing 
+      interests: Mr. Casazza is Director of R&D at Tesslagra Design Solutions.
+EDAT- 2025/05/08 00:24
+MHDA- 2025/08/31 19:57
+CRDT- 2025/05/07 19:36
+PHST- 2025/03/12 00:00 [received]
+PHST- 2025/04/14 00:00 [revised]
+PHST- 2025/04/26 00:00 [accepted]
+PHST- 2025/08/31 19:57 [medline]
+PHST- 2025/05/08 00:24 [pubmed]
+PHST- 2025/05/07 19:36 [entrez]
+AID - S0002-9149(25)00285-1 [pii]
+AID - 10.1016/j.amjcard.2025.04.027 [doi]
+PST - ppublish
+SO  - Am J Cardiol. 2025 Sep 15;251:1-8. doi: 10.1016/j.amjcard.2025.04.027. Epub 2025 
+      May 5.
+
+PMID- 40730153
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251001
+LR  - 20251005
+IS  - 1476-1645 (Electronic)
+IS  - 0002-9637 (Print)
+IS  - 0002-9637 (Linking)
+VI  - 113
+IP  - 4
+DP  - 2025 Oct 1
+TI  - Utility of the Erythema Nodosum Leprosum International Study Severity Scale for 
+      Erythema Nodosum Leprosum: A Clinically Supported Critical Appraisal.
+PG  - 731-733
+LID - 10.4269/ajtmh.24-0871 [doi]
+AB  - Erythema nodosum leprosum (ENL) is an immune-mediated complication of leprosy. A 
+      standardized severity scale based on the clinical signs associated with ENL was 
+      developed, piloted, and validated by the Erythema Nodosum Leprosum International 
+      Study (ENLIST) group. We conducted a critical appraisal of the ENLIST ENL 
+      severity scale using the visit data of eight borderline or lepromatous patients 
+      diagnosed with ENL from an outpatient dermatology clinic over a 3-year period. 
+      The three most commonly recorded tool criteria observed in the patients were the 
+      number, inflammation, and extent of ENL lesions. Fever (including in the 
+      preceding 7 days), lymphadenopathy, and inflammation of the joints or digits were 
+      rarely encountered (<10%). Score changes reflected treatment progression, with a 
+      mean net change of -4.6 over the study period. Most ENLIST scores decreased after 
+      immunosuppression was increased (58.5%). Our results suggest that ENLIST 
+      accurately reflects ENL severity and treatment. The three tool criteria were not 
+      frequently recorded as observed in the patients (<10%). Future studies may be 
+      conducted to confirm whether the low frequency of these tool criteria indicates 
+      true clinical variability.
+FAU - Zimmerman, Heather M
+AU  - Zimmerman HM
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Frankel, Richard I
+AU  - Frankel RI
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+AD  - Hansen's Disease Branch, Hawai'i State Department of Health, Honolulu, Hawaii.
+FAU - Seid, Joshua D
+AU  - Seid JD
+AD  - Hansen's Disease Branch, Hawai'i State Department of Health, Honolulu, Hawaii.
+FAU - Karagenova, Ralina
+AU  - Karagenova R
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Saksena, Sarini
+AU  - Saksena S
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Liang, Bao Xin
+AU  - Liang BX
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Yoshinaga, Braden
+AU  - Yoshinaga B
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Danko, Ana
+AU  - Danko A
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Yim, Nicholas H
+AU  - Yim NH
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+FAU - Singh, Dylan
+AU  - Singh D
+AD  - Division of Plastic and Reconstructive Surgery, Stanford University, Stanford, 
+      California.
+FAU - Elpern, David J
+AU  - Elpern DJ
+AD  - The Skin Clinic, Williamstown, Massachusetts.
+FAU - Johnson, Douglas W
+AU  - Johnson DW
+AD  - John A. Burns School of Medicine, Honolulu, Hawaii.
+AD  - The Queen's Medical Center, Honolulu, Hawaii.
+LA  - eng
+PT  - Journal Article
+DEP - 20250729
+PL  - United States
+TA  - Am J Trop Med Hyg
+JT  - The American journal of tropical medicine and hygiene
+JID - 0370507
+RN  - 0 (Leprostatic Agents)
+SB  - IM
+MH  - Humans
+MH  - *Erythema Nodosum/pathology/diagnosis/drug therapy
+MH  - *Severity of Illness Index
+MH  - *Leprosy, Lepromatous/pathology/diagnosis/drug therapy
+MH  - Adult
+MH  - Male
+MH  - Female
+MH  - Middle Aged
+MH  - Young Adult
+MH  - Leprostatic Agents/therapeutic use
+PMC - PMC12493117
+COIS- Disclosures: We used preexisting, deidentified data in this study. Institutional 
+      review board application was deemed unnecessary by Queen’s Medical Center.
+EDAT- 2025/07/30 00:31
+MHDA- 2025/10/02 00:28
+PMCR- 2026/10/01
+CRDT- 2025/07/29 18:41
+PHST- 2024/12/30 00:00 [received]
+PHST- 2025/05/14 00:00 [accepted]
+PHST- 2026/10/01 00:00 [pmc-release]
+PHST- 2025/10/02 00:28 [medline]
+PHST- 2025/07/30 00:31 [pubmed]
+PHST- 2025/07/29 18:41 [entrez]
+AID - tpmd240871 [pii]
+AID - 10.4269/ajtmh.24-0871 [doi]
+PST - epublish
+SO  - Am J Trop Med Hyg. 2025 Jul 29;113(4):731-733. doi: 10.4269/ajtmh.24-0871. Print 
+      2025 Oct 1.

@@ -1,0 +1,1025 @@
+PMID- 40436112
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250907
+LR  - 20250907
+IS  - 1095-8304 (Electronic)
+IS  - 0195-6663 (Linking)
+VI  - 214
+DP  - 2025 Oct 1
+TI  - Risk factors for eating disorder symptoms at 15 years of age: a 9-year 
+      longitudinal cohort study.
+PG  - 108149
+LID - S0195-6663(25)00302-2 [pii]
+LID - 10.1016/j.appet.2025.108149 [doi]
+AB  - Eating disorders (EDs) are typically diagnosed in the later stages of puberty, 
+      but risk factors for EDs are present in pre-pubertal children. This longitudinal, 
+      population-based birth cohort study aimed to examine prospective predictors of 
+      eating disorder symptoms in 15-year-olds. Specifically, we sought to test an 
+      adapted dual pathway model of disordered eating aetiology in this group. 
+      Participants in the Gateshead Millennium Study birth cohort (n = 326; 187 girls 
+      and 175 boys) completed self-report questionnaires assessing eating disorder 
+      symptoms and risk factors at ages 7, 9, 12, and 15 years. Measures included body 
+      image, depressive symptoms, and pubertal development; we also measured BMI at 
+      each age. The data were fitted to a model of eating disorder symptom development 
+      to help us understand the role of puberty, adiposity, body dissatisfaction, 
+      depressive symptoms, and previous eating disorder symptoms. We found that 
+      previous eating disorder symptoms were the strongest predictor of eating disorder 
+      symptoms at 15, and that depressive symptoms prospectively predicted eating 
+      disorder symptoms in girls. We furthermore found that depressive symptoms at 12 
+      partially mediated the relationship between body dissatisfaction at 12 and eating 
+      disorder symptoms at 15 in girls. Pubertal development predicted concurrent 
+      eating disorder symptoms at 12 in girls but not boys. Overall, our findings 
+      support the roles of pubertal development, body dissatisfaction, and depressive 
+      symptoms in the pathogenesis of eating disorder symptoms across puberty. They add 
+      to growing evidence that there are different pathways to eating disorder symptoms 
+      in girls and boys.
+CI  - Copyright © 2025 The Author(s). Published by Elsevier Ltd.. All rights reserved.
+FAU - Hanson, Louise N
+AU  - Hanson LN
+AD  - Department of Psychology, Durham University, South Road, Durham, DH1 3LE, UK. 
+      Electronic address: louise.n.hanson@durham.ac.
+FAU - Adamson, Ashley J
+AU  - Adamson AJ
+AD  - Human Nutrition and Exercise Research Centre, Newcastle University, Framlington 
+      Place, Newcastle upon Tyne, NE2 4HH, UK; Population Health Sciences Institute, 
+      Newcastle University, Framlington Place, Newcastle upon Tyne, NE2 4HH, UK.
+FAU - Basterfield, Laura
+AU  - Basterfield L
+AD  - Human Nutrition and Exercise Research Centre, Newcastle University, Framlington 
+      Place, Newcastle upon Tyne, NE2 4HH, UK; Population Health Sciences Institute, 
+      Newcastle University, Framlington Place, Newcastle upon Tyne, NE2 4HH, UK.
+FAU - Reilly, John J
+AU  - Reilly JJ
+AD  - Department of Psychological Sciences and Health, University of Strathclyde, 
+      Graham Hills Building, 50 George Street, Glasgow, G1 1QE, UK.
+FAU - Janssen, Xanne
+AU  - Janssen X
+AD  - Department of Psychological Sciences and Health, University of Strathclyde, 
+      Graham Hills Building, 50 George Street, Glasgow, G1 1QE, UK.
+FAU - Pearce, Mark S
+AU  - Pearce MS
+AD  - Population Health Sciences Institute, Newcastle University, Framlington Place, 
+      Newcastle upon Tyne, NE2 4HH, UK.
+FAU - Boothroyd, Lynda G
+AU  - Boothroyd LG
+AD  - Department of Psychology, Durham University, South Road, Durham, DH1 3LE, UK.
+FAU - Evans, Elizabeth H
+AU  - Evans EH
+AD  - Department of Psychology, Durham University, South Road, Durham, DH1 3LE, UK.
+LA  - eng
+PT  - Journal Article
+DEP - 20250526
+PL  - England
+TA  - Appetite
+JT  - Appetite
+JID - 8006808
+SB  - IM
+MH  - Humans
+MH  - Female
+MH  - Male
+MH  - *Feeding and Eating Disorders/psychology/etiology/epidemiology
+MH  - Adolescent
+MH  - Longitudinal Studies
+MH  - Risk Factors
+MH  - Child
+MH  - Depression/complications/psychology
+MH  - Puberty/psychology
+MH  - Body Mass Index
+MH  - *Body Image/psychology
+MH  - Surveys and Questionnaires
+MH  - Prospective Studies
+MH  - Body Dissatisfaction
+MH  - Self Report
+MH  - Birth Cohort
+OTO - NOTNLM
+OT  - Adolescent
+OT  - Body dissatisfaction
+OT  - Depression
+OT  - Eating disorders
+OT  - Longitudinal
+OT  - Puberty
+COIS- Declaration of competing interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2025/05/29 00:27
+MHDA- 2025/09/08 00:33
+CRDT- 2025/05/28 19:29
+PHST- 2025/01/29 00:00 [received]
+PHST- 2025/04/11 00:00 [revised]
+PHST- 2025/05/22 00:00 [accepted]
+PHST- 2025/09/08 00:33 [medline]
+PHST- 2025/05/29 00:27 [pubmed]
+PHST- 2025/05/28 19:29 [entrez]
+AID - S0195-6663(25)00302-2 [pii]
+AID - 10.1016/j.appet.2025.108149 [doi]
+PST - ppublish
+SO  - Appetite. 2025 Oct 1;214:108149. doi: 10.1016/j.appet.2025.108149. Epub 2025 May 
+      26.
+
+PMID- 41308823
+OWN - NLM
+STAT- Publisher
+LR  - 20251216
+IS  - 1542-2224 (Electronic)
+IS  - 1067-2516 (Linking)
+DP  - 2025 Nov 25
+TI  - Midterm outcomes of first metatarsophalangeal joint arthrodesis using memory 
+      staples.
+LID - S1067-2516(25)00340-0 [pii]
+LID - 10.1053/j.jfas.2025.11.017 [doi]
+AB  - INTRODUCTION: There is limited evidence investigating the use of memory staples 
+      for first metatarsophalangeal joint (MTPJ) arthrodesis. This study reports the 
+      midterm clinical and functional outcomes of patients who underwent the procedure. 
+      METHODS: A retrospective review of 78 first MTPJ arthrodeses carried out between 
+      2016 and 2018 in the study centre was performed. Patients were followed up via 
+      telephone call to complete the Manchester-Oxford Foot Questionnaire (MOXFQ) and 
+      service review questionnaire. RESULTS: The mean follow-up period was 6.6 ± 0.9 
+      years. The asymptomatic nonunion rate was 2.6 %. The post-operative MOXFQ-index 
+      was 12.9 ± 19.5, MOXFQ-pain 12.3 ± 22.6, MOXFQ-walking 16.3 ± 23.8 and 
+      MOXFQ-social 9.7 ± 17.3. Eighty-seven percent of patients responded to their toe 
+      being better postoperatively. Eighty-four percent of patients were satisfied with 
+      the operation. Ninety-five percent of patients felt the operation met their 
+      expectations. CONCLUSION: This study has shown that first MTPJ arthrodesis with 
+      memory staples is associated with low complication rates and good 
+      patient-reported outcomes at midterm follow-up.
+CI  - Copyright © 2025 the American College of Foot and Ankle Surgeons. Published by 
+      Elsevier Inc. All rights reserved.
+FAU - Leow, Jun Min
+AU  - Leow JM
+AD  - Edinburgh Orthopaedics, Royal Infirmary of Edinburgh, 51 Little France Crescent, 
+      Edinburgh EH16 4SA, United Kingdom. Electronic address: leowjunmin@gmail.com.
+FAU - Pearce, Michael
+AU  - Pearce M
+AD  - Edinburgh Orthopaedics, Royal Infirmary of Edinburgh, 51 Little France Crescent, 
+      Edinburgh EH16 4SA, United Kingdom.
+FAU - Lee, Wei Hao
+AU  - Lee WH
+AD  - University of Edinburgh, Little France Crescent, EH16 4TJ, Edinburgh, United 
+      Kingdom.
+FAU - Shalaby, Hisham
+AU  - Shalaby H
+AD  - Edinburgh Orthopaedics, Royal Infirmary of Edinburgh, 51 Little France Crescent, 
+      Edinburgh EH16 4SA, United Kingdom.
+FAU - McKinley, John
+AU  - McKinley J
+AD  - Edinburgh Orthopaedics, Royal Infirmary of Edinburgh, 51 Little France Crescent, 
+      Edinburgh EH16 4SA, United Kingdom.
+FAU - Thomson, Colin
+AU  - Thomson C
+AD  - Edinburgh Orthopaedics, Royal Infirmary of Edinburgh, 51 Little France Crescent, 
+      Edinburgh EH16 4SA, United Kingdom.
+LA  - eng
+PT  - Journal Article
+DEP - 20251125
+PL  - United States
+TA  - J Foot Ankle Surg
+JT  - The Journal of foot and ankle surgery : official publication of the American 
+      College of Foot and Ankle Surgeons
+JID - 9308427
+SB  - IM
+OTO - NOTNLM
+OT  - MTPJ arthrodesis
+OT  - MTPJ fusion
+OT  - memory staples
+OT  - patient reported outcomes
+EDAT- 2025/11/28 00:26
+MHDA- 2025/11/28 00:26
+CRDT- 2025/11/27 19:13
+PHST- 2025/07/08 00:00 [received]
+PHST- 2025/10/18 00:00 [revised]
+PHST- 2025/11/22 00:00 [accepted]
+PHST- 2025/11/28 00:26 [pubmed]
+PHST- 2025/11/28 00:26 [medline]
+PHST- 2025/11/27 19:13 [entrez]
+AID - S1067-2516(25)00340-0 [pii]
+AID - 10.1053/j.jfas.2025.11.017 [doi]
+PST - aheadofprint
+SO  - J Foot Ankle Surg. 2025 Nov 25:S1067-2516(25)00340-0. doi: 
+      10.1053/j.jfas.2025.11.017.
+
+PMID- 41266245
+OWN - NLM
+STAT- Publisher
+LR  - 20251120
+IS  - 1529-2401 (Electronic)
+IS  - 0270-6474 (Linking)
+DP  - 2025 Nov 20
+TI  - Discovery, Interruption, and Updating of Auditory Regularities in Memory: 
+      Evidence from Low-Frequency Brain Dynamics in Human MEG.
+LID - e0629252025 [pii]
+LID - 10.1523/JNEUROSCI.0629-25.2025 [doi]
+AB  - During passive listening, the brain maintains a hierarchy of predictive models to 
+      monitor the statistics of its surroundings. The automatic discovery of regular 
+      patterns has been associated with a gradual increase in sustained tonic M/EEG 
+      activity, sourced in auditory, hippocampal, and frontal areas - reflecting 
+      evidence accumulation and establishment of a regularity model. Conversely, when a 
+      regular pattern is interrupted, the sustained activity drops - indicating 
+      disengagement from the model. However, how such models are established in and 
+      retrieved from memory as well as the conditions under which they are activated 
+      and interrupted remain underexplored. In this MEG experiment (N=26 human 
+      participants; both sexes), we examined how neural responses related to model 
+      'establishment' and 'interruption' are influenced by (1) the rate of stimulus 
+      presentation (tone presentation rate 20 Hz vs. 40 Hz), and (2) the novelty of the 
+      experienced acoustic structure (novel vs resumed REG pattern). The results show 
+      that (1) the dynamics of model interruption and establishment are independent of 
+      stimulus presentation rate, and that (2) model establishment occurred much faster 
+      when an experienced vs novel pattern was presented after pattern interruption, 
+      suggesting re-activation of the stored original model facilitated by the 
+      hippocampus. (3) Finally, sustained response rises in response to pattern 
+      establishment and interruption were localized in auditory, hippocampal, and 
+      frontal sources, supporting top-down model information flow. These results unveil 
+      the temporal dynamics and neural network underlying the brain's construction and 
+      selection of predictive models to monitor changes in sensory 
+      statistics.Significance statement Sustained neural activity in response to 
+      statistical shifts in auditory sequences reflects how the brain integrates 
+      sensory information to build and update predictive models. The present 
+      magnetoencephalography (MEG) study aims to uncover the factors that affect this 
+      updating. Using tone-pip sequences as a controlled model system, we found that 
+      the brain tracks sequence information regardless of tempo and automatically 
+      retains a memory of previously encountered patterns, facilitating detection when 
+      they re-emerge. Source localization revealed activation in auditory, hippocampal, 
+      and frontal areas, highlighting a distributed network involved in top-down model 
+      updating and predictive processing. These findings provide new insights into the 
+      neural mechanisms of statistical learning and memory, advancing our understanding 
+      of how the brain adapts perception in dynamic environments.
+CI  - Copyright © 2025 the authors.
+FAU - Bianco, Roberta
+AU  - Bianco R
+AD  - Ear Institute, University College London, London, WC1X 8EE, United Kingdom.
+AD  - Neuroscience of Perception & Action Lab, Italian Institute of Technology (IIT), 
+      00161, Rome, Italy.
+FAU - Magami, Kaho
+AU  - Magami K
+AD  - Ear Institute, University College London, London, WC1X 8EE, United Kingdom.
+FAU - Pearce, Marcus
+AU  - Pearce M
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of 
+      London, UK.
+AD  - Department of Clinical Medicine, Aarhus University, Denmark.
+FAU - Chait, Maria
+AU  - Chait M
+AD  - Ear Institute, University College London, London, WC1X 8EE, United Kingdom.
+LA  - eng
+PT  - Journal Article
+DEP - 20251120
+PL  - United States
+TA  - J Neurosci
+JT  - The Journal of neuroscience : the official journal of the Society for 
+      Neuroscience
+JID - 8102140
+SB  - IM
+EDAT- 2025/11/21 00:26
+MHDA- 2025/11/21 00:26
+CRDT- 2025/11/20 22:02
+PHST- 2025/03/28 00:00 [received]
+PHST- 2025/08/30 00:00 [revised]
+PHST- 2025/09/09 00:00 [accepted]
+PHST- 2025/11/21 00:26 [medline]
+PHST- 2025/11/21 00:26 [pubmed]
+PHST- 2025/11/20 22:02 [entrez]
+AID - JNEUROSCI.0629-25.2025 [pii]
+AID - 10.1523/JNEUROSCI.0629-25.2025 [doi]
+PST - aheadofprint
+SO  - J Neurosci. 2025 Nov 20:e0629252025. doi: 10.1523/JNEUROSCI.0629-25.2025.
+
+PMID- 39282912
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251224
+LR  - 20251224
+IS  - 1532-8015 (Electronic)
+IS  - 1040-1334 (Linking)
+VI  - 37
+IP  - 5
+DP  - 2025 Oct-Dec
+TI  - How Might we Build an Equitable Future? Design Justice, a Counternarrative to 
+      Dominant Approaches in Medical Education.
+PG  - 599-607
+LID - 10.1080/10401334.2024.2404008 [doi]
+AB  - Phenomenon:  Marginalized individuals in medicine face many structural inequities 
+      which can have enduring consequences on their progress. Therefore, inequity must 
+      be addressed by dismantling underlying unjust policies, environments, and 
+      curricula. However, once these injustices have been taken apart, how do we build 
+      more just systems from the rubble? Many current strategies to address this 
+      question have foundational values of urgency, solutionism, and top-down 
+      leadership. Approach: This paper explores a counternarrative: Design Justice. As 
+      a set of guiding principles, Design Justice centers the experiences and 
+      perspectives of marginalized individuals and communities. These principles 
+      include mutual accountability and transparency, co-ownership, and community-led 
+      outcomes, and honoring local, traditional, Indigenous knowledge. Findings: Rooted 
+      in critical scholarship and critical design, Design Justice recognizes the 
+      interconnectedness of various forms of marginalization and works to critically 
+      examine power dynamics that exist in every design process. These co-created 
+      principles act as practical guardrails, directing progress toward justice. 
+      Insights: This paper begins with an overview of Design Justice's history in 
+      critical scholarship and critical design, providing foundational background 
+      knowledge for medical educators, scholars, and leaders in key concepts of justice 
+      and design. We explore how the Design Justice principles were developed and have 
+      been applied across sectors, highlighting its applications, including education 
+      applications. Finally, we raise critical questions about medical education 
+      prompted by Design Justice.
+FAU - Anderson, Hannah L Kakara
+AU  - Anderson HLK
+AUID- ORCID: 0000-0002-9435-1535
+AD  - Instructor of Pediatrics, University of Pennsylvania Perelman School of Medicine, 
+      and PhD candidate, Maastricht University School of Health Professions Education, 
+      Philadelphia, Pennsylvania, USA.
+FAU - Xu, Xandro
+AU  - Xu X
+AD  - Candidate for B.A. in Neuroscience, University of Pennsylvania, Philadelphia, 
+      Pennsylvania, USA.
+FAU - Edwell, April
+AU  - Edwell A
+AUID- ORCID: 0000-0001-7185-9566
+AD  - Assistant Professor of Pediatrics, University of California, San Francisco, 
+      California, USA.
+FAU - Lockwood, Laura
+AU  - Lockwood L
+AD  - Associate Program Director for the Pediatric Residency Program, University of 
+      Colorado School of Medicine, Aurora, Colorado, USA.
+FAU - Cabral, Pricilla
+AU  - Cabral P
+AD  - Research Coordinator for Medical Education, The Children's Hospital of 
+      Philadelphia, Philadelphia, Pennsylvania, USA.
+FAU - Weiss, Anna
+AU  - Weiss A
+AUID- ORCID: 0000-0002-6631-3515
+AD  - Assistant Professor of Pediatrics, University of Pennsylvania Perelman School of 
+      Medicine, Philadelphia, Pennsylvania, USA.
+FAU - Poeppelman, Rachel Stork
+AU  - Poeppelman RS
+AUID- ORCID: 0000-0002-9603-4103
+AD  - Assistant Professor of Pediatric Critical Care, University of Minnesota Masonic 
+      Children's Hospital, Minneapolis, Minnesota, USA.
+FAU - Kalata, Kathryn
+AU  - Kalata K
+AD  - Pediatric Critical Care Fellow, University of Colorado School of Medicine, 
+      Aurora, Colorado, USA.
+FAU - Shanker, A I
+AU  - Shanker AI
+AD  - Pediatric Resident, University of Colorado School of Medicine, Aurora, Colorado, 
+      USA.
+FAU - Rosenfeld, Joshua
+AU  - Rosenfeld J
+AD  - Manager, Medical Education, University of Colorado, Aurora, Colorado, USA.
+FAU - Borman-Shoap, Emily
+AU  - Borman-Shoap E
+AUID- ORCID: 0000-0001-7514-7793
+AD  - Associate Professor and Vice Chair for Education, Department of Pediatrics, 
+      University of Minnesota Medical School, Minneapolis, Minnesota, USA.
+FAU - Pearce, Matt
+AU  - Pearce M
+AD  - Assistant Professor of Pediatrics, University of Utah, Salt Lake City, Utah, USA.
+FAU - Karol, Courtney
+AU  - Karol C
+AD  - Pediatric Chief Resident, University of Colorado School of Medicine, Aurora, 
+      Colorado, USA.
+FAU - Scheurer, Johannah
+AU  - Scheurer J
+AUID- ORCID: 0000-0002-6554-4901
+AD  - Assistant Professor of Pediatrics, University of Minnesota Medical School, 
+      Minneapolis, Minnesota, USA.
+FAU - Hobday, Patricia M
+AU  - Hobday PM
+AUID- ORCID: 0000-0002-6412-8981
+AD  - Associate Professor, Department of Pediatrics, University of Minnesota Medical 
+      School, Minneapolis, Minnesota, USA.
+FAU - O'Connor, Meghan
+AU  - O'Connor M
+AD  - Associate Professor of Pediatrics and Associate Program Director, Pediatric 
+      Residency Program, University of Utah, Salt Lake City, Utah, USA.
+FAU - West, Daniel C
+AU  - West DC
+AUID- ORCID: 0000-0002-0909-4213
+AD  - Professor of Pediatrics, University of Pennsylvania Perelman School of Medicine, 
+      and Vice Chair of Education, The Children's Hospital of Philadelphia, 
+      Philadelphia, Pennsylvania, USA.
+FAU - Balmer, Dorene F
+AU  - Balmer DF
+AUID- ORCID: 0000-0001-6805-4062
+AD  - Professor of Pediatrics, University of Pennsylvania Perelman School of Medicine, 
+      and Co-Director of Research on Pediatric Education, The Children's Hospital of 
+      Philadelphia, Philadelphia, Pennsylvania, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20240916
+PL  - United States
+TA  - Teach Learn Med
+JT  - Teaching and learning in medicine
+JID - 8910884
+SB  - IM
+MH  - Humans
+MH  - *Social Justice
+MH  - *Education, Medical
+OTO - NOTNLM
+OT  - Justice
+OT  - design
+OT  - diversity
+OT  - equity
+OT  - inclusion
+EDAT- 2024/09/17 10:46
+MHDA- 2025/12/24 07:43
+CRDT- 2024/09/16 07:33
+PHST- 2025/12/24 07:43 [medline]
+PHST- 2024/09/17 10:46 [pubmed]
+PHST- 2024/09/16 07:33 [entrez]
+AID - 10.1080/10401334.2024.2404008 [doi]
+PST - ppublish
+SO  - Teach Learn Med. 2025 Oct-Dec;37(5):599-607. doi: 10.1080/10401334.2024.2404008. 
+      Epub 2024 Sep 16.
+
+PMID- 41370097
+OWN - NLM
+STAT- Publisher
+LR  - 20251210
+IS  - 1362-4962 (Electronic)
+IS  - 0305-1048 (Linking)
+DP  - 2025 Dec 10
+TI  - Expression Atlas in 2026: enabling FAIR and open expression data through 
+      community collaboration and integration.
+LID - gkaf1238 [pii]
+LID - 10.1093/nar/gkaf1238 [doi]
+AB  - Expression Atlas (https://www.ebi.ac.uk/gxa/home) is EMBL-EBI's comprehensive 
+      knowledgebase for gene and protein expression across tissues, cell types, 
+      conditions, and multiple species. Since our last update, Expression Atlas has 
+      expanded substantially in both content and functionality, now comprising >4500 
+      studies from 67 species, with increased proteomics coverage and updated 
+      Genotype-Tissue Expression (GTEx) tissue profiles. The resource also includes 
+      hundreds of single-cell RNA-seq experiments spanning 21 species, among them 
+      externally analysed community datasets such as Tabula Sapiens and GTEx 
+      single-nucleus profiles, allowing exploration of curated atlases while 
+      maintaining their original analytical framework. Key methodological advances 
+      include a new marker gene analysis module for bulk baseline experiments, 
+      alongside workflow updates that improve reproducibility. Expression Atlas data 
+      are integrated into EMBL-EBI resources such as Ensembl, UniProt, and Europe PMC 
+      and disseminated through collaboration with model organism communities such as 
+      FlyBase and Gramene. The resource also supports translational research through 
+      the European Diagnostic Transcriptomic Library and integration with the Open 
+      Targets platform. Future directions include modernizing analysis pipelines, 
+      enhancing programmatic access, and delivering AI-ready data formats, 
+      strengthening Expression Atlas as a findable, accessible, interoperable, and 
+      reusable (FAIR) community-driven resource for both fundamental and translational 
+      discovery.
+CI  - © The Author(s) 2025. Published by Oxford University Press.
+FAU - Madrigal, Pedro
+AU  - Madrigal P
+AUID- ORCID: 0000-0003-1959-8199
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Thanki, Anil S
+AU  - Thanki AS
+AUID- ORCID: 0000-0002-8941-444X
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Fexova, Silvie
+AU  - Fexova S
+AUID- ORCID: 0000-0003-3440-1876
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Yu, Iris D
+AU  - Yu ID
+AUID- ORCID: 0000-0003-3627-2393
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Chatzigeorgiou, Arsenios
+AU  - Chatzigeorgiou A
+AUID- ORCID: 0000-0002-0608-0553
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Zucchi, Ida
+AU  - Zucchi I
+AUID- ORCID: 0000-0002-4900-7575
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Marugan Calles, Jose C
+AU  - Marugan Calles JC
+AUID- ORCID: 0000-0003-3779-8581
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Vilmovsky, Liora
+AU  - Vilmovsky L
+AUID- ORCID: 0000-0001-9342-749X
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Khen, Amnon
+AU  - Khen A
+AUID- ORCID: 0000-0001-8792-0878
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Zhao, Lingyun
+AU  - Zhao L
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Erdos, Karoly
+AU  - Erdos K
+AUID- ORCID: 0000-0003-3063-8745
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Kurri, Sandeep R
+AU  - Kurri SR
+AUID- ORCID: 0000-0002-2283-3164
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Selvakumar, Sandeep
+AU  - Selvakumar S
+AUID- ORCID: 0000-0001-7301-3011
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Kumbham, Upendra
+AU  - Kumbham U
+AUID- ORCID: 0000-0001-9364-6588
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Prakash, Ananth
+AU  - Prakash A
+AUID- ORCID: 0000-0001-5799-9618
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Wang, Shengbo
+AU  - Wang S
+AUID- ORCID: 0000-0001-5034-6374
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Green, Andrew
+AU  - Green A
+AUID- ORCID: 0000-0002-8297-0953
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Ribas, Carlos Eduardo
+AU  - Ribas CE
+AUID- ORCID: 0000-0002-9572-273X
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Sweeney, Blake
+AU  - Sweeney B
+AUID- ORCID: 0000-0002-6497-2883
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Alegbe, Tobi
+AU  - Alegbe T
+AUID- ORCID: 0000-0003-1622-0502
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+AD  - OpenTargets, EMBL-EBI, Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Suveges, Daniel
+AU  - Suveges D
+AUID- ORCID: 0000-0003-4133-0447
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+AD  - OpenTargets, EMBL-EBI, Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Hemrom, Anmol
+AU  - Hemrom A
+AUID- ORCID: 0000-0003-1770-0401
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Gomez Gutierrez, David E
+AU  - Gomez Gutierrez DE
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Insua, Santiago
+AU  - Insua S
+AUID- ORCID: 0000-0002-9247-243X
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Jeffryes, Matt
+AU  - Jeffryes M
+AUID- ORCID: 0000-0001-9868-6271
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Pearce, Matt
+AU  - Pearce M
+AUID- ORCID: 0000-0001-7037-2422
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Basutkar, Prasad
+AU  - Basutkar P
+AUID- ORCID: 0000-0001-8616-2585
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Kaforou, Myrsini
+AU  - Kaforou M
+AUID- ORCID: 0000-0001-9878-4007
+AD  - Section of Paediatric Infectious Disease, Department of Infectious Disease, and 
+      Centre for Paediatrics and Child Health, Imperial College London, London SW7 2AZ, 
+      United Kingdom.
+FAU - Cunnington, Aubrey
+AU  - Cunnington A
+AUID- ORCID: 0000-0002-1305-3529
+AD  - Section of Paediatric Infectious Disease, Department of Infectious Disease, and 
+      Centre for Paediatrics and Child Health, Imperial College London, London SW7 2AZ, 
+      United Kingdom.
+FAU - Levin, Michael
+AU  - Levin M
+AUID- ORCID: 0000-0003-2767-6919
+AD  - Section of Paediatric Infectious Disease, Department of Infectious Disease, and 
+      Centre for Paediatrics and Child Health, Imperial College London, London SW7 2AZ, 
+      United Kingdom.
+FAU - Kumari, Sunita
+AU  - Kumari S
+AUID- ORCID: 0000-0002-6605-6985
+AD  - Cold Spring Harbor Laboratory, 1 Bungtown Road, Cold Spring Harbor, NY 11724, 
+      United States.
+FAU - Ware, Doreen
+AU  - Ware D
+AUID- ORCID: 0000-0002-8125-3821
+AD  - Cold Spring Harbor Laboratory, 1 Bungtown Road, Cold Spring Harbor, NY 11724, 
+      United States.
+FAU - Goutte-Gattat, Damien
+AU  - Goutte-Gattat D
+AUID- ORCID: 0000-0002-6095-8718
+AD  - FlyBase-Cambridge, Department of Physiology, Development and Neuroscience, 
+      University of Cambridge, Downing Street, Cambridge CB2 3DY, United Kingdom.
+FAU - Röper, Katja
+AU  - Röper K
+AD  - FlyBase-Cambridge, Department of Physiology, Development and Neuroscience, 
+      University of Cambridge, Downing Street, Cambridge CB2 3DY, United Kingdom.
+FAU - Brown, Nicholas H
+AU  - Brown NH
+AUID- ORCID: 0000-0002-8958-7017
+AD  - FlyBase-Cambridge, Department of Physiology, Development and Neuroscience, 
+      University of Cambridge, Downing Street, Cambridge CB2 3DY, United Kingdom.
+FAU - Hu, Yanhui
+AU  - Hu Y
+AUID- ORCID: 0000-0003-1494-1402
+AD  - Department of Genetics, Harvard Medical School, Boston, MA 02115, United States.
+FAU - Perrimon, Norbert
+AU  - Perrimon N
+AUID- ORCID: 0000-0001-7542-472X
+AD  - Department of Genetics, Harvard Medical School, Boston, MA 02115, United States.
+FAU - Papatheodorou, Irene
+AU  - Papatheodorou I
+AUID- ORCID: 0000-0001-7270-5470
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Brazma, Alvis
+AU  - Brazma A
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Hermjakob, Henning
+AU  - Hermjakob H
+AUID- ORCID: 0000-0001-8479-0262
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Harrison, Melissa
+AU  - Harrison M
+AUID- ORCID: 0000-0003-3523-4408
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Ocaña, David
+AU  - Ocaña D
+AUID- ORCID: 0000-0003-3298-4799
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Ochoa, David
+AU  - Ochoa D
+AUID- ORCID: 0000-0003-1857-278X
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+AD  - OpenTargets, EMBL-EBI, Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - McDonagh, Ellen M
+AU  - McDonagh EM
+AUID- ORCID: 0000-0001-5806-6174
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+AD  - OpenTargets, EMBL-EBI, Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+AD  - Wellcome Trust Sanger Institute, Wellcome Genome Campus, Hinxton CB10 1SD, United 
+      Kingdom.
+FAU - Bateman, Alex
+AU  - Bateman A
+AUID- ORCID: 0000-0002-6982-4660
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Keane, Thomas
+AU  - Keane T
+AUID- ORCID: 0000-0001-7532-6898
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Vizcaíno, Juan Antonio
+AU  - Vizcaíno JA
+AUID- ORCID: 0000-0002-3905-4335
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+FAU - Ernst, Christina
+AU  - Ernst C
+AUID- ORCID: 0000-0002-3569-2209
+AD  - European Molecular Biology Laboratory, European Bioinformatics Institute 
+      (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, United Kingdom.
+LA  - eng
+GR  - 848196/European Union's Horizon/
+GR  - WT_/Wellcome Trust/United Kingdom
+GR  - BB/T014563/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - BB/T014008/1/BB_/Biotechnology and Biological Sciences Research Council/United 
+      Kingdom
+GR  - BB/X001911/1/DIAeXchange/
+GR  - BB/T019670/1/GRAPPA/
+GR  - 1903-03 783/Leona M. and Harry B. Helmsley CharitableTrust's Human Gut Cell 
+      Atlas/
+GR  - European Molecular Biology Laboratory/
+PT  - Journal Article
+DEP - 20251210
+PL  - England
+TA  - Nucleic Acids Res
+JT  - Nucleic acids research
+JID - 0411011
+SB  - IM
+EDAT- 2025/12/10 19:21
+MHDA- 2025/12/10 19:21
+CRDT- 2025/12/10 12:03
+PHST- 2025/09/15 00:00 [received]
+PHST- 2025/10/16 00:00 [revised]
+PHST- 2025/10/16 00:00 [accepted]
+PHST- 2025/12/10 19:21 [medline]
+PHST- 2025/12/10 19:21 [pubmed]
+PHST- 2025/12/10 12:03 [entrez]
+AID - 8376685 [pii]
+AID - 10.1093/nar/gkaf1238 [doi]
+PST - aheadofprint
+SO  - Nucleic Acids Res. 2025 Dec 10:gkaf1238. doi: 10.1093/nar/gkaf1238.
+
+PMID- 41240806
+OWN - NLM
+STAT- Publisher
+LR  - 20251115
+IS  - 1873-7838 (Electronic)
+IS  - 0010-0277 (Linking)
+VI  - 268
+DP  - 2025 Nov 14
+TI  - Abstract representations underlie rhythm perception and production: Evidence from 
+      a probabilistic model of temporal structure.
+PG  - 106345
+LID - S0010-0277(25)00286-0 [pii]
+LID - 10.1016/j.cognition.2025.106345 [doi]
+AB  - Rhythm, such as in music, contains structure in the form of rhythmic patterns: 
+      the more or less predictable successions of longer and shorter intervals (i.e., 
+      the "morse code" of the rhythm). Listeners can use rhythmic patterns to predict 
+      the timing of sounds and guide their perception and action. It is still unclear 
+      how rhythmic patterns are represented in the human mind. Here, we used a 
+      probabilistic model of auditory expectations to simulate the perception and 
+      production of rhythmic patterns. We modelled expectations in rhythmic sequences 
+      at three different levels of abstraction: as the predictability of absolute 
+      inter-onset intervals (IOI), ratios between successive intervals (ratio), and the 
+      direction of change of successive intervals (contour). Subsequently, we selected 
+      rhythms that varied maximally in their modelled predictability across the three 
+      levels of abstraction for three behavioral tasks: a target detection task in 
+      which the rhythm was not task-relevant (implicit task), a complexity rating task 
+      (explicit task), and a tapping task (motor task). We found that both ratio and 
+      contour affected behavioral responses across all tasks, with the largest effects 
+      in the explicit rating task. IOI only affected responses for the explicit and 
+      motor tasks, where the rhythm was task-relevant, and to a greater extent when an 
+      imprecise, categorical representation of IOI was assumed. These findings suggest 
+      that humans rely mostly on imprecise representations of rhythmic patterns, but 
+      may flexibly adapt their representation based on task demands.
+CI  - Copyright © 2025 The Authors. Published by Elsevier B.V. All rights reserved.
+FAU - Bouwer, Fleur L
+AU  - Bouwer FL
+AD  - Cognitive Psychology Unit, Institute of Psychology & Leiden Institute for Brain 
+      and Cognition, Leiden University, the Netherlands; Amsterdam Brain and Cognition, 
+      University of Amsterdam, the Netherlands; Department of Psychology, University of 
+      Amsterdam, the Netherlands. Electronic address: f.l.bouwer@fsw.leidenuniv.nl.
+FAU - Damsma, Atser
+AU  - Damsma A
+AD  - Amsterdam Brain and Cognition, University of Amsterdam, the Netherlands; Music 
+      Cognition Group, Institute for Logic, Language and Computation, University of 
+      Amsterdam, The Netherlands; Conservatorium van Amsterdam, Amsterdam University of 
+      the Arts, the Netherlands.
+FAU - Kaplan, Thomas M
+AU  - Kaplan TM
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of 
+      London, United Kingdom.
+FAU - Sarvestani, Mohsen Ghorashi
+AU  - Sarvestani MG
+AD  - Department of Psychology, University of Amsterdam, the Netherlands.
+FAU - Pearce, Marcus T
+AU  - Pearce MT
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of 
+      London, United Kingdom; Department of Clinical Medicine, Aarhus University, 
+      Denmark.
+LA  - eng
+PT  - Journal Article
+DEP - 20251114
+PL  - Netherlands
+TA  - Cognition
+JT  - Cognition
+JID - 0367541
+SB  - IM
+OTO - NOTNLM
+OT  - Complexity
+OT  - Music
+OT  - Pattern
+OT  - Probabilistic modelling
+OT  - Rhythm
+OT  - Tapping
+OT  - Temporal expectations
+COIS- Declaration of competing interest The authors declare no competing interests.
+EDAT- 2025/11/16 00:27
+MHDA- 2025/11/16 00:27
+CRDT- 2025/11/15 18:11
+PHST- 2025/04/04 00:00 [received]
+PHST- 2025/08/12 00:00 [revised]
+PHST- 2025/10/09 00:00 [accepted]
+PHST- 2025/11/16 00:27 [medline]
+PHST- 2025/11/16 00:27 [pubmed]
+PHST- 2025/11/15 18:11 [entrez]
+AID - S0010-0277(25)00286-0 [pii]
+AID - 10.1016/j.cognition.2025.106345 [doi]
+PST - aheadofprint
+SO  - Cognition. 2025 Nov 14;268:106345. doi: 10.1016/j.cognition.2025.106345.
+
+PMID- 41288300
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251125
+LR  - 20251128
+IS  - 1460-9568 (Electronic)
+IS  - 0953-816X (Print)
+IS  - 0953-816X (Linking)
+VI  - 62
+IP  - 10
+DP  - 2025 Nov
+TI  - The Effect of Previously Encountered Sensory Information on Neural 
+      Representations of Predictability: Evidence From Human EEG.
+PG  - e70300
+LID - 10.1111/ejn.70300 [doi]
+LID - e70300
+AB  - Accumulating evidence suggests that the brain continuously monitors the 
+      predictability of rapidly evolving sound sequences, even when they are not 
+      behaviorally relevant. An increasing body of empirical evidence links sustained 
+      tonic M/EEG activity to evidence accumulation and tracking the predictability, or 
+      inferred precision, of the auditory stimulus. However, it remains unclear 
+      whether, and how, this process depends on auditory contextual memory. We 
+      investigated how the history of sound sequences influences the neural 
+      representation of ongoing regularity under different structural contexts. We 
+      recorded EEG responses from naïve participants passively listening to sequences 
+      of 50-ms tone-pips across two experiments and compared these responses to 
+      predictions from ideal observer models with varying memory spans. In Experiment 1 
+      (N = 26; both sexes), a regularly repeating sequence of 10 tones transitioned 
+      directly to a different regular sequence. In Experiment 2 (N = 28; both sexes), 
+      the same regular sequence was repeated after an intervening random segment. 
+      Results showed that in Experiment 1, neural responses were best explained by 
+      models with minimal memory. In contrast, in Experiment 2, inferred predictability 
+      of the resumed sequence was influenced by the intervening random tones, even 
+      several seconds after the interruption, indicating that the brain retains 
+      contextual memory over time. This dissociation implies that the brain can 
+      dynamically adjust its strategy based on inferred environmental 
+      structure-resetting context when interruptions signal change and preserving 
+      context when patterns are likely to resume.
+CI  - © 2025 The Author(s). European Journal of Neuroscience published by Federation of 
+      European Neuroscience Societies and John Wiley & Sons Ltd.
+FAU - Magami, Kaho
+AU  - Magami K
+AUID- ORCID: 0000-0002-6853-3191
+AD  - Ear Institute, University College London, London, UK.
+FAU - Bianco, Roberta
+AU  - Bianco R
+AUID- ORCID: 0000-0001-9613-8933
+AD  - Ear Institute, University College London, London, UK.
+AD  - Neuroscience of Perception & Action Lab, Italian Institute of Technology (IIT), 
+      Rome, Italy.
+FAU - Hall, Edward
+AU  - Hall E
+AUID- ORCID: 0000-0002-8268-5052
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of 
+      London, London, UK.
+AD  - Digital and Cognitive Musicology Lab, École Polytechnique Fédérale de Lausanne, 
+      Lausanne, Switzerland.
+FAU - Pearce, Marcus
+AU  - Pearce M
+AUID- ORCID: 0000-0002-1282-431X
+AD  - School of Electronic Engineering and Computer Science, Queen Mary University of 
+      London, London, UK.
+AD  - Department of Clinical Medicine, Aarhus University, Denmark.
+FAU - Chait, Maria
+AU  - Chait M
+AUID- ORCID: 0000-0002-7808-3593
+AD  - Ear Institute, University College London, London, UK.
+LA  - eng
+GR  - Japan Student Services Organization/
+GR  - BB_/Biotechnology and Biological Sciences Research Council/United Kingdom
+PT  - Journal Article
+PL  - France
+TA  - Eur J Neurosci
+JT  - The European journal of neuroscience
+JID - 8918110
+SB  - IM
+MH  - Humans
+MH  - Male
+MH  - Female
+MH  - *Auditory Perception/physiology
+MH  - Electroencephalography
+MH  - Adult
+MH  - Young Adult
+MH  - Acoustic Stimulation
+MH  - *Memory/physiology
+MH  - *Brain/physiology
+PMC - PMC12645806
+OTO - NOTNLM
+OT  - EEG
+OT  - auditory memory
+OT  - auditory scene analysis
+OT  - predictive coding
+OT  - regularity encoding
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/11/25 13:55
+MHDA- 2025/11/25 13:56
+PMCR- 2025/11/25
+CRDT- 2025/11/25 08:22
+PHST- 2025/09/29 00:00 [revised]
+PHST- 2025/06/09 00:00 [received]
+PHST- 2025/10/13 00:00 [accepted]
+PHST- 2025/11/25 13:56 [medline]
+PHST- 2025/11/25 13:55 [pubmed]
+PHST- 2025/11/25 08:22 [entrez]
+PHST- 2025/11/25 00:00 [pmc-release]
+AID - EJN70300 [pii]
+AID - 10.1111/ejn.70300 [doi]
+PST - ppublish
+SO  - Eur J Neurosci. 2025 Nov;62(10):e70300. doi: 10.1111/ejn.70300.
+
+PMID- 41316862
+OWN - NLM
+STAT- Publisher
+LR  - 20251129
+IS  - 1943-2631 (Electronic)
+IS  - 0016-6731 (Linking)
+DP  - 2025 Nov 29
+TI  - Deletion of Elongator Protein 1 (Elp1) relieves heterochromatin defects in a Pol 
+      II mutant of Schizosaccharomyces pombe.
+LID - iyaf258 [pii]
+LID - 10.1093/genetics/iyaf258 [doi]
+AB  - Heterochromatin is a repressive epigenetic state that suppresses transcription 
+      and safeguards genomic integrity. However, the full mechanism of its regulation 
+      remains elusive. Here, we focus on a previously described RNA polymerase II (Pol 
+      II) variant called m203 in Schizosaccharomyces pombe, which has a single 
+      substitution mutation within the Rpb2 subunit of Pol II (rpb2-N44Y) that reduces 
+      RNAi-dependent heterochromatin at a pericentromeric reporter locus. Through 
+      CRISPR-Cas9 site-directed mutagenesis, we find that rpb2-N44Y is a 
+      gain-of-function mutation. Furthermore, the heterochromatin defects of the m203 
+      variant require a subunit of the Elongator complex called Elongator Protein 1 
+      (Elp1), a protein that canonically promotes mcm5s2U34 tRNA modifications. While 
+      the single knockout of Elp1 in the m203 strain majorly restored heterochromatin 
+      formation, single knockouts of the Elp3 or the Elp5 subunits of Elongator showed 
+      only modest effects. Furthermore, mcm5s2 U34 tRNA modifications are dispensable 
+      for Elp1-dependent heterochromatin. In contrast, the heterochromatin required 
+      core factors that are critical for heterochromatin formation, including protein 
+      mediators of the RNA interference (RNAi) pathway and H3K9 methylation. Overall, 
+      our study reveals two distinct Rpb2-centric pathways, via RNAi or Elp1, that can 
+      positively or negatively regulate heterochromatin, respectively. Furthermore, our 
+      findings reveal a chromatin function for Elp1 that does not rely on 
+      Elongator-dependent mcm5s2U34 tRNA modifications. This work expands our 
+      understanding of how Elp1 can influence chromatin biology.
+CI  - © The Author(s) 2025. Published by Oxford University Press on behalf of The 
+      Genetics Society of America.
+FAU - Nirmal, Mamta B
+AU  - Nirmal MB
+AUID- ORCID: 0000-0002-0473-2167
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+FAU - Pearce, Maya E
+AU  - Pearce ME
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+FAU - Liu, Cameron T
+AU  - Liu CT
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+FAU - Finkel, Jared M
+AU  - Finkel JM
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+FAU - Darrow, Katherine S
+AU  - Darrow KS
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+FAU - Vo, Tommy V
+AU  - Vo TV
+AUID- ORCID: 0000-0002-2750-7640
+AD  - Department of Biochemistry and Molecular Biology, College of Human Medicine, 
+      Michigan State University, East Lansing, MI 48824, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20251129
+PL  - United States
+TA  - Genetics
+JT  - Genetics
+JID - 0374636
+SB  - IM
+OTO - NOTNLM
+OT  - Elp1
+OT  - RNAi
+OT  - Rpb2
+OT  - fission yeast
+OT  - heterochromatin
+EDAT- 2025/11/29 06:28
+MHDA- 2025/11/29 06:28
+CRDT- 2025/11/29 04:22
+PHST- 2025/07/10 00:00 [received]
+PHST- 2025/11/17 00:00 [revised]
+PHST- 2025/11/29 06:28 [medline]
+PHST- 2025/11/29 06:28 [pubmed]
+PHST- 2025/11/29 04:22 [entrez]
+AID - 8357218 [pii]
+AID - 10.1093/genetics/iyaf258 [doi]
+PST - aheadofprint
+SO  - Genetics. 2025 Nov 29:iyaf258. doi: 10.1093/genetics/iyaf258.

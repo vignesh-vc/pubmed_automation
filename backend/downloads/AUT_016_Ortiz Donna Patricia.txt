@@ -1,0 +1,5416 @@
+PMID- 41067238
+OWN - NLM
+STAT- Publisher
+LR  - 20251009
+IS  - 1474-4457 (Electronic)
+IS  - 1473-3099 (Linking)
+DP  - 2025 Oct 6
+TI  - The Emerging Resistance Index: tracking early resistance to new antibiotics.
+LID - S1473-3099(25)00501-8 [pii]
+LID - 10.1016/S1473-3099(25)00501-8 [doi]
+AB  - The high clinical burden of antimicrobial resistance (AMR) and the dwindling 
+      antibiotic pipeline demand standardised tools to monitor resistance development 
+      to new antibiotics. The Emerging Resistance Index (ERI) is a novel quantitative 
+      tool designed to track resistance to newly developed antibiotics. The ERI 
+      incorporates various parameters: AMR pooled proportions and trends, availability 
+      of AMR and antimicrobial consumption surveillance systems, time lag between 
+      antibiotic approval and resistance detection, and the average annual number of 
+      outbreaks caused by resistant strains. AMR and antimicrobial consumption data on 
+      13 new antibiotics were extracted by reviewing the literature and the reports 
+      from 38 surveillance systems included in the European Clinical Research Alliance 
+      on Infectious Diseases-The Epidemiology Network central data repository, 
+      encompassing 27 EU countries, four European Free Trade Association countries, and 
+      the UK. Our analysis revealed rapid resistance development to all new 
+      Gram-negative-targeting antibiotics, with particularly high ERI values for 
+      imipenem-relebactam and cefiderocol. Combinations of old β-lactams with novel 
+      inhibitors were especially prone to rapid resistance development. The ERI could 
+      offer a quantitative and dynamic tool for monitoring resistance trends. Also, the 
+      ERI could support more timely surveillance efforts, inform antibiotic policy 
+      decisions, and aid in prioritising antibiotic research and development.
+CI  - Copyright © 2025 Elsevier Ltd. All rights reserved, including those for text and 
+      data mining, AI training, and similar technologies.
+FAU - Garlasco, Jacopo
+AU  - Garlasco J
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Arieti, Fabiana
+AU  - Arieti F
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Morra, Matteo
+AU  - Morra M
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Tebon, Maela
+AU  - Tebon M
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Ortiz, Diego
+AU  - Ortiz D
+AD  - Department of Internal Medicine I, Section of Infectious Diseases, University 
+      Hospital Tübingen, Tübingen, Germany.
+FAU - Pezzani, Maria Diletta
+AU  - Pezzani MD
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Odoj, Karin
+AU  - Odoj K
+AD  - Department of Internal Medicine I, Section of Infectious Diseases, University 
+      Hospital Tübingen, Tübingen, Germany.
+FAU - Manco, Federica
+AU  - Manco F
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Cassini, Alessandro
+AU  - Cassini A
+AD  - Cantonal Office of Health, Geneva, Switzerland.
+FAU - Harbarth, Stephan
+AU  - Harbarth S
+AD  - Infection Control Program and WHO Collaborating Center, Geneva University 
+      Hospitals and Faculty of Medicine, Geneva, Switzerland.
+FAU - Presterl, Elisabeth
+AU  - Presterl E
+AD  - Department of Hospital Epidemiology and Infection Control, Medical University of 
+      Vienna, Vienna, Austria.
+FAU - Carevic, Biljana
+AU  - Carevic B
+AD  - Special Advisor for Infection Prevention and Control, Oslo University Hospital, 
+      Oslo, Norway.
+FAU - Kahlmeter, Gunnar
+AU  - Kahlmeter G
+AD  - Department of Clinical Microbiology, Central Hospital, Växjö, Sweden.
+FAU - Thursky, Karin
+AU  - Thursky K
+AD  - National Centre for Antimicrobial Stewardship, Department of Infectious Diseases, 
+      Melbourne Medical School, University of Melbourne, Melbourne, VIC, Australia.
+FAU - Morelli, Paola
+AU  - Morelli P
+AD  - Infectious Diseases Unit, Humanitas Research Hospital, Milan, Italy.
+FAU - Hagel, Stefan
+AU  - Hagel S
+AD  - Institute for Infectious Diseases and Infection Control, Jena University 
+      Hospital-Friedrich Schiller University, Jena, Germany.
+FAU - Savoldi, Alessia
+AU  - Savoldi A
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy.
+FAU - Tacconelli, Evelina
+AU  - Tacconelli E
+AD  - Department of Diagnostics and Public Health, Infectious Diseases Division, 
+      University of Verona, Verona, Italy. Electronic address: 
+      evelina.tacconelli@univr.it.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20251006
+PL  - United States
+TA  - Lancet Infect Dis
+JT  - The Lancet. Infectious diseases
+JID - 101130150
+SB  - IM
+COIS- Declaration of interests The Epidemiology Network (EPI-Net) is funded by the 
+      ECRAID-Base consortium. The ECRAID-Base EPI-Net project received funding from the 
+      EU's Horizon 2020 research and innovation programme (grant agreement: 965313). 
+      There was no direct involvement of the funding source in the design of the Review 
+      and in the publication process. SHage has received honoraria for lectures, 
+      presentations, and travel support from InfectoPharm, Pfizer, Philips, Advanz, 
+      Beckman Coulter, Thermo Fisher Scientific, Shionogi, Tillots, and Merck Sharp 
+      Dohme; and has participated in a monitoring or advisory board for Advanz, 
+      Shionogi, and Pfizer. SHar has received grants and contracts from the EU, Swiss 
+      National Science Foundation, Moderna, the University of Geneva, and University 
+      Hospital of Geneva. EP has been the Chair of the European Society of Clinical 
+      Microbiology and Infectious Diseases (ESCMID) study group on nosocomial 
+      infections. All other authors declare no competing interests.
+EDAT- 2025/10/10 00:29
+MHDA- 2025/10/10 00:29
+CRDT- 2025/10/09 18:52
+PHST- 2025/05/18 00:00 [received]
+PHST- 2025/08/02 00:00 [revised]
+PHST- 2025/08/04 00:00 [accepted]
+PHST- 2025/10/10 00:29 [medline]
+PHST- 2025/10/10 00:29 [pubmed]
+PHST- 2025/10/09 18:52 [entrez]
+AID - S1473-3099(25)00501-8 [pii]
+AID - 10.1016/S1473-3099(25)00501-8 [doi]
+PST - aheadofprint
+SO  - Lancet Infect Dis. 2025 Oct 6:S1473-3099(25)00501-8. doi: 
+      10.1016/S1473-3099(25)00501-8.
+
+PMID- 41298377
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251126
+LR  - 20251202
+IS  - 2041-1723 (Electronic)
+IS  - 2041-1723 (Linking)
+VI  - 16
+IP  - 1
+DP  - 2025 Nov 26
+TI  - Investigating the neuronal role of the proteasomal ATPase subunit gene PSMC5 in 
+      neurodevelopmental proteasomopathies.
+PG  - 10545
+LID - 10.1038/s41467-025-65556-8 [doi]
+LID - 10545
+AB  - Neurodevelopmental proteasomopathies are a group of disorders caused by variants 
+      in proteasome subunit genes, that disrupt protein homeostasis and brain 
+      development through poorly characterized mechanisms. Here, we report 26 distinct 
+      variants in PSMC5, encoding the AAA⁺ ATPase subunit PSMC5/RPT6, in individuals 
+      with syndromic neurodevelopmental conditions. Combining genetic, multi-omics and 
+      biochemical approaches across cellular models and Drosophila, we unveil the 
+      essential role of proteasomes in sustaining key cellular processes. Loss of 
+      PSMC5/RPT6 function impairs proteasome activity, leading to protein aggregation, 
+      disruption of mitochondrial homeostasis, and dysregulation of lipid metabolism 
+      and immune signaling. It also compromises synaptic balance, neuritogenesis, and 
+      neural progenitor cell stemness, causing deficits in higher-order functions, 
+      including learning and locomotion. Pharmacological targeting of integrated stress 
+      response kinases reveals a mechanistic link between proteotoxic stress and 
+      spontaneous type I interferon activation. These findings expand our understanding 
+      of proteasome-dependent quality control in neurodevelopment and suggest potential 
+      therapeutic strategies for neurodevelopmental proteasomopathies.
+CI  - © 2025. The Author(s).
+FAU - Küry, Sébastien
+AU  - Küry S
+AUID- ORCID: 0000-0001-5497-0465
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France. 
+      sebastien.kury@chu-nantes.fr.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France. sebastien.kury@chu-nantes.fr.
+FAU - Stanton, Janelle E
+AU  - Stanton JE
+AD  - Bernal Institute, University of Limerick, Limerick, Ireland.
+AD  - Department of Biological Sciences, University of Limerick, Limerick, Ireland.
+FAU - van Woerden, Geeske M
+AU  - van Woerden GM
+AUID- ORCID: 0000-0003-2492-9239
+AD  - Department of Clinical Genetics, Erasmus Medical Center, Rotterdam, The 
+      Netherlands.
+AD  - ENCORE Center of Expertise for Neurodevelopmental Disorders, Erasmus Medical 
+      Center, Rotterdam, The Netherlands.
+AD  - Department of Neuroscience, Erasmus Medical Center, Rotterdam, The Netherlands.
+FAU - Bosc-Rosati, Amélie
+AU  - Bosc-Rosati A
+AD  - Institut de Pharmacologie et de Biologie Structurale (IPBS), Université de 
+      Toulouse (UT), Toulouse, France.
+AD  - Infrastructure Nationale de Protéomique, ProFI, UAR, Toulouse, France.
+FAU - Hsieh, Tzung-Chien
+AU  - Hsieh TC
+AUID- ORCID: 0000-0003-3828-4419
+AD  - Institute for Genomic Statistics and Bioinformatics, University Hospital Bonn, 
+      Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany.
+FAU - Bray, Lise
+AU  - Bray L
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Oloudé, Marielle
+AU  - Oloudé M
+AUID- ORCID: 0009-0008-3600-0922
+AD  - Nantes Université, CHU Nantes, INSERM, Center for Research in Transplantation and 
+      Translational Immunology, UMR 1064, Nantes, France.
+FAU - Rosenfelt, Cory
+AU  - Rosenfelt C
+AD  - Department of Pediatrics, University of Alberta, Edmonton, AB, Canada.
+FAU - Scott-Boyer, Marie Pier
+AU  - Scott-Boyer MP
+AD  - Centre de recherche du CHU de Québec-Université Laval, Québec, QC, Canada.
+FAU - Most, Victoria
+AU  - Most V
+AUID- ORCID: 0000-0002-2263-4608
+AD  - Institute for Drug Discovery, Medical Faculty, Leipzig University, Leipzig, 
+      Germany.
+FAU - Wang, Tianyun
+AU  - Wang T
+AUID- ORCID: 0000-0002-5179-087X
+AD  - Department of Medical Genetics, Center for Medical Genetics, Peking University 
+      Health Science Center, Beijing, China.
+AD  - Neuroscience Research Institute, Peking University; Key Laboratory for 
+      Neuroscience, Ministry of Education of China & National Health Commission of 
+      China, Beijing, China.
+AD  - Autism Research Center, Peking University Health Science Center, Beijing, China.
+FAU - Papendorf, Jonas J
+AU  - Papendorf JJ
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany.
+FAU - de Konink, Charlotte
+AU  - de Konink C
+AD  - ENCORE Center of Expertise for Neurodevelopmental Disorders, Erasmus Medical 
+      Center, Rotterdam, The Netherlands.
+AD  - Department of Neuroscience, Erasmus Medical Center, Rotterdam, The Netherlands.
+FAU - Deb, Wallid
+AU  - Deb W
+AUID- ORCID: 0000-0002-5103-8573
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Vignard, Virginie
+AU  - Vignard V
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Studencka-Turski, Maja
+AU  - Studencka-Turski M
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany.
+FAU - Besnard, Thomas
+AU  - Besnard T
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Hajdukowicz, Anna M
+AU  - Hajdukowicz AM
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany.
+FAU - Thiel, Franziska G
+AU  - Thiel FG
+AUID- ORCID: 0000-0001-6322-9222
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany.
+FAU - Wolfgramm, Sophie
+AU  - Wolfgramm S
+AUID- ORCID: 0009-0004-0353-6457
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany.
+FAU - Florenceau, Laëtitia
+AU  - Florenceau L
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Cuinat, Silvestre
+AU  - Cuinat S
+AUID- ORCID: 0000-0002-0763-5661
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Marsac, Sylvain
+AU  - Marsac S
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+FAU - Verrès, Yann
+AU  - Verrès Y
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Dangoumau, Audrey
+AU  - Dangoumau A
+AD  - Université de Tours, INSERM, Imaging Brain & Neuropsychiatry iBraiN U1253, Tours, 
+      France.
+FAU - Poirier, Léa
+AU  - Poirier L
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Wentzensen, Ingrid M
+AU  - Wentzensen IM
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Tuttle, Annabelle
+AU  - Tuttle A
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Forster, Cara
+AU  - Forster C
+AD  - Loyola University Chicago, Chicago, IL, USA.
+FAU - Striesow, Johanna
+AU  - Striesow J
+AUID- ORCID: 0009-0009-2931-6803
+AD  - Leibniz Institute for Plasma Science and Technology (INP), Greifswald, Germany.
+FAU - Golnik, Richard
+AU  - Golnik R
+AD  - Department of Computer Science and Interdisciplinary Center for Bioinformatics, 
+      Bioinformatics Group, Universität Leipzig, Leipzig, Germany.
+FAU - Ortiz, Damara
+AU  - Ortiz D
+AD  - UPMC Children's Hospital of Pittsburgh, One Children's Hospital Drive, 
+      Pittsburgh, PA, USA.
+FAU - Jenkins, Laura
+AU  - Jenkins L
+AD  - UPMC Children's Hospital of Pittsburgh, One Children's Hospital Drive, 
+      Pittsburgh, PA, USA.
+FAU - Rosenfeld, Jill A
+AU  - Rosenfeld JA
+AUID- ORCID: 0000-0001-5664-7987
+AD  - Department of Molecular and Human Genetics, Baylor College of Medicine, Houston, 
+      TX, USA.
+AD  - Baylor Genetics Laboratory, Houston, TX, USA.
+FAU - Ziegler, Alban
+AU  - Ziegler A
+AD  - Department of Medical Genetics, University Hospital of Toulouse, Toulouse, 
+      France.
+FAU - Houdayer, Clara
+AU  - Houdayer C
+AUID- ORCID: 0000-0001-9010-7722
+AD  - Service de Génétique médicale, CHU Angers, Angers, France.
+FAU - Bonneau, Dominique
+AU  - Bonneau D
+AD  - Service de Génétique médicale, CHU Angers, Angers, France.
+AD  - Mitovasc, UMR CNRS 6015, INSERM U1083, Angers University, Angers, France.
+FAU - Torti, Erin
+AU  - Torti E
+AUID- ORCID: 0000-0001-5790-1051
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Begtrup, Amber
+AU  - Begtrup A
+AUID- ORCID: 0000-0002-2872-3281
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Monaghan, Kristin G
+AU  - Monaghan KG
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Mullegama, Sureni V
+AU  - Mullegama SV
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Volker-Touw, Catharina M L Nienke
+AU  - Volker-Touw CMLN
+AD  - Department of Genetics, University Medical Centre Utrecht, Utrecht University, 
+      Utrecht, The Netherlands.
+FAU - van Gassen, Koen L I
+AU  - van Gassen KLI
+AD  - Department of Genetics, University Medical Centre Utrecht, Utrecht University, 
+      Utrecht, The Netherlands.
+FAU - Oegema, Renske
+AU  - Oegema R
+AUID- ORCID: 0000-0002-7146-617X
+AD  - Department of Genetics, University Medical Centre Utrecht, Utrecht University, 
+      Utrecht, The Netherlands.
+FAU - de Pagter, Mirjam S
+AU  - de Pagter MS
+AD  - Department of Genetics, University Medical Centre Utrecht, Utrecht University, 
+      Utrecht, The Netherlands.
+FAU - Steindl, Katharina
+AU  - Steindl K
+AD  - Institute of Medical Genetics, University of Zürich, Zurich, Switzerland.
+FAU - Rauch, Anita
+AU  - Rauch A
+AUID- ORCID: 0000-0003-2930-3163
+AD  - Institute of Medical Genetics, University of Zürich, Zurich, Switzerland.
+AD  - University Children's Hospital Zurich, Zurich, Switzerland.
+AD  - University of Zurich Research Priority Program ITINERARE: Innovative Therapies in 
+      Rare Diseases, Zurich, Switzerland.
+AD  - University of Zurich Research Priority Program AdaBD: Adaptive Brain Circuits in 
+      Development and Learning, Zurich, Switzerland.
+FAU - Ivanovski, Ivan
+AU  - Ivanovski I
+AUID- ORCID: 0000-0002-0113-783X
+AD  - Institute of Medical Genetics, University of Zürich, Zurich, Switzerland.
+FAU - McDonald, Kimberly
+AU  - McDonald K
+AD  - Norton Children's Medical Group, University of Louisville School of Medicine, 
+      Louisville, KY, USA.
+FAU - Boothe, Emily
+AU  - Boothe E
+AD  - University of Mississippi Medical Center, Jackson, MS, USA.
+FAU - Dauber, Andrew
+AU  - Dauber A
+AUID- ORCID: 0000-0003-4890-0262
+AD  - Division of Endocrinology, Children's National Hospital and Department of 
+      Pediatrics, The George Washington University School of Medicine and Health 
+      Sciences, Washington, DC, USA.
+FAU - Baker, Janice
+AU  - Baker J
+AD  - Department of Medical Genetics and Genomics, Children's Minnesota, Minneapolis, 
+      MN, USA.
+FAU - Fabie, Noelle Andrea V
+AU  - Fabie NAV
+AD  - Department of Medical Genetics and Genomics, Children's Minnesota, Minneapolis, 
+      MN, USA.
+FAU - Bernier, Raphael A
+AU  - Bernier RA
+AD  - Department of Psychiatry & Behavioral Sciences, Center on Human Development and 
+      Disability, University of Washington, Seattle, WA, USA.
+FAU - Turner, Tychele N
+AU  - Turner TN
+AUID- ORCID: 0000-0001-8246-6477
+AD  - Department of Genetics, Washington University School of Medicine, St. Louis, MO, 
+      USA.
+FAU - Srivastava, Siddharth
+AU  - Srivastava S
+AD  - Rosamund Stone Zander Translational Neuroscience Center, Department of Neurology, 
+      Boston Children's Hospital, Boston, MA, USA.
+FAU - Dies, Kira A
+AU  - Dies KA
+AD  - Rosamund Stone Zander Translational Neuroscience Center, Department of Neurology, 
+      Boston Children's Hospital, Boston, MA, USA.
+FAU - Swanson, Lindsay C
+AU  - Swanson LC
+AD  - Rosamund Stone Zander Translational Neuroscience Center, Department of Neurology, 
+      Boston Children's Hospital, Boston, MA, USA.
+FAU - Costin, Carrie
+AU  - Costin C
+AD  - Department of Genetics, Akron Children's Hospital, One Perkins Square, Akron, OH, 
+      USA.
+FAU - Abdulrazak, Alali
+AU  - Abdulrazak A
+AD  - Division of Genetics, Department of Pediatrics, West Virginia University School 
+      of Medicine, One Medical Center Drive, Morgantown, WV, USA.
+FAU - Jobling, Rebekah K
+AU  - Jobling RK
+AD  - Division of Clinical and Metabolic Genetics, The Hospital for Sick Children, 
+      Toronto, ON, Canada.
+FAU - Pappas, John
+AU  - Pappas J
+AUID- ORCID: 0000-0001-5625-2598
+AD  - Clinical Genetic Services, Department of Pediatrics, NYU Grossman School of 
+      Medicine, New York, NY, USA.
+AD  - Clinical Genetics, NYU Orthopedic Hospital, New York, NY, USA.
+FAU - Rabin, Rachel
+AU  - Rabin R
+AD  - Clinical Genetic Services, Department of Pediatrics, NYU Grossman School of 
+      Medicine, New York, NY, USA.
+FAU - Niyazov, Dmitriy
+AU  - Niyazov D
+AD  - Division of Medical Genetics, Department of Pediatrics, Duke University School of 
+      Medicine, Durham, NC, USA.
+FAU - Chun-Hui Tsai, Anne
+AU  - Chun-Hui Tsai A
+AD  - Department of Pediatrics, College of Medicine, University of Illinois, Chicago, 
+      IL, USA.
+FAU - Kovak, Karen
+AU  - Kovak K
+AD  - Department of Molecular and Medical Genetics, Oregon Health and Sciences 
+      University, OHSU, Portland, OR, USA.
+FAU - Beck, David B
+AU  - Beck DB
+AUID- ORCID: 0000-0002-5884-6231
+AD  - Division of Rheumatology, Department of Medicine, New York University Grossman 
+      School of Medicine, New York, NY, USA.
+AD  - Center for Human Genetics and Genomics, New York University Grossman School of 
+      Medicine, New York, NY, USA.
+FAU - Malicdan, May Christine V
+AU  - Malicdan MCV
+AUID- ORCID: 0000-0003-1697-6959
+AD  - Medical Genetics Branch, National Human Genome Research Institute, NIH, Bethesda, 
+      MD, USA.
+AD  - National Institutes of Health Undiagnosed Diseases Program, National Human Genome 
+      Research Institute, NIH, Bethesda, MD, USA.
+FAU - Adams, David R
+AU  - Adams DR
+AD  - National Institutes of Health Undiagnosed Diseases Program, National Human Genome 
+      Research Institute, NIH, Bethesda, MD, USA.
+FAU - Wolfe, Lynne
+AU  - Wolfe L
+AUID- ORCID: 0000-0001-7628-5741
+AD  - National Institutes of Health Undiagnosed Diseases Program, National Human Genome 
+      Research Institute, NIH, Bethesda, MD, USA.
+FAU - Ganetzky, Rebecca D
+AU  - Ganetzky RD
+AD  - Mitochondrial Medicine Program, Division of Human Genetics, Children's Hospital 
+      of Philadelphia, Philadelphia, PA, USA.
+AD  - Department of Pediatrics, University of Pennsylvania, Perelman School of 
+      Medicine, Philadelphia, PA, USA.
+FAU - Muraresku, Colleen C
+AU  - Muraresku CC
+AD  - Mitochondrial Medicine Program, Division of Human Genetics, Children's Hospital 
+      of Philadelphia, Philadelphia, PA, USA.
+FAU - Babikyan, Davit
+AU  - Babikyan D
+AD  - Department of Medical Genetics, Yerevan State Medical University after Mkhitar 
+      Heratsi, Yerevan, Armenia.
+AD  - Laboratory of Molecular Genetics, Center of Medical Genetics and Primary Health 
+      Care, Yerevan, Armenia.
+FAU - Sedláček, Zdeněk
+AU  - Sedláček Z
+AUID- ORCID: 0000-0001-6575-9163
+AD  - Department of Biology and Medical Genetics, Charles University 2nd Faculty of 
+      Medicine and University Hospital Motol, Prague, Czech Republic.
+FAU - Hančárová, Miroslava
+AU  - Hančárová M
+AD  - Department of Biology and Medical Genetics, Charles University 2nd Faculty of 
+      Medicine and University Hospital Motol, Prague, Czech Republic.
+FAU - Timberlake, Andrew T
+AU  - Timberlake AT
+AD  - Wyss Department of Plastic Surgery, NYU Langone Medical Center, New York, NY, 
+      USA.
+FAU - Saif, Hind Al
+AU  - Saif HA
+AD  - Department of Human and Molecular Genetics, Division of Clinical Genetics, 
+      Virginia Commonwealth University School of Medicine, Richmond, VA, USA.
+AD  - Department of Pediatrics, Division of Clinical Genetics, Virginia Commonwealth 
+      University School of Medicine, Richmond, VA, USA.
+FAU - Nestler, Berkley
+AU  - Nestler B
+AD  - Department of Human and Molecular Genetics, Division of Clinical Genetics, 
+      Virginia Commonwealth University School of Medicine, Richmond, VA, USA.
+FAU - King, Kayla
+AU  - King K
+AD  - Department of Human and Molecular Genetics, Division of Clinical Genetics, 
+      Virginia Commonwealth University School of Medicine, Richmond, VA, USA.
+FAU - Hajianpour, M J
+AU  - Hajianpour MJ
+AUID- ORCID: 0000-0002-2498-0870
+AD  - Division of Medical Genetics and Genomics, Department of Pediatrics, Albany 
+      Medical College, Albany, NY, USA.
+FAU - Costain, Gregory
+AU  - Costain G
+AUID- ORCID: 0000-0003-0099-9945
+AD  - Division of Clinical and Metabolic Genetics, The Hospital for Sick Children, 
+      Toronto, ON, Canada.
+AD  - Department of Molecular Genetics, University of Toronto, Toronto, ON, Canada.
+AD  - Program in Genetics and Genome Biology, SickKids Research Institute, Toronto, ON, 
+      Canada.
+FAU - Prendergast, D'Arcy
+AU  - Prendergast D
+AD  - Division of Clinical and Metabolic Genetics, The Hospital for Sick Children, 
+      Toronto, ON, Canada.
+AD  - Department of Paediatrics, Temerty Faculty of Medicine, University of Toronto, 
+      Toronto, ON, Canada.
+FAU - Li, Chumei
+AU  - Li C
+AD  - McMaster University Medical Center, Hamilton, ON, Canada.
+FAU - Geneviève, David
+AU  - Geneviève D
+AUID- ORCID: 0000-0001-6928-6287
+AD  - Université Montpellier, Inserm U 1183, Centre de référence maladies rares 
+      anomalies du développement, Service de génétique médicale, Hôpital Arnaud de 
+      Villeneuve, Montpellier, France.
+FAU - Vitobello, Antonio
+AU  - Vitobello A
+AUID- ORCID: 0000-0003-3717-8374
+AD  - UMR 1231 GAD, Inserm, Université de Bourgogne Franche Comté, Dijon, France.
+AD  - Unité Fonctionnelle Innovation en Diagnostic Génomique des Maladies Rares, 
+      Fédération Hospitalo-Universitaire-TRANSLAD, CHU Dijon Bourgogne, Dijon, France.
+FAU - Sorlin, Arthur
+AU  - Sorlin A
+AUID- ORCID: 0000-0001-8008-9145
+AD  - UMR 1231 GAD, Inserm, Université de Bourgogne Franche Comté, Dijon, France.
+AD  - Unité Fonctionnelle Innovation en Diagnostic Génomique des Maladies Rares, 
+      Fédération Hospitalo-Universitaire-TRANSLAD, CHU Dijon Bourgogne, Dijon, France.
+AD  - Centre de Génétique et Centre de Référence Anomalies du Développement et 
+      Syndromes Malformatifs de l'interrégion Est et FHU TRANSLAD, Centre Hospitalier 
+      Universitaire de Dijon, Dijon, France.
+FAU - Philippe, Christophe
+AU  - Philippe C
+AUID- ORCID: 0000-0001-7098-6520
+AD  - UMR 1231 GAD, Inserm, Université de Bourgogne Franche Comté, Dijon, France.
+AD  - Unité Fonctionnelle Innovation en Diagnostic Génomique des Maladies Rares, 
+      Fédération Hospitalo-Universitaire-TRANSLAD, CHU Dijon Bourgogne, Dijon, France.
+FAU - Harel, Tamar
+AU  - Harel T
+AD  - Department of Genetics, Hadassah Medical Organization, Jerusalem, Israel.
+AD  - Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel.
+FAU - Toker, Ori
+AU  - Toker O
+AD  - Department of Pediatrics, Allergy and Clinical Immunology Unit, Shaare Zedek 
+      Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, 
+      Israel.
+FAU - Sabir, Ataf
+AU  - Sabir A
+AUID- ORCID: 0000-0003-4857-1964
+AD  - Clinical Genetics Department, Birmingham Women's and Children's NHS Foundation 
+      Trust, Birmingham, UK.
+AD  - Institute of Cancer and Genomic Sciences, University of Birmingham, Birmingham, 
+      UK.
+FAU - Lim, Derek
+AU  - Lim D
+AD  - Clinical Genetics Department, Birmingham Women's and Children's NHS Foundation 
+      Trust, Birmingham, UK.
+AD  - Institute of Cancer and Genomic Sciences, University of Birmingham, Birmingham, 
+      UK.
+FAU - Hamilton, Mark J
+AU  - Hamilton MJ
+AUID- ORCID: 0000-0001-9719-243X
+AD  - West of Scotland Clinical Genetics Service, Queen Elizabeth University Hospital, 
+      Glasgow, UK.
+FAU - Bryson, Lisa J
+AU  - Bryson LJ
+AD  - West of Scotland Clinical Genetics Service, Queen Elizabeth University Hospital, 
+      Glasgow, UK.
+FAU - Cleary, Elaine
+AU  - Cleary E
+AD  - South East Scotland Genetics Service, Western General Hospital, Edinburgh, UK.
+AD  - Centre for Clinical Brain Sciences, University of Edinburgh, Edinburgh, UK.
+AD  - UK Dementia Research Institute at University of Edinburgh, University of 
+      Edinburgh, Edinburgh, UK.
+FAU - Weber, Sacha
+AU  - Weber S
+AD  - Service de Génétique Médicale, Hôpital Armand-Trousseau, APHP, Sorbonne 
+      Université, Paris, France.
+FAU - Hoffman, Trevor L
+AU  - Hoffman TL
+AD  - Department of Genetics, Southern California Kaiser Permanente Medical Group, 
+      Anaheim, CA, USA.
+FAU - Cueto-González, Anna M
+AU  - Cueto-González AM
+AUID- ORCID: 0000-0001-7694-6124
+AD  - Department of Clinical and Molecular Genetics, Vall d'Hebron Hospital 
+      Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+AD  - Medicine Genetics Group, Vall d'Hebron Institut de Recerca (VHIR), Vall d'Hebron 
+      Hospital Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+FAU - Tizzano, Eduardo F
+AU  - Tizzano EF
+AD  - Department of Clinical and Molecular Genetics, Vall d'Hebron Hospital 
+      Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+AD  - Medicine Genetics Group, Vall d'Hebron Institut de Recerca (VHIR), Vall d'Hebron 
+      Hospital Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+FAU - Gómez-Andrés, David
+AU  - Gómez-Andrés D
+AUID- ORCID: 0000-0001-5654-7791
+AD  - Pediatric Neurology, Vall d'Hebron Institut de Recerca (VHIR), Vall d'Hebron 
+      Hospital Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+FAU - Codina-Solà, Marta
+AU  - Codina-Solà M
+AD  - Department of Clinical and Molecular Genetics, Vall d'Hebron Hospital 
+      Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+AD  - Medicine Genetics Group, Vall d'Hebron Institut de Recerca (VHIR), Vall d'Hebron 
+      Hospital Universitari, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain.
+FAU - Ververi, Athina
+AU  - Ververi A
+AD  - Department of Genetics for Rare Diseases, 'Papageorgiou' General Hospital, 
+      Thessaloniki, Greece.
+FAU - Pavlidou, Efterpi
+AU  - Pavlidou E
+AD  - Department of Speech and Language Therapy, University Hospital of Ioannina, 
+      Ioannina, Greece.
+FAU - Lambropoulos, Alexandros
+AU  - Lambropoulos A
+AUID- ORCID: 0000-0002-8887-222X
+AD  - Genetic Unit, 1st Department of Obstetrics and Gynecology, School of Medicine, 
+      Aristotle University of Thessaloniki, 'Papageorgiou' General Hospital, 
+      Thessaloniki, Greece.
+FAU - Garganis, Kyriakos
+AU  - Garganis K
+AD  - Epilepsy Unit, St Luke's Hospital, Thessaloniki, Greece.
+FAU - Rio, Marlène
+AU  - Rio M
+AUID- ORCID: 0000-0003-2049-5058
+AD  - Service de Médecine Génomique des Maladies Rares, Hôpital Necker-Enfants Malades, 
+      AP-HP, Paris, France.
+FAU - Levy, Jonathan
+AU  - Levy J
+AUID- ORCID: 0000-0002-8822-816X
+AD  - Department of Genetics, APHP-Robert Debré University Hospital, Paris, France.
+AD  - Multi-site medical biology laboratory SeqOIA-FMG2025, Paris, France.
+FAU - Langas, Sarah J
+AU  - Langas SJ
+AUID- ORCID: 0000-0002-0361-6367
+AD  - Division of Genetics, Genomics and Metabolism, Ann & Robert H. Lurie Children's 
+      Hospital of Chicago, Chicago, IL, USA.
+AD  - Department of Pediatrics, Northwestern University Feinberg School of Medicine, 
+      Chicago, IL, USA.
+FAU - McRae, Anne M
+AU  - McRae AM
+AD  - Division of Genetics, Genomics and Metabolism, Ann & Robert H. Lurie Children's 
+      Hospital of Chicago, Chicago, IL, USA.
+FAU - Lessard, Mathieu K
+AU  - Lessard MK
+AD  - Division of Medical Genetics, Department of Specialised Medicine, McGill 
+      University Health Centre, Department of Human Genetics, McGill University, 
+      Montreal, QC, Canada.
+FAU - D'Agostino, Maria Daniela
+AU  - D'Agostino MD
+AD  - Division of Medical Genetics, Department of Specialised Medicine, McGill 
+      University Health Centre, Department of Human Genetics, McGill University, 
+      Montreal, QC, Canada.
+FAU - De Bie, Isabelle
+AU  - De Bie I
+AD  - Division of Medical Genetics, Department of Specialised Medicine, McGill 
+      University Health Centre, Department of Human Genetics, McGill University, 
+      Montreal, QC, Canada.
+FAU - Wegler, Meret
+AU  - Wegler M
+AD  - Institute of Human Genetics, University of Leipzig Medical Center, Leipzig, 
+      Germany.
+FAU - Abou Jamra, Rami
+AU  - Abou Jamra R
+AUID- ORCID: 0000-0002-1542-1399
+AD  - Institute of Human Genetics, University of Leipzig Medical Center, Leipzig, 
+      Germany.
+FAU - Kamphausen, Susanne B
+AU  - Kamphausen SB
+AD  - Institute of Human Genetics, University Hospital Magdeburg, University Hospital 
+      Magdeburg, Magdeburg, Germany.
+FAU - Bothe, Viktoria
+AU  - Bothe V
+AD  - Institute of Human Genetics, University of Leipzig Medical Center, Leipzig, 
+      Germany.
+FAU - Potocki, Lorraine
+AU  - Potocki L
+AD  - Department of Molecular and Human Genetics, Baylor College of Medicine, Houston, 
+      TX, USA.
+AD  - Texas Children's Hospital, Houston, TX, USA.
+FAU - Olinger, Eric
+AU  - Olinger E
+AD  - Center for Human Genetics, Cliniques Universitaires Saint-Luc, UCLouvain, 
+      Brussels, Belgium.
+FAU - Sznajer, Yves
+AU  - Sznajer Y
+AD  - Center for Human Genetics, Cliniques Universitaires Saint-Luc, UCLouvain, 
+      Brussels, Belgium.
+FAU - Wiame, Elsa
+AU  - Wiame E
+AD  - Center for Human Genetics, Cliniques Universitaires Saint-Luc, UCLouvain, 
+      Brussels, Belgium.
+FAU - Thompson, Michelle L
+AU  - Thompson ML
+AD  - Department of Pathology and Immunology, Division of Laboratory and Genomic 
+      Medicine, Washington University School of Medicine in Saint Louis, St. Louis, MO, 
+      USA.
+FAU - Schroeder, Molly C
+AU  - Schroeder MC
+AD  - Department of Pathology and Immunology, Division of Laboratory and Genomic 
+      Medicine, Washington University School of Medicine in Saint Louis, St. Louis, MO, 
+      USA.
+AD  - Department of Pediatrics, Washington University School of Medicine, St. Louis, 
+      MO, USA.
+FAU - Gooch, Catherine
+AU  - Gooch C
+AD  - Department of Pediatrics, Division of Genetics and Genomic Medicine, Washington 
+      University in St Louis, St. Louis, MO, USA.
+FAU - Smith, Raphael A
+AU  - Smith RA
+AD  - Department of Pediatrics, Division of Genetics and Metabolism, University of 
+      North Carolina Health, Chapel Hill, NC, USA.
+FAU - Pandya, Arti
+AU  - Pandya A
+AD  - Department of Pediatrics, Division of Genetics and Metabolism, University of 
+      North Carolina Health, Chapel Hill, NC, USA.
+FAU - Busch, Larissa M
+AU  - Busch LM
+AUID- ORCID: 0000-0002-9545-6355
+AD  - Universitätsmedizin Greifswald, Interfakultäres Institut für Genetik und 
+      Funktionelle Genomforschung, Abteilung für Funktionelle Genomforschung, 
+      Greifswald, Germany.
+FAU - Völker, Uwe
+AU  - Völker U
+AUID- ORCID: 0000-0002-5689-3448
+AD  - Universitätsmedizin Greifswald, Interfakultäres Institut für Genetik und 
+      Funktionelle Genomforschung, Abteilung für Funktionelle Genomforschung, 
+      Greifswald, Germany.
+FAU - Hammer, Elke
+AU  - Hammer E
+AUID- ORCID: 0000-0002-1507-0402
+AD  - Universitätsmedizin Greifswald, Interfakultäres Institut für Genetik und 
+      Funktionelle Genomforschung, Abteilung für Funktionelle Genomforschung, 
+      Greifswald, Germany.
+FAU - Wende, Kristian
+AU  - Wende K
+AUID- ORCID: 0000-0001-5217-0683
+AD  - Leibniz Institute for Plasma Science and Technology (INP), Greifswald, Germany.
+FAU - Cogné, Benjamin
+AU  - Cogné B
+AUID- ORCID: 0000-0002-5503-6292
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Isidor, Bertrand
+AU  - Isidor B
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France.
+FAU - Meiler, Jens
+AU  - Meiler J
+AUID- ORCID: 0000-0001-8945-193X
+AD  - Institute for Drug Discovery, Medical Faculty, Leipzig University, Leipzig, 
+      Germany.
+AD  - Department of Chemistry, Department of Pharmacology, Center for Structural 
+      Biology, Institute of Chemical Biology, Center for Applied Artificial 
+      Intelligence in Protein Dynamics, Vanderbilt University, Nashville, TN, USA.
+FAU - Ripoll, Clémentine
+AU  - Ripoll C
+AD  - ICV-iPS core facility, Sorbonne Université, Institut du Cerveau-Paris Brain 
+      Institute-ICM, Inserm, CNRS, APHP, Hôpital de la Pitié Salpêtrière, Paris, 
+      France.
+FAU - Bigou, Stéphanie
+AU  - Bigou S
+AUID- ORCID: 0000-0002-6328-0703
+AD  - ICV-iPS core facility, Sorbonne Université, Institut du Cerveau-Paris Brain 
+      Institute-ICM, Inserm, CNRS, APHP, Hôpital de la Pitié Salpêtrière, Paris, 
+      France.
+FAU - Laumonnier, Frédéric
+AU  - Laumonnier F
+AUID- ORCID: 0000-0003-2567-0708
+AD  - Université de Tours, INSERM, Imaging Brain & Neuropsychiatry iBraiN U1253, Tours, 
+      France.
+AD  - Service de Génétique, Centre Hospitalier Régional Universitaire, Tours, France.
+FAU - Hildebrand, Peter W
+AU  - Hildebrand PW
+AUID- ORCID: 0000-0003-0063-1104
+AD  - Institut für Medizinische Physik und Biophysik, Universität Leipzig, Medizinische 
+      Fakultät, Leipzig, Germany.
+AD  - Charité Universitätsmedizin Berlin, Corporate member of Freie Universität Berlin 
+      and Humboldt-Universität zu Berlin, Institute of Medical Physics and Biophysics, 
+      Berlin, Germany.
+AD  - Berlin Institute of Health, Berlin, Germany.
+FAU - Eichler, Evan E
+AU  - Eichler EE
+AUID- ORCID: 0000-0002-8246-4014
+AD  - Department of Genome Sciences, University of Washington School of Medicine, 
+      Seattle, WA, USA.
+AD  - Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA.
+FAU - McWalter, Kirsty
+AU  - McWalter K
+AUID- ORCID: 0000-0002-1654-9036
+AD  - GeneDx, LLC, Gaithersburg, MD, USA.
+FAU - Krawitz, Peter M
+AU  - Krawitz PM
+AUID- ORCID: 0009-0008-1789-3200
+AD  - Institute for Genomic Statistics and Bioinformatics, University Hospital Bonn, 
+      Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany.
+FAU - Roux-Dalvai, Florence
+AU  - Roux-Dalvai F
+AUID- ORCID: 0000-0002-9961-8964
+AD  - Centre de recherche du CHU de Québec-Université Laval, Québec, QC, Canada.
+FAU - Elgersma, Ype
+AU  - Elgersma Y
+AUID- ORCID: 0000-0002-3758-1297
+AD  - Department of Clinical Genetics, Erasmus Medical Center, Rotterdam, The 
+      Netherlands.
+AD  - ENCORE Center of Expertise for Neurodevelopmental Disorders, Erasmus Medical 
+      Center, Rotterdam, The Netherlands.
+FAU - Marcoux, Julien
+AU  - Marcoux J
+AUID- ORCID: 0000-0001-7321-7436
+AD  - Institut de Pharmacologie et de Biologie Structurale (IPBS), Université de 
+      Toulouse (UT), Toulouse, France.
+AD  - Infrastructure Nationale de Protéomique, ProFI, UAR, Toulouse, France.
+FAU - Bousquet, Marie-Pierre
+AU  - Bousquet MP
+AUID- ORCID: 0000-0003-2680-8932
+AD  - Institut de Pharmacologie et de Biologie Structurale (IPBS), Université de 
+      Toulouse (UT), Toulouse, France.
+AD  - Infrastructure Nationale de Protéomique, ProFI, UAR, Toulouse, France.
+FAU - Droit, Arnaud
+AU  - Droit A
+AUID- ORCID: 0000-0001-7922-790X
+AD  - Centre de recherche du CHU de Québec-Université Laval, Québec, QC, Canada.
+AD  - Département de médecine moléculaire, Faculté de médecine, Université Laval, 2325 
+      rue de l'Université, Québec, QC, Canada.
+FAU - Poschmann, Jeremie
+AU  - Poschmann J
+AUID- ORCID: 0000-0002-9613-5297
+AD  - Nantes Université, CHU Nantes, INSERM, Center for Research in Transplantation and 
+      Translational Immunology, UMR 1064, Nantes, France.
+FAU - Grabrucker, Andreas M
+AU  - Grabrucker AM
+AUID- ORCID: 0000-0003-0005-4810
+AD  - Bernal Institute, University of Limerick, Limerick, Ireland.
+AD  - Department of Biological Sciences, University of Limerick, Limerick, Ireland.
+AD  - Health Research Institute (HRI), University of Limerick, Limerick, Ireland.
+FAU - Bolduc, Francois V
+AU  - Bolduc FV
+AD  - Department of Pediatrics, University of Alberta, Edmonton, AB, Canada.
+AD  - Neuroscience and Mental Health Institute, University of Alberta, Edmonton, AB, 
+      Canada.
+AD  - Department of Medical Genetics, University of Alberta, Edmonton, AB, Canada.
+FAU - Bézieau, Stéphane
+AU  - Bézieau S
+AUID- ORCID: 0000-0003-0095-1319
+AD  - Nantes Université, CHU Nantes, Service de Génétique Médicale, Nantes, France. 
+      stephane.bezieau@chu-nantes.fr.
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France. stephane.bezieau@chu-nantes.fr.
+FAU - Ebstein, Frédéric
+AU  - Ebstein F
+AUID- ORCID: 0000-0002-3729-7878
+AD  - Nantes Université, CHU Nantes, CNRS, INSERM, l'institut du thorax, Nantes, 
+      France. frederic.ebstein@univ-nantes.fr.
+FAU - Krüger, Elke
+AU  - Krüger E
+AUID- ORCID: 0000-0002-2551-242X
+AD  - Universitätsmedizin Greifswald, Institut für Medizinische Biochemie und 
+      Molekularbiologie, Greifswald, Germany. elke.krueger@uni-greifswald.de.
+LA  - eng
+GR  - ANR-22-RAR4-0001-01/Agence Nationale de la Recherche (French National Research 
+      Agency)/
+GR  - ANR-10- IAIHU-06/Agence Nationale de la Recherche (French National Research 
+      Agency)/
+GR  - PROG/09/72-03/Centre Hospitalier Universitaire de Nantes (CHU de Nantes)/
+GR  - R01MH101221/U.S. Department of Health & Human Services | NIH | National Center 
+      for Advancing Translational Sciences (NCATS)/
+GR  - K23 NS119666/NS/NINDS NIH HHS/United States
+GR  - RC22_0020/Centre Hospitalier Universitaire de Nantes (CHU de Nantes)/
+GR  - TND-UPS/AXA Research Fund (Le Fonds AXA pour la Recherche)/
+GR  - R01 MH101221/MH/NIMH NIH HHS/United States
+GR  - 82201314/National Natural Science Foundation of China (National Science 
+      Foundation of China)/
+GR  - SPP 2453 KR1915/11-1/Deutsche Forschungsgemeinschaft (German Research 
+      Foundation)/
+GR  - RTG PRO 2719/Deutsche Forschungsgemeinschaft (German Research Foundation)/
+GR  - ProteoCure CA20113/European Cooperation in Science and Technology (COST)/
+GR  - K23NS119666/U.S. Department of Health & Human Services | NIH | National Institute 
+      of Neurological Disorders and Stroke (NINDS)/
+GR  - ANR-21-CE17-0005/Agence Nationale de la Recherche (French National Research 
+      Agency)/
+PT  - Journal Article
+DEP - 20251126
+PL  - England
+TA  - Nat Commun
+JT  - Nature communications
+JID - 101528555
+RN  - EC 3.4.25.1 (Proteasome Endopeptidase Complex)
+RN  - EC 3.6.4.- (ATPases Associated with Diverse Cellular Activities)
+RN  - EC 3.6.1.- (Adenosine Triphosphatases)
+RN  - 0 (Drosophila Proteins)
+SB  - IM
+UOF - medRxiv. 2024 Jan 26:2024.01.13.24301174. doi: 10.1101/2024.01.13.24301174. PMID: 
+      38293138
+MH  - *Proteasome Endopeptidase Complex/genetics/metabolism
+MH  - Animals
+MH  - Humans
+MH  - *Neurodevelopmental Disorders/genetics/metabolism
+MH  - *Neurons/metabolism
+MH  - Male
+MH  - Drosophila melanogaster
+MH  - Female
+MH  - Mitochondria/metabolism
+MH  - ATPases Associated with Diverse Cellular Activities/genetics/metabolism
+MH  - *Adenosine Triphosphatases/genetics/metabolism
+MH  - Drosophila Proteins/genetics/metabolism
+MH  - Child
+PMC - PMC12658096
+COIS- Competing interests: The Department of Molecular and Human Genetics at Baylor 
+      College of Medicine receives revenue from clinical genetic testing completed at 
+      Baylor Genetics Laboratory. E.E.E. is a scientific advisory board (SAB) member of 
+      Variant Bio, Inc. I.M.W., A.T., C.F., E.T., A.B., K.G.M., S.V.M., and K.M.W. are 
+      current or former employees of and may own stock in GeneDx, LLC. The remaining 
+      authors declare no competing interests.
+EDAT- 2025/11/27 00:27
+MHDA- 2025/11/27 00:28
+PMCR- 2025/11/26
+CRDT- 2025/11/26 23:15
+PHST- 2024/02/06 00:00 [received]
+PHST- 2025/10/15 00:00 [accepted]
+PHST- 2025/11/27 00:28 [medline]
+PHST- 2025/11/27 00:27 [pubmed]
+PHST- 2025/11/26 23:15 [entrez]
+PHST- 2025/11/26 00:00 [pmc-release]
+AID - 10.1038/s41467-025-65556-8 [pii]
+AID - 65556 [pii]
+AID - 10.1038/s41467-025-65556-8 [doi]
+PST - epublish
+SO  - Nat Commun. 2025 Nov 26;16(1):10545. doi: 10.1038/s41467-025-65556-8.
+
+PMID- 41453358
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251226
+LR  - 20251226
+IS  - 1552-5279 (Electronic)
+IS  - 1552-5260 (Linking)
+VI  - 21 Suppl 4
+DP  - 2025 Dec
+TI  - Dementia Care Research and Psychosocial Factors.
+PG  - e107203
+LID - 10.1002/alz70858_107203 [doi]
+AB  - BACKGROUND: Arab Americans represent a rapidly growing subpopulation in the 
+      United States, with an estimated 3 million individuals. However, they face unique 
+      challenges in understanding and engaging in dementia and mental health research. 
+      Despite increasing recognition of these issues, there remains a scarcity of 
+      research focused on dementia and mental health within this community. Many Arab 
+      Americans hesitate to participate in research in general and in dementia and 
+      mental health research in particular, which hinders the efforts to understand and 
+      address their healthcare needs. Therefore, the aim of this study is to explore 
+      the perceptions and knowledge of foreign-born Arab Americans about research on 
+      dementia and mental health. METHODS: Three in-person focus group discussions 
+      (n = 12, n = 10, and n = 6 participants) were conducted in Arabic and English, 
+      guided by semi-structured interviews. A total of 28 participants (18 women) aged 
+      30 years and older took part. The discussions were audio-recorded, transcribed, 
+      translated, and analyzed using Atlas.ti software. Inductive thematic analysis 
+      identified the commonly recurring themes. A concluding formal educational session 
+      was held to raise participants' awareness about the topic and answer their 
+      questions. RESULTS: A preliminary analysis of the focus groups revealed five 
+      major themes: a varied understanding of research and its purpose, a lack of 
+      awareness about early dementia symptoms, prevalent fears and stigma surrounding 
+      dementia and mental health, barriers to research participation, including lack of 
+      knowledge and apprehension, mistrust, and competing life priorities, and 
+      strategies to enhance participation, including community education, increased 
+      outreach programs, and incentives. CONCLUSIONS: Cultural factors play a critical 
+      role in Arabs' perceptions of research, dementia, and mental health. Participants 
+      valued the concluding educational session, which provided an opportunity to ask 
+      questions and engage in discussions. Addressing stigma through culturally 
+      tailored education, promoting research literacy, and increasing community 
+      engagement efforts are essential strategies for improving participation in 
+      dementia and mental health research. Future initiatives should prioritize 
+      trust-building, community-led interventions, and multilingual resources to ensure 
+      accessibility and inclusivity in healthcare research.
+CI  - © 2025 The Alzheimer's Association. Alzheimer's & Dementia published by Wiley 
+      Periodicals LLC on behalf of Alzheimer's Association.
+FAU - Zimami, Sumiyyah M
+AU  - Zimami SM
+AD  - University of Michigan, Ann Arbor, MI, USA.
+AD  - Jazan University, Jazan, Southwestern, Saudi Arabia.
+FAU - Darwish, Hala J
+AU  - Darwish HJ
+AD  - University of Michigan, Ann Arbor, MI, USA.
+FAU - Ajrouch, Kristine J
+AU  - Ajrouch KJ
+AD  - University of Michigan, Ann Arbor, MI, USA.
+AD  - Eastern Michigan University, Ypsilanti, MI, USA.
+FAU - Abboud, Sarah
+AU  - Abboud S
+AD  - University of Illinois Chicago, Chicago, IL, USA.
+FAU - Ortiz, Daniel Velez
+AU  - Ortiz DV
+AD  - Michigan State University, East Lansing, MI, USA.
+LA  - eng
+PT  - Journal Article
+PL  - United States
+TA  - Alzheimers Dement
+JT  - Alzheimer's & dementia : the journal of the Alzheimer's Association
+JID - 101231978
+SB  - IM
+MH  - Humans
+MH  - Female
+MH  - *Dementia/psychology/ethnology/therapy
+MH  - Male
+MH  - Focus Groups
+MH  - Aged
+MH  - Middle Aged
+MH  - Adult
+MH  - *Arabs/psychology
+MH  - *Health Knowledge, Attitudes, Practice/ethnology
+MH  - Aged, 80 and over
+MH  - United States
+MH  - Social Stigma
+EDAT- 2025/12/27 00:54
+MHDA- 2025/12/27 00:55
+CRDT- 2025/12/26 18:23
+PHST- 2025/12/27 00:55 [medline]
+PHST- 2025/12/27 00:54 [pubmed]
+PHST- 2025/12/26 18:23 [entrez]
+AID - 10.1002/alz70858_107203 [doi]
+PST - ppublish
+SO  - Alzheimers Dement. 2025 Dec;21 Suppl 4:e107203. doi: 10.1002/alz70858_107203.
+
+PMID- 41453795
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251226
+LR  - 20251226
+IS  - 1552-5279 (Electronic)
+IS  - 1552-5260 (Linking)
+VI  - 21 Suppl 4
+DP  - 2025 Dec
+TI  - Dementia Care Research and Psychosocial Factors.
+PG  - e107770
+LID - 10.1002/alz70858_107770 [doi]
+AB  - BACKGROUND: Alzheimer's disease and related dementias (ADRD) affect approximately 
+      202,800 residents in Michigan. Older Asian Americans often face limited 
+      knowledge, culturally biased beliefs, and elevated worries regarding ADRD, yet 
+      few culturally appropriate programs exist to address these needs in Michigan. 
+      METHODS: This study evaluated a newly developed intervention aimed to enhance 
+      ADRD knowledge and reduce stigma and worry among three older Asian Americans 
+      (i.e., Chinese, Indian, Korean). The intervention consisted of an educational 
+      session and one chosen culturally appropriate activity, with input from ethnic 
+      community stakeholders. Culturally tailored activities included ethnic meals for 
+      the Chinese group, mindfulness yoga for the Indian group, and Tai Chi for the 
+      Korean group. Participants were recruited through senior centers, senior housing 
+      facilities, religious congregations, ethnic organizations, and self-referrals. 
+      Each ethnic group received pre and posttest evaluations. RESULTS: Outcome 
+      measures consisted of ADRD knowledge, stigma, and dementia worry. The 
+      intervention was provided to 15 Korean participants (Mage = 76.4/ SD = 10.0, 80% 
+      female), 82 Chinese participants (Mage = 82.2/SD = 6.6, 60% female), and 32 
+      Indian participants (Mage = 74.4/SD = 7.3, 56.3% female). Korean participants 
+      showed significant increases in ADRD knowledge (Hedges' g = 0.60, p < .05) and 
+      reductions in stigma (Hedges' g = -1.00, p < .01), though changes in worry were 
+      not significant. Chinese participants experienced similar improvements in 
+      knowledge (Hedges' g = 0.32, p < .01) and stigma (Hedges' g = -0.45, p < .01). 
+      Indian participants had significant gains in knowledge (Hedges' g = 0.50, 
+      p < .01), but changes in stigma and worry were not statistically significant. 
+      Figures 1 and 2 illustrate changes in ADRD knowledge and stigma across the 
+      groups. CONCLUSIONS: This study underscores the value of culturally tailored, 
+      community-based interventions for improving ADRD literacy among older Asian 
+      Americans. Knowledge improved across all groups, while stigma reduction was 
+      observed in Korean and Chinese participants. Addressing dementia-related worry 
+      remains challenging, calling for innovative strategies to manage emotional 
+      responses, such as anxiety and fear, related to ADRD awareness. Further research 
+      is needed to understand subgroup differences in dementia stigma reduction.
+CI  - © 2025 The Alzheimer's Association. Alzheimer's & Dementia published by Wiley 
+      Periodicals LLC on behalf of Alzheimer's Association.
+FAU - Sun, Fei
+AU  - Sun F
+AD  - Michigan State University, East Lansing, MI, USA.
+FAU - Ortiz, Daniel Velez
+AU  - Ortiz DV
+AD  - Michigan State University, East Lansing, MI, USA.
+LA  - eng
+PT  - Journal Article
+PL  - United States
+TA  - Alzheimers Dement
+JT  - Alzheimer's & dementia : the journal of the Alzheimer's Association
+JID - 101231978
+SB  - IM
+MH  - Humans
+MH  - Female
+MH  - Male
+MH  - *Asian/psychology
+MH  - *Dementia/psychology/ethnology/therapy
+MH  - Aged
+MH  - Aged, 80 and over
+MH  - *Social Stigma
+MH  - *Health Knowledge, Attitudes, Practice/ethnology
+MH  - Michigan
+EDAT- 2025/12/27 00:54
+MHDA- 2025/12/27 00:55
+CRDT- 2025/12/26 20:55
+PHST- 2025/12/27 00:55 [medline]
+PHST- 2025/12/27 00:54 [pubmed]
+PHST- 2025/12/26 20:55 [entrez]
+AID - 10.1002/alz70858_107770 [doi]
+PST - ppublish
+SO  - Alzheimers Dement. 2025 Dec;21 Suppl 4:e107770. doi: 10.1002/alz70858_107770.
+
+PMID- 41452704
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251226
+LR  - 20251226
+IS  - 1552-5279 (Electronic)
+IS  - 1552-5260 (Linking)
+VI  - 21 Suppl 4
+DP  - 2025 Dec
+TI  - Dementia Care Research and Psychosocial Factors.
+PG  - e105343
+LID - 10.1002/alz70858_105343 [doi]
+AB  - BACKGROUND: Alzheimer's disease and related dementias (ADRD) affect approximately 
+      202,800 residents in Michigan, with many living in rural areas. These conditions 
+      impose significant financial, physical, and psychological burdens on family 
+      caregivers, who play a critical role in supporting this population. Providing 
+      access to resources and support is crucial to dementia care, as there is 
+      currently no medical cure for ADRD. However, rural caregivers face persistent 
+      challenges, including limited availability of services, transportation barriers, 
+      insufficient knowledge of ADRD and care, and a lack of culturally appropriate 
+      services. AIMS: This project seeks to address disparities in access to dementia 
+      support and services for underserved rural communities by providing a 
+      technology-based platform. A particular focus is placed on rural communities, 
+      with an emphasis caregivers. APPROACH: The project employs a two-tiered, 
+      technology-assisted service model developed through partnerships between the MSU 
+      School of Social Work and the Region 9 Area Agency on Aging. Tier 1 - Self-Paced 
+      Support: Delivered through the Trualta online platform, this level provides users 
+      with information, training, and tailored dementia-related resources. Tier 2 - 
+      Staff-facilitated Support: Offered by MSW staff and interns, this includes both 
+      in-person and online dementia education and caregiver support services. This tier 
+      also enhances the workforce capacity of staff and interns to assist families 
+      affected by dementia, particularly in rural and minority communities. FINDINGS: 
+      About 40% of caregivers registered on the Trualta platform are over 60, with 
+      slightly less than 40% aged 46-60. Approximately 14% of users are male. The 
+      overall use level is moderate. The most frequently accessed resources include 
+      caregiver wellness, balancing work and caregiving, and practical tips for 
+      toileting and transferring. Other popular features include monthly seminars and 
+      community forums. Personalized training was well received among rural 
+      participants and showed improve knowledge of ADRD and reduction of caregiver 
+      stress. Implications in terms of improving access to dementia services in rural 
+      communities reflect on the sustainability of the community collaboration model, 
+      highlighting its potential to enhance the quality of life for families affected 
+      by dementia across rural populations in Michigan.
+CI  - © 2025 The Alzheimer's Association. Alzheimer's & Dementia published by Wiley 
+      Periodicals LLC on behalf of Alzheimer's Association.
+FAU - Ortiz, Daniel Velez
+AU  - Ortiz DV
+AD  - Michigan State University, East Lansing, MI, USA.
+FAU - Sun, Fei
+AU  - Sun F
+AD  - Michigan State University, East Lansing, MI, USA.
+FAU - Hassen-Swarthout, Cheryl
+AU  - Hassen-Swarthout C
+AD  - Michigan State University, East Lansing, MI, USA.
+FAU - Patano, Arienne
+AU  - Patano A
+AD  - Michigan State University, East Lansing, MI, USA.
+LA  - eng
+PT  - Journal Article
+PL  - United States
+TA  - Alzheimers Dement
+JT  - Alzheimer's & dementia : the journal of the Alzheimer's Association
+JID - 101231978
+SB  - IM
+MH  - Humans
+MH  - *Caregivers/psychology
+MH  - *Dementia/psychology/therapy/nursing
+MH  - Rural Population
+MH  - Male
+MH  - Female
+MH  - Michigan
+MH  - Health Services Accessibility
+MH  - Aged
+MH  - Social Support
+MH  - Middle Aged
+EDAT- 2025/12/26 18:29
+MHDA- 2025/12/26 18:30
+CRDT- 2025/12/26 12:33
+PHST- 2025/12/26 18:30 [medline]
+PHST- 2025/12/26 18:29 [pubmed]
+PHST- 2025/12/26 12:33 [entrez]
+AID - 10.1002/alz70858_105343 [doi]
+PST - ppublish
+SO  - Alzheimers Dement. 2025 Dec;21 Suppl 4:e105343. doi: 10.1002/alz70858_105343.
+
+PMID- 40824757
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251013
+LR  - 20251120
+IS  - 1555-905X (Electronic)
+IS  - 1555-9041 (Print)
+IS  - 1555-9041 (Linking)
+VI  - 20
+IP  - 10
+DP  - 2025 Oct 1
+TI  - Patient Engagement in the Design and Conduct of the HOPE Trial: Addressing 
+      Chronic Pain in Hemodialysis Patients.
+PG  - 1461-1469
+LID - 10.2215/CJN.0000000866 [doi]
+AB  - The HOPE Consortium Trial to Reduce Pain and Opioid Use in Hemodialysis was a 
+      randomized, controlled trial funded by the National Institute of Diabetes and 
+      Digestive and Kidney Diseases. Patients on hemodialysis suffering from chronic 
+      pain were randomly assigned to receive usual care or a 12-week pain coping skills 
+      training program delivered remotely by trained coaches followed by 12 weeks of 
+      skills reinforcement via interactive voice response. Patient advisors 
+      participated in all stages of the study, including study design and development 
+      of recruitment materials. During the trial, patient advisors met monthly as an 
+      Advisory Board. In addition, patient advisors participated in all Steering 
+      Committee meetings, including in-person meetings and biweekly remote meetings. 
+      Patient advisors were represented on all study committees, with particularly 
+      extensive involvement in the Recruitment and Retention Committee. Patient 
+      advisors made important contributions to study design and conduct. Their 
+      involvement was critical to the study's successful enrollment and retention of 
+      study participants. Patient advisors characterized their involvement positively. 
+      They attributed their satisfaction with the experience to their full integration 
+      into in all aspects of the study and their treatment as equal partners. Several 
+      patient advisors have subsequently taken on other research, patient advocacy, or 
+      leadership roles, facilitated in part through their participation in the HOPE 
+      Trial. This study details the ways patient advisors were enlisted and decided to 
+      participate; outlines their many contributions; describes their experience; and 
+      provides guidance on how researchers can successfully incorporate patient 
+      advisors into future studies.
+CI  - Copyright © 2025 by the American Society of Nephrology.
+FAU - White, David M
+AU  - White DM
+AUID- ORCID: 0000-0001-8218-1287
+AD  - American Association of Kidney Patients, Tampa, Florida.
+FAU - Kimmel, Paul L
+AU  - Kimmel PL
+AD  - Department of Medicine, George Washington University, Washington, DC.
+FAU - Dember, Laura M
+AU  - Dember LM
+AUID- ORCID: 0000-0002-9735-7473
+AD  - Renal, Electrolyte and Hypertension Division, Department of Medicine, University 
+      of Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania.
+AD  - Department of Biostatistics, Epidemiology and Informatics, University of 
+      Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania.
+AD  - Center for Clinical Epidemiology and Biostatistics, University of Pennsylvania 
+      Perelman School of Medicine, Philadelphia, Pennsylvania.
+FAU - Wilkie, Caroline
+AU  - Wilkie C
+AUID- ORCID: 0009-0009-9212-7001
+AD  - Punta Gorda, Florida.
+FAU - Edwards, Dawn P
+AU  - Edwards DP
+AD  - New York, New York.
+FAU - Williams, Joel
+AU  - Williams J
+AD  - Minneapolis, Minnesota.
+FAU - Bernardo, Leah
+AU  - Bernardo L
+AUID- ORCID: 0009-0004-4539-9024
+AD  - Center for Clinical Epidemiology and Biostatistics, University of Pennsylvania 
+      Perelman School of Medicine, Philadelphia, Pennsylvania.
+FAU - Quintana, Nina
+AU  - Quintana N
+AD  - Chicago, Illinois.
+FAU - Cheatle, Martin D
+AU  - Cheatle MD
+AD  - Department of Psychiatry, Department of Anesthesiology and Critical Care, 
+      University of Pennsylvania Perelman School of Medicine, Philadelphia, 
+      Pennsylvania.
+FAU - Lash, James P
+AU  - Lash JP
+AUID- ORCID: 0000-0002-6580-4080
+AD  - Department of Medicine, University of Illinois Hospital and Health Sciences 
+      Center, University of Illinois Chicago, Chicago, Illinois.
+FAU - Fischer, Michael J
+AU  - Fischer MJ
+AD  - Department of Medicine, University of Illinois Hospital and Health Sciences 
+      Center, University of Illinois Chicago, Chicago, Illinois.
+AD  - Medical Service, Jesse Brown VA Medical Center, Chicago, Illinois.
+AD  - Center of Innovation for Complex Chronic Healthcare, Edward Hines Jr., VA 
+      Hospital, Hines, Illinois.
+FAU - Schmidt, Rebecca
+AU  - Schmidt R
+AUID- ORCID: 0000-0001-5232-5083
+AD  - Division of Nephrology, Department of Medicine, West Virginia University School 
+      of Medicine, Morgantown, West Virginia.
+FAU - Doorenbos, Ardith
+AU  - Doorenbos A
+AD  - Biobehavioral Nursing Science College of Nursing, University of Illinois Chicago, 
+      Chicago, Illinois.
+AD  - Hennepin Healthcare Research Institute, Minneapolis, Minnesota.
+FAU - Schrauben, Sarah
+AU  - Schrauben S
+AUID- ORCID: 0000-0003-2557-5161
+AD  - Renal, Electrolyte and Hypertension Division, Department of Medicine, University 
+      of Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania.
+AD  - Department of Biostatistics, Epidemiology and Informatics, University of 
+      Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania.
+AD  - Center for Clinical Epidemiology and Biostatistics, University of Pennsylvania 
+      Perelman School of Medicine, Philadelphia, Pennsylvania.
+FAU - Johansen, Kirsten L
+AU  - Johansen KL
+AUID- ORCID: 0000-0001-6421-361
+AD  - Hennepin Healthcare Research Institute, Minneapolis, Minnesota.
+AD  - Department of Medicine, University of Minnesota Medical School, Minneapolis, 
+      Minnesota.
+CN  - HOPE Consortium, a member of the HEAL Initiative
+LA  - eng
+GR  - U01DK123786, U01DK123787, U01DK123812, U01DK123813, U01DK123814, U01DK123816, 
+      U01DK123817, U01DK123818, U01DK123821/DK/NIDDK NIH HHS/United States
+PT  - Journal Article
+PT  - Randomized Controlled Trial
+DEP - 20250818
+PL  - United States
+TA  - Clin J Am Soc Nephrol
+JT  - Clinical journal of the American Society of Nephrology : CJASN
+JID - 101271570
+RN  - 0 (Analgesics, Opioid)
+SB  - IM
+MH  - Humans
+MH  - *Renal Dialysis/adverse effects
+MH  - *Chronic Pain/etiology/therapy/psychology/diagnosis
+MH  - *Patient Participation
+MH  - *Research Design
+MH  - Adaptation, Psychological
+MH  - *Pain Management/methods
+MH  - Analgesics, Opioid/therapeutic use
+PMC - PMC12537282
+OTO - NOTNLM
+OT  - chronic hemodialysis
+OT  - clinical trial
+COIS- Disclosure forms, as provided by each author, are available with the online 
+      version of the article at http://links.lww.com/CJN/C384.
+FIR - Johansen, Kirsten L
+IR  - Johansen KL
+FIR - Bart, Gavin
+IR  - Bart G
+FIR - Krebs, Erin E
+IR  - Krebs EE
+FIR - Wetmore, James B
+IR  - Wetmore JB
+FIR - Pacheco-Hernandez, Maria
+IR  - Pacheco-Hernandez M
+FIR - Munet, Ursula
+IR  - Munet U
+FIR - Qamhiyeh, Rudy
+IR  - Qamhiyeh R
+FIR - Wambua, Mike
+IR  - Wambua M
+FIR - Kalim, Sahir
+IR  - Kalim S
+FIR - Nigwekar, Sagar U
+IR  - Nigwekar SU
+FIR - Weiner, Daniel E
+IR  - Weiner DE
+FIR - Ekor, Kome
+IR  - Ekor K
+FIR - Mengesha, Beza
+IR  - Mengesha B
+FIR - Percy, Shananssa
+IR  - Percy S
+FIR - Charytan, David M
+IR  - Charytan DM
+FIR - Goldfeld, Keith S
+IR  - Goldfeld KS
+FIR - Lee, Joshua D
+IR  - Lee JD
+FIR - Miyawaki, Nobuyuki
+IR  - Miyawaki N
+FIR - Scherer, Jennifer S
+IR  - Scherer JS
+FIR - Shallcross, Amanda J
+IR  - Shallcross AJ
+FIR - Cazes, Miri
+IR  - Cazes M
+FIR - Chaudry, Sobaata
+IR  - Chaudry S
+FIR - Dutka, Paula
+IR  - Dutka P
+FIR - Flores, Yasmine
+IR  - Flores Y
+FIR - Ortiz, Daniela Fraticelli
+IR  - Ortiz DF
+FIR - Grant, Candace
+IR  - Grant C
+FIR - Keane, Colin
+IR  - Keane C
+FIR - Krishnamurthy, Pragna
+IR  - Krishnamurthy P
+FIR - Macina, Ashley
+IR  - Macina A
+FIR - McCarthy, Angela
+IR  - McCarthy A
+FIR - Rice, Kathleen
+IR  - Rice K
+FIR - Robinson, Grace
+IR  - Robinson G
+FIR - Varela, Dalila
+IR  - Varela D
+FIR - Ways, Javaughn
+IR  - Ways J
+FIR - Fischer, Michael J
+IR  - Fischer MJ
+FIR - Doorenbos, Ardith Z
+IR  - Doorenbos AZ
+FIR - Holden, Christopher
+IR  - Holden C
+FIR - Lash, James P
+IR  - Lash JP
+FIR - Lockwood, Mark B
+IR  - Lockwood MB
+FIR - Steffen, Alana D
+IR  - Steffen AD
+FIR - Gilmartin, Cheryl
+IR  - Gilmartin C
+FIR - Goldstein, Amanda
+IR  - Goldstein A
+FIR - Meinel, Monya
+IR  - Meinel M
+FIR - Silva, Kimberly
+IR  - Silva K
+FIR - Zamora, Guillermo
+IR  - Zamora G
+FIR - Jhamb, Manisha
+IR  - Jhamb M
+FIR - Bulls, Hailey W
+IR  - Bulls HW
+FIR - Hamm, Megan E
+IR  - Hamm ME
+FIR - Kamat, Sanjana
+IR  - Kamat S
+FIR - Liebschutz, Jane M
+IR  - Liebschutz JM
+FIR - Steel, Jennifer L
+IR  - Steel JL
+FIR - Yabes, Jonathan G
+IR  - Yabes JG
+FIR - Lacey, Precious
+IR  - Lacey P
+FIR - Olejniczak, Donna
+IR  - Olejniczak D
+FIR - Schopp, Mary
+IR  - Schopp M
+FIR - Weimer, Melissa
+IR  - Weimer M
+FIR - Wood, Vincent
+IR  - Wood V
+FIR - Eneanya, Nwamaka D
+IR  - Eneanya ND
+FIR - Schrauben, Sarah J
+IR  - Schrauben SJ
+FIR - Almonte-Then, Stephany
+IR  - Almonte-Then S
+FIR - Amonu, Chigozie
+IR  - Amonu C
+FIR - Bishop, Nicholas
+IR  - Bishop N
+FIR - Park, Diane
+IR  - Park D
+FIR - Stallings, Taylor
+IR  - Stallings T
+FIR - Mehrotra, Rajnish
+IR  - Mehrotra R
+FIR - Bansal, Nisha
+IR  - Bansal N
+FIR - Bhatraju, Elenore P
+IR  - Bhatraju EP
+FIR - Weisbord, Steven D
+IR  - Weisbord SD
+FIR - Anderson, Lisa
+IR  - Anderson L
+FIR - Johnson, Sydney
+IR  - Johnson S
+FIR - Laszlo, Kaeleb
+IR  - Laszlo K
+FIR - Linke, Lori
+IR  - Linke L
+FIR - Unruh, Mark L
+IR  - Unruh ML
+FIR - Argyropoulos, Christos P
+IR  - Argyropoulos CP
+FIR - Pankratz, Shane
+IR  - Pankratz S
+FIR - Quinn, Davin
+IR  - Quinn D
+FIR - Garcia, George
+IR  - Garcia G
+FIR - Meza, Monica Bajana
+IR  - Meza MB
+FIR - Cardona, Monica
+IR  - Cardona M
+FIR - Weidner, Tammy Seaman
+IR  - Weidner TS
+FIR - Trejo, Greg
+IR  - Trejo G
+FIR - Cukor, Daniel
+IR  - Cukor D
+FIR - Berman, Nathaniel
+IR  - Berman N
+FIR - Chen, Nelson
+IR  - Chen N
+FIR - Chicos, Ines
+IR  - Chicos I
+FIR - Donahue, Stephanie
+IR  - Donahue S
+FIR - Gong, Anna
+IR  - Gong A
+FIR - Cavanaugh, Kerri L
+IR  - Cavanaugh KL
+FIR - Brintz, Carrie E
+IR  - Brintz CE
+FIR - Edwards, David A
+IR  - Edwards DA
+FIR - Ikizler, T Alp
+IR  - Ikizler TA
+FIR - Mishra, Puneet
+IR  - Mishra P
+FIR - Stewart, Thomas
+IR  - Stewart T
+FIR - Berry, DeVitra
+IR  - Berry D
+FIR - Merrimon, Don
+IR  - Merrimon D
+FIR - Opeke, Samuel
+IR  - Opeke S
+FIR - Pleasant, Sarah
+IR  - Pleasant S
+FIR - Pegues, Hadassah
+IR  - Pegues H
+FIR - Roach, Christopher
+IR  - Roach C
+FIR - Williams, Sonya
+IR  - Williams S
+FIR - Pellegrino, Bethany
+IR  - Pellegrino B
+FIR - McNeil, Daniel W
+IR  - McNeil DW
+FIR - Moss, Alvin H
+IR  - Moss AH
+FIR - Schmidt, Rebecca J
+IR  - Schmidt RJ
+FIR - Dalton, Cheryl
+IR  - Dalton C
+FIR - O'Connell, Kristy
+IR  - O'Connell K
+FIR - Wilkinson, Maryanne
+IR  - Wilkinson M
+FIR - Becker, William C
+IR  - Becker WC
+FIR - Belcher, Justin M
+IR  - Belcher JM
+FIR - Crowley, Susan T
+IR  - Crowley ST
+FIR - Esserman, Denise
+IR  - Esserman D
+FIR - Falker, Caroline G
+IR  - Falker CG
+FIR - Heapy, Alicia A
+IR  - Heapy AA
+FIR - Vassilieva, Svetlana
+IR  - Vassilieva S
+FIR - Zuniga, Samara
+IR  - Zuniga S
+FIR - Pun, Patrick H
+IR  - Pun PH
+FIR - Kourany, Wissam M
+IR  - Kourany WM
+FIR - Lefler, James
+IR  - Lefler J
+FIR - Purdy, Teresa
+IR  - Purdy T
+FIR - Hammond, Jenika
+IR  - Hammond J
+FIR - Harris, Khristian
+IR  - Harris K
+FIR - Hoffman, Sara
+IR  - Hoffman S
+FIR - Rutledge, Jeanette
+IR  - Rutledge J
+FIR - Morasco, Benjamin J
+IR  - Morasco BJ
+FIR - Blazes, Christopher K
+IR  - Blazes CK
+FIR - Stauffer, Christopher S
+IR  - Stauffer CS
+FIR - Adams, Melissa
+IR  - Adams M
+FIR - Collins, Deza'Rae
+IR  - Collins D
+FIR - Torres, Richard
+IR  - Torres R
+FIR - Penfield, Jeffrey
+IR  - Penfield J
+FIR - Barbosa, Monica
+IR  - Barbosa M
+FIR - Beeks, Levi
+IR  - Beeks L
+FIR - Guajardo, Erik
+IR  - Guajardo E
+FIR - Sanchez, Sindi
+IR  - Sanchez S
+FIR - Mehta, Mansi
+IR  - Mehta M
+FIR - Cosmin, Adrian
+IR  - Cosmin A
+FIR - Goldfarb, David S
+IR  - Goldfarb DS
+FIR - Felson, Sabrina
+IR  - Felson S
+FIR - Sands, Brian
+IR  - Sands B
+FIR - Modersitzki, Frank
+IR  - Modersitzki F
+FIR - Dember, Laura M
+IR  - Dember LM
+FIR - Cheatle, Martin D
+IR  - Cheatle MD
+FIR - Farrar, John T
+IR  - Farrar JT
+FIR - Hsu, Jesse Y
+IR  - Hsu JY
+FIR - Joffe, Steve
+IR  - Joffe S
+FIR - Kampman, Kyle M
+IR  - Kampman KM
+FIR - Keefe, Francis J
+IR  - Keefe FJ
+FIR - Landis, J Richard
+IR  - Landis JR
+FIR - Barrell, Ted
+IR  - Barrell T
+FIR - Bernardo, Leah
+IR  - Bernardo L
+FIR - Kuzla, Natalie
+IR  - Kuzla N
+FIR - Joffe, Jonah
+IR  - Joffe J
+FIR - Walsh, Joanna
+IR  - Walsh J
+FIR - Edwards, Dawn P
+IR  - Edwards DP
+FIR - Grindstaff, Robert E
+IR  - Grindstaff RE
+FIR - Hoover, Andre
+IR  - Hoover A
+FIR - Lerner, Stephen
+IR  - Lerner S
+FIR - Mims, Roger
+IR  - Mims R
+FIR - Quintana, Nina
+IR  - Quintana N
+FIR - Sousa, Steven
+IR  - Sousa S
+FIR - Villareal, Darlene
+IR  - Villareal D
+FIR - White, David M
+IR  - White DM
+FIR - Wilkie, Caroline
+IR  - Wilkie C
+FIR - Williams, Joel
+IR  - Williams J
+FIR - Dyer, Veronica
+IR  - Dyer V
+FIR - Kalam, Eshika
+IR  - Kalam E
+FIR - Contreras, Blanca
+IR  - Contreras B
+FIR - Clark, Carlyn
+IR  - Clark C
+FIR - Howell, Heather
+IR  - Howell H
+FIR - Payne, Kevin
+IR  - Payne K
+FIR - Busch, Andrew M
+IR  - Busch AM
+FIR - Cameron, Sarah
+IR  - Cameron S
+FIR - Leon, Adamaris Arteaga
+IR  - Leon AA
+FIR - Ashley, Elena
+IR  - Ashley E
+FIR - Palma, Gabriela Chacon
+IR  - Palma GC
+FIR - Chalamidas, Katy
+IR  - Chalamidas K
+FIR - Edeh, Oluoma
+IR  - Edeh O
+FIR - Gear, Lindsay
+IR  - Gear L
+FIR - Guy, Cameron
+IR  - Guy C
+FIR - Kimura, Grace
+IR  - Kimura G
+FIR - Cupe, Alexander Leon
+IR  - Cupe AL
+FIR - Luo, Henry
+IR  - Luo H
+FIR - McDaniels, Katherine
+IR  - McDaniels K
+FIR - McLaren, Sofia
+IR  - McLaren S
+FIR - Mejia, Valeria
+IR  - Mejia V
+FIR - Mullins, Claire
+IR  - Mullins C
+FIR - Okereke, Uchechukwu
+IR  - Okereke U
+FIR - Rudow, Gabriel
+IR  - Rudow G
+FIR - Sosa, Giselle Rodriguez
+IR  - Sosa GR
+FIR - Sullivan, Lily
+IR  - Sullivan L
+FIR - Torres, John
+IR  - Torres J
+FIR - Vilchis, Hugo
+IR  - Vilchis H
+FIR - Barton, Amber
+IR  - Barton A
+FIR - Casilli, Victoria
+IR  - Casilli V
+FIR - Connelly, Lynda
+IR  - Connelly L
+FIR - Dirks, Jane
+IR  - Dirks J
+FIR - Farkas, Luke
+IR  - Farkas L
+FIR - Geibel, Ana
+IR  - Geibel A
+FIR - Kirsch, Olivia
+IR  - Kirsch O
+FIR - Kubrick, Paula
+IR  - Kubrick P
+FIR - Lietz, Patricia
+IR  - Lietz P
+FIR - Self, Brandon
+IR  - Self B
+FIR - String, Susan
+IR  - String S
+FIR - Wilson, Olivia
+IR  - Wilson O
+FIR - Abbott, Kevin C
+IR  - Abbott KC
+FIR - Kimmel, Paul L
+IR  - Kimmel PL
+FIR - Norton, Jenna M
+IR  - Norton JM
+FIR - Rankin, Tracy L
+IR  - Rankin TL
+FIR - Barton, Bruce
+IR  - Barton B
+FIR - Atkinson, Jane
+IR  - Atkinson J
+FIR - Bensouda, Melissa
+IR  - Bensouda M
+FIR - Fillingim, Roger B
+IR  - Fillingim RB
+FIR - Freeman, Michael
+IR  - Freeman M
+FIR - Garland, Andrew
+IR  - Garland A
+FIR - Gassman, Jennifer J
+IR  - Gassman JJ
+FIR - Nissenson, Allen R
+IR  - Nissenson AR
+FIR - Robb, Maile
+IR  - Robb M
+FIR - Sandbrink, Friedhelm
+IR  - Sandbrink F
+FIR - Schiller, Brigitte
+IR  - Schiller B
+FIR - Storch, Eric
+IR  - Storch E
+FIR - Thomas, David
+IR  - Thomas D
+FIR - Weiss, Roger
+IR  - Weiss R
+EDAT- 2025/08/18 22:12
+MHDA- 2025/10/13 12:31
+PMCR- 2026/10/01
+CRDT- 2025/08/18 12:52
+PHST- 2026/10/01 00:00 [pmc-release]
+PHST- 2025/10/13 12:31 [medline]
+PHST- 2025/08/18 22:12 [pubmed]
+PHST- 2025/08/18 12:52 [entrez]
+AID - 01277230-202510000-00019 [pii]
+AID - CJASN-2024-000990 [pii]
+AID - 10.2215/CJN.0000000866 [doi]
+PST - ppublish
+SO  - Clin J Am Soc Nephrol. 2025 Oct 1;20(10):1461-1469. doi: 10.2215/CJN.0000000866. 
+      Epub 2025 Aug 18.
+
+PMID- 40358601
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251201
+LR  - 20251201
+IS  - 2163-0763 (Electronic)
+IS  - 2163-0755 (Linking)
+VI  - 99
+IP  - 6
+DP  - 2025 Dec 1
+TI  - Posttraumatic stress disorder mitigation in trauma patients: An evidence-based 
+      systematic review from the Eastern Association for the Surgery of Trauma.
+PG  - 962-974
+LID - 10.1097/TA.0000000000004639 [doi]
+AB  - BACKGROUND: Because of advances in trauma care, there has been increased survival 
+      among trauma patients. However, less progress has been made to address 
+      posttraumatic psychological disorders. Many trauma patients (19-42%) report 
+      emotional or psychological distress after injury, and over one in five will 
+      develop posttraumatic stress disorder (PTSD) and/or depression within the first 
+      postinjury year. We aim to establish a practice management guideline using a 
+      systematic review to provide guidance on early identification of individuals at 
+      risk for PTSD and evidence-based treatment options to assist our patients to 
+      mitigate the development of PTSD. METHODS: Clinically relevant questions 
+      regarding screening of and intervention for PTSD in adult trauma patients with 
+      clearly defined patient Population(s), Intervention(s), Comparison(s), and 
+      appropriately selected Outcomes were determined. A systematic literature review 
+      was conducted for the period of January 1, 1996, to September 9, 2023. The 
+      quality of evidence was assessed using Grading of Recommendations Assessment, 
+      Development and Evaluation methodology. The working group reached consensus on 
+      the final evidence-based recommendations. RESULTS: The literature search yielded 
+      9,387 studies, of which 25 met the criteria for inclusion. Screening and 
+      interventions were mostly successful in the identification and management of 
+      acute stress disorder/PTSD. The use of cognitive behavioral therapy was the most 
+      successful therapy, especially when used with high-risk individuals. CONCLUSION: 
+      We conditionally recommend screening to identify patients at risk for PTSD during 
+      their initial hospitalization. We strongly recommend the use of cognitive 
+      behavioral therapy for mitigation of PTSD. LEVEL OF EVIDENCE: Systematic 
+      Review/Meta-analysis; Level II.
+CI  - Copyright © 2025 Wolters Kluwer Health, Inc. All rights reserved.
+FAU - Kartiko, Susan
+AU  - Kartiko S
+AUID- ORCID: 0000-0002-4688-1523
+AD  - From the Department of Surgery (S.K., J.A.), The George Washington University 
+      School of Medicine and Health Sciences, Washington, DC; Division of Trauma 
+      Surgery and Surgical Critical Care (R.R.), Legacy Emanuel Medical Center, 
+      Portland, Oregon; Department of Surgery (J.A.Z.), Center for Trauma and Critical 
+      Care, The George Washington University School of Medicine and Health Sciences, 
+      Washington, DC; Department of Surgery (L.C.T.), Northwestern University, Chicago, 
+      Illinois; Department of Surgery (L.P.), Division of Trauma and Acute Care 
+      Surgery, Penn Medicine Lancaster General Health, Lancaster, Pennsylvania; 
+      Technology Applications Center for Healthful Lifestyles, Departments of Nursing 
+      (K.J.R.) and Psychiatry (K.J.R.), Medical University of South Carolina, 
+      Charleston, South Carolina; James A. Zimble Learning Resource Center (P.L.), 
+      Uniformed Services University of the Health Sciences, Bethesda, Maryland; 
+      Himmelfarb Health Sciences Library (D.W., S.K.), The George Washington 
+      University, Washington, DC; Department of Surgery (H.M.), Jazan University, Saudi 
+      Arabia, Jazan, South Arabia; Department of Surgery (R.N.S.), Emory University 
+      School of Medicine, Grady Hospital System, Atlanta, Georgia; MUSC Turning the 
+      Tide Violence Intervention Program, Department of Surgery (A.B.H.), Medical 
+      University of South Carolina, Charleston, South Carolina; Boston University 
+      Chobanian and Avedisian School of Medicine (L.A.), Boston, Massachusetts; 
+      Department of Surgery (D.O.), Indiana University School of Medicine, Eskenazi 
+      Health Smith Level 1 Trauma Center, Indianapolis, Indiana; Department of Surgery 
+      (S.A.H.), Westside Hospital, Plantation, Florida; Department of Surgery (C.B.), 
+      Natividad Medical Center, Salinas, California; Division of Burn, Trauma, Acute 
+      and Critical Care Surgery, Department of Surgery (H.P.), University of Texas 
+      Southwestern Medical Center, Dallas, Texas; Division of Trauma and Acute Care 
+      Surgery (P.M.), Medical College of Wisconsin, Milwaukee, Wisconsin; and Division 
+      of Acute Care Surgery (A.L.T.), Rutgers Robert Wood Johnson Medical School, New 
+      Brunswick, New Jersey.
+FAU - Atahar, Jayati
+AU  - Atahar J
+FAU - Rattan, Rishi
+AU  - Rattan R
+FAU - Zebley, James A
+AU  - Zebley JA
+FAU - Tatebe, Leah C
+AU  - Tatebe LC
+FAU - Perea, Lindsey
+AU  - Perea L
+FAU - Ruggiero, Kenneth J
+AU  - Ruggiero KJ
+FAU - Levett, Paul
+AU  - Levett P
+FAU - Wassertzug, Deborah
+AU  - Wassertzug D
+FAU - Koenig, Susan
+AU  - Koenig S
+FAU - Mashbari, Hassan
+AU  - Mashbari H
+FAU - Smith, Randi N
+AU  - Smith RN
+FAU - Hink, Ashley B
+AU  - Hink AB
+FAU - Allee, Lisa
+AU  - Allee L
+FAU - Ortiz, Damaris
+AU  - Ortiz D
+FAU - Hai, Shaikh A
+AU  - Hai SA
+FAU - Butler, Caroline
+AU  - Butler C
+FAU - Prince, Hillary
+AU  - Prince H
+FAU - Murphy, Patrick
+AU  - Murphy P
+FAU - Teichman, Amanda L
+AU  - Teichman AL
+LA  - eng
+PT  - Journal Article
+PT  - Systematic Review
+DEP - 20250513
+PL  - United States
+TA  - J Trauma Acute Care Surg
+JT  - The journal of trauma and acute care surgery
+JID - 101570622
+SB  - IM
+MH  - Humans
+MH  - *Stress Disorders, Post-Traumatic/therapy/diagnosis/etiology/prevention & control
+MH  - *Wounds and Injuries/psychology/complications
+MH  - Practice Guidelines as Topic
+MH  - Cognitive Behavioral Therapy/methods
+OTO - NOTNLM
+OT  - PTSD
+OT  - acute stress disorder
+OT  - cognitive behavioral therapy
+OT  - mental health
+EDAT- 2025/05/13 13:50
+MHDA- 2025/12/01 18:51
+CRDT- 2025/05/13 10:43
+PHST- 2024/12/13 00:00 [received]
+PHST- 2025/03/13 00:00 [accepted]
+PHST- 2025/12/01 18:51 [medline]
+PHST- 2025/05/13 13:50 [pubmed]
+PHST- 2025/05/13 10:43 [entrez]
+AID - 01586154-990000000-00985 [pii]
+AID - 10.1097/TA.0000000000004639 [doi]
+PST - ppublish
+SO  - J Trauma Acute Care Surg. 2025 Dec 1;99(6):962-974. doi: 
+      10.1097/TA.0000000000004639. Epub 2025 May 13.
+
+PMID- 40493342
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250916
+LR  - 20250916
+IS  - 1559-1182 (Electronic)
+IS  - 0893-7648 (Print)
+IS  - 0893-7648 (Linking)
+VI  - 62
+IP  - 10
+DP  - 2025 Oct
+TI  - Unraveling Predominantly Inattentive ADHD (ADHD-PI): Insights from Proteomic 
+      Analysis of the Striatum of Thyroid Hormone-Responsive Protein 
+      (THRSP)-Overexpressing Mice.
+PG  - 13225-13249
+LID - 10.1007/s12035-025-05031-z [doi]
+AB  - Attention-deficit/hyperactivity disorder, or ADHD, is a neurodevelopmental 
+      disorder with poorly understood molecular mechanisms. Recent studies have 
+      proposed that gene expression involved in regulating synaptic transmission in the 
+      striatum may play a role in ADHD pathogenesis. To explore the molecular basis of 
+      ADHD, we utilized proteomic analysis using whole striatal tissues from early 
+      adult thyroid hormone-responsive protein-overexpressing (THRSP-OE) mice, which 
+      displayed defining characteristics of predominantly inattentive ADHD (ADHD-PI). 
+      We focused on the striatal brain region due to its critical role in the 
+      regulation of attention, motivation, and reward processing. Moreover, the 
+      striatum modulates dopaminergic pathways that are known to be impaired in ADHD. 
+      Our analysis revealed an innate overexpression of Snap25 protein in THRSP-OE 
+      mice, indicating possible alterations in the SNARE protein complex and potential 
+      neurotransmitter dysregulation. Furthermore, a binding affinity study showed 
+      reduced dopamine D1 receptor binding concentrations and pronounced low dopamine 
+      levels in THRSP-OE mice. Repeated seven-day injections of methylphenidate 
+      improved the low dopamine levels, reducing the EEG theta/beta ratio in this 
+      animal model. These findings suggest new markers specific to the ADHD-PI 
+      presentation and further support the role of Snap25 dysregulation and possible 
+      SNARE protein complex alterations in ADHD-PI.
+CI  - © 2025. The Author(s).
+FAU - Custodio, Raly James Perez
+AU  - Custodio RJP
+AD  - Networking Group Aging, Department of Ergonomics, Leibniz Research Centre for 
+      Working Environment and Human Factors at TU Dortmund (IfADo), Ardeystrasse 67, 
+      44139, Dortmund, Germany. custodio@ifado.de.
+FAU - Sayson, Leandro Val
+AU  - Sayson LV
+AD  - Department of Pharmacy, Uimyung Research Institute for Neuroscience, Sahmyook 
+      University, 815 Hwarangro, Nowon-gu, Seoul, 01795, Republic of Korea.
+AD  - Addiction Research Group, Schulich School of Medicine & Dentistry, University of 
+      Western Ontario, London, N6A 5C1, Canada.
+FAU - Cho, Ara
+AU  - Cho A
+AD  - Graduate School of Convergence Science and Technology and College of Medicine, 
+      Department of Molecular Medicine and Biopharmaceutical Sciences, Seoul National 
+      University, 103 Daehak-ro, Jongno-gu, Seoul, 03080, Republic of Korea.
+FAU - Jung, Hyeryeon
+AU  - Jung H
+AD  - Graduate School of Convergence Science and Technology and College of Medicine, 
+      Department of Molecular Medicine and Biopharmaceutical Sciences, Seoul National 
+      University, 103 Daehak-ro, Jongno-gu, Seoul, 03080, Republic of Korea.
+FAU - Ortiz, Darlene Mae
+AU  - Ortiz DM
+AD  - College of Pharmacy, Dongduk Women's University, 60 Hwarang-ro, Seongbuk-gu, 
+      Seoul, 02748, Republic of Korea.
+FAU - Lee, Hyun Jun
+AU  - Lee HJ
+AD  - Department of Pharmacy, Uimyung Research Institute for Neuroscience, Sahmyook 
+      University, 815 Hwarangro, Nowon-gu, Seoul, 01795, Republic of Korea.
+AD  - College of Pharmacy, Dongduk Women's University, 60 Hwarang-ro, Seongbuk-gu, 
+      Seoul, 02748, Republic of Korea.
+FAU - Alyan, Emad
+AU  - Alyan E
+AD  - Experimental Ergonomics, Department of Ergonomics, Leibniz Research Centre for 
+      Working Environment and Human Factors at TU Dortmund (IfADo), Ardeystrasse 67, 
+      44139, Dortmund, Germany.
+FAU - Wascher, Edmund
+AU  - Wascher E
+AD  - Experimental Ergonomics, Department of Ergonomics, Leibniz Research Centre for 
+      Working Environment and Human Factors at TU Dortmund (IfADo), Ardeystrasse 67, 
+      44139, Dortmund, Germany.
+FAU - Getzmann, Stephan
+AU  - Getzmann S
+AD  - Networking Group Aging, Department of Ergonomics, Leibniz Research Centre for 
+      Working Environment and Human Factors at TU Dortmund (IfADo), Ardeystrasse 67, 
+      44139, Dortmund, Germany.
+FAU - Kim, Mikyung
+AU  - Kim M
+AD  - Department of Pharmacy, Uimyung Research Institute for Neuroscience, Sahmyook 
+      University, 815 Hwarangro, Nowon-gu, Seoul, 01795, Republic of Korea.
+AD  - Department of Chemistry & Life Science, Sahmyook University, 815 Hwarang-ro, 
+      Nowon-gu, Seoul, 01795, Republic of Korea.
+FAU - Kim, Kyeong-Man
+AU  - Kim KM
+AD  - Department of Pharmacology, College of Pharmacy, Chonnam National University, 77 
+      Yongbong-ro, Buk-gu, Gwangju, 61186, Republic of Korea.
+FAU - Yi, Eugene C
+AU  - Yi EC
+AD  - Graduate School of Convergence Science and Technology and College of Medicine, 
+      Department of Molecular Medicine and Biopharmaceutical Sciences, Seoul National 
+      University, 103 Daehak-ro, Jongno-gu, Seoul, 03080, Republic of Korea. 
+      euyi@snu.ac.kr.
+FAU - Kim, Hee Jin
+AU  - Kim HJ
+AD  - Department of Pharmacy, Uimyung Research Institute for Neuroscience, Sahmyook 
+      University, 815 Hwarangro, Nowon-gu, Seoul, 01795, Republic of Korea. 
+      hjkim@syu.ac.kr.
+FAU - Cheong, Jae Hoon
+AU  - Cheong JH
+AD  - Institute for New Drug Development, College of Pharmacy, Jeonbuk National 
+      University, 567 Baekje-daero, Deokjin-gu, Jeonju, 54896, Republic of Korea. 
+      cheongjh@jbnu.ac.kr.
+LA  - eng
+GR  - 2020M3E5D9080791/National Research Foundation of Korea/
+PT  - Journal Article
+DEP - 20250610
+PL  - United States
+TA  - Mol Neurobiol
+JT  - Molecular neurobiology
+JID - 8900963
+RN  - 0 (Synaptosomal-Associated Protein 25)
+RN  - VTD58H1Z2X (Dopamine)
+RN  - 0 (Receptors, Dopamine D1)
+RN  - 207ZZ9QZ49 (Methylphenidate)
+SB  - IM
+MH  - Animals
+MH  - *Attention Deficit Disorder with Hyperactivity/metabolism/physiopathology
+MH  - *Proteomics/methods
+MH  - *Corpus Striatum/metabolism
+MH  - Synaptosomal-Associated Protein 25/metabolism
+MH  - Dopamine/metabolism
+MH  - Mice
+MH  - Mice, Transgenic
+MH  - Male
+MH  - Receptors, Dopamine D1/metabolism
+MH  - Methylphenidate/pharmacology
+PMC - PMC12433356
+OTO - NOTNLM
+OT  - Adult ADHD
+OT  - Animal model
+OT  - SNARE complex
+OT  - Snap25
+OT  - THRSP-OE mice
+OT  - Thyroid hormone-responsive protein
+COIS- Declarations. Ethical Approval: All animal care and procedures followed the 
+      Principles of Laboratory Animal Care (NIH Publication No. 85–23, revised 1985), 
+      the Animal Ethics Review Board of Sahmyook University, South Korea 
+      (SYUIACUC2023-002), and complied with the 3Rs framework and ARRIVE guidelines 
+      recommended by Molecular Neurobiology. Consent for Publication: All authors have 
+      approved the manuscript and agreed with its submission and publication. Competing 
+      interests: The authors declare no competing interests.
+EDAT- 2025/06/10 13:26
+MHDA- 2025/09/16 13:03
+PMCR- 2025/06/10
+CRDT- 2025/06/10 11:19
+PHST- 2024/05/24 00:00 [received]
+PHST- 2025/05/02 00:00 [accepted]
+PHST- 2025/09/16 13:03 [medline]
+PHST- 2025/06/10 13:26 [pubmed]
+PHST- 2025/06/10 11:19 [entrez]
+PHST- 2025/06/10 00:00 [pmc-release]
+AID - 10.1007/s12035-025-05031-z [pii]
+AID - 5031 [pii]
+AID - 10.1007/s12035-025-05031-z [doi]
+PST - ppublish
+SO  - Mol Neurobiol. 2025 Oct;62(10):13225-13249. doi: 10.1007/s12035-025-05031-z. Epub 
+      2025 Jun 10.
+
+PMID- 41197816
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251207
+LR  - 20251207
+IS  - 1096-0333 (Electronic)
+IS  - 0041-008X (Linking)
+VI  - 506
+DP  - 2026 Jan
+TI  - Integrated in silico and in vitro assessment of estrogen and androgen receptor 
+      activity of 10 selected PFAS within an Integrated Approach to Testing and 
+      Assessment (IATA).
+PG  - 117628
+LID - S0041-008X(25)00404-1 [pii]
+LID - 10.1016/j.taap.2025.117628 [doi]
+AB  - The potential of per- and polyfluoroalkyl substances (PFAS) to disrupt endocrine 
+      systems continues to be a regulatory concern. However, effectively prioritizing 
+      these structurally diverse chemicals remains challenging due to inconsistencies 
+      in predictive and experimental data. In this study, we employed a multi-tiered 
+      evaluation strategy that combines in silico modeling, in vitro assays, and 
+      curated mechanistic data within the OECD's Integrated Approach to Testing and 
+      Assessment (IATA) framework. Molecular docking using AutoDock Vina, CB-Dock2, and 
+      Endocrine Disruptome consistently revealed strong binding affinities of 
+      long-chain PFAS, particularly PFDA, PFOA, and 10:2 FTOH, to estrogen and androgen 
+      receptors. These predictions were corroborated by ER and AR transactivation 
+      assays (OECD TG 455/458), which demonstrated ER agonist and AR antagonist 
+      activity for the same compounds. In contrast, short-chain and sulfonated PFAS 
+      (PFHxA, PFBS, PFOS) exhibited limited to no activity across platforms. To enhance 
+      the biological relevance of the prioritization, we compiled supporting 
+      mechanistic evidence by applying the IATA framework to organize data along the 
+      adverse outcome pathway from molecular initiating events, through key events, to 
+      predicted adverse outcomes. Literature-reported alterations in steroidogenic 
+      enzymes and hormone levels were included to enrich mechanistic depth. All lines 
+      of evidences were systematically integrated into a weight-of-evidence matrix, 
+      enabling a transparent and biologically plausible ranking of PFAS based on 
+      receptor interaction, functional activity, and endocrine-disruptive potential. 
+      This combined approach identified PFDA and PFOA as high-priority endocrine 
+      disruptors and offers a scalable, non-in vivo strategy for the screening and 
+      risk-based prioritization of environmentally persistent chemicals.
+CI  - Copyright © 2024. Published by Elsevier Inc.
+FAU - Ortiz, Darlene Mae D
+AU  - Ortiz DMD
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, Republic of Korea.
+FAU - Lee, Handule
+AU  - Lee H
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, Republic of Korea.
+FAU - Hoang, Ngoc Minh-Hong
+AU  - Hoang NM
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, Republic of Korea.
+FAU - Lee, Hyun Jun
+AU  - Lee HJ
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, Republic of Korea.
+FAU - Choi, Jinhee
+AU  - Choi J
+AD  - School of Environmental Engineering, University of Seoul, Seoul 02504, Republic 
+      of Korea.
+FAU - Park, Kwangsik
+AU  - Park K
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, Republic of Korea. 
+      Electronic address: kspark@dongduk.ac.kr.
+LA  - eng
+PT  - Journal Article
+DEP - 20251104
+PL  - United States
+TA  - Toxicol Appl Pharmacol
+JT  - Toxicology and applied pharmacology
+JID - 0416575
+RN  - 0 (Receptors, Androgen)
+RN  - 0 (Fluorocarbons)
+RN  - 0 (Endocrine Disruptors)
+RN  - 0 (Receptors, Estrogen)
+RN  - 0 (AR protein, human)
+RN  - 0 (Environmental Pollutants)
+SB  - IM
+MH  - *Receptors, Androgen/metabolism/drug effects/genetics
+MH  - *Fluorocarbons/toxicity/chemistry/metabolism
+MH  - *Endocrine Disruptors/toxicity/chemistry
+MH  - *Receptors, Estrogen/metabolism/drug effects
+MH  - Humans
+MH  - Molecular Docking Simulation
+MH  - Computer Simulation
+MH  - Risk Assessment
+MH  - *Environmental Pollutants/toxicity
+OTO - NOTNLM
+OT  - Chemical prioritization
+OT  - Endocrine disruption
+OT  - IATA
+OT  - In silico modeling
+OT  - In vitro
+OT  - PFAS
+COIS- Declaration of competing interest The authors declare that they do not have any 
+      competing financial interests or personal relationships that could have 
+      influenced the work reported in this paper.
+EDAT- 2025/11/07 00:27
+MHDA- 2025/12/08 01:36
+CRDT- 2025/11/06 19:12
+PHST- 2025/08/19 00:00 [received]
+PHST- 2025/10/13 00:00 [revised]
+PHST- 2025/11/02 00:00 [accepted]
+PHST- 2025/12/08 01:36 [medline]
+PHST- 2025/11/07 00:27 [pubmed]
+PHST- 2025/11/06 19:12 [entrez]
+AID - S0041-008X(25)00404-1 [pii]
+AID - 10.1016/j.taap.2025.117628 [doi]
+PST - ppublish
+SO  - Toxicol Appl Pharmacol. 2026 Jan;506:117628. doi: 10.1016/j.taap.2025.117628. 
+      Epub 2025 Nov 4.
+
+PMID- 41076156
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251112
+LR  - 20251210
+IS  - 1573-2517 (Electronic)
+IS  - 0165-0327 (Linking)
+VI  - 393
+IP  - Pt B
+DP  - 2026 Jan 15
+TI  - Acceptance and commitment therapy versus progressive relaxation training for 
+      misophonia: A randomized controlled trial.
+PG  - 120366
+LID - S0165-0327(25)01808-7 [pii]
+LID - 10.1016/j.jad.2025.120366 [doi]
+AB  - OBJECTIVE: To date, no in-person-delivered psychotherapies for adults with 
+      misophonia have been tested against active control conditions. The purpose of 
+      this study was to test the preliminary efficacy of acceptance and commitment 
+      therapy (ACT), supplemented with audiologically informed behavioral strategies 
+      (e.g., functional adaptations to manage exposure to misophonic sounds), versus 
+      education and progressive relaxation training (PRT) for adults with misophonia. 
+      METHOD: In a well-controlled randomized trial, 60 adults were randomized to ACT 
+      or PRT and each received 12, one-hour sessions of individualized psychotherapy 
+      for misophonia. Audiological and psychological assessments were conducted at 
+      baseline to assess for eligibility and severity of misophonia. Posttreatment, and 
+      three- and six-month follow-ups were collected. Assessments of assessor- and 
+      client-rated misophonia, clinical severity, well-being, psychological 
+      flexibility, and treatment credibility and acceptability were collected. RESULTS: 
+      Both treatments were rated as credible and acceptable. Response rates for 
+      participant-rated misophonia (MQ scores) were small to modest in this sample (ACT 
+      6.67-26.67 %, PRT 3.33-20 %), depending on the subscale. On an assessor-rated 
+      measure of misophonia, there were generally large within-condition effect sizes 
+      but no between-condition differences. Response rates for assessor-rated 
+      misophonia ranged from 20 % to 70 % for ACT and 6 % to 50 % for PRT, depending on 
+      the subscale. No between-condition differences were observed on clinician and 
+      participant-rated global severity, well-being, or psychological flexibility. 
+      CONCLUSIONS: This study showed medium to strong within condition effect sizes for 
+      ACT and PRT for misophonia. Additional research is needed, but it suggests 
+      psychosocial interventions can be beneficial for adults with misophonia.
+CI  - Copyright © 2025 Elsevier B.V. All rights reserved.
+FAU - Twohig, Michael P
+AU  - Twohig MP
+AD  - Utah State University, United States of America. Electronic address: 
+      michael.twohig@usu.edu.
+FAU - Muñoz, Karen
+AU  - Muñoz K
+AD  - Utah State University, United States of America.
+FAU - Petersen, Julie M
+AU  - Petersen JM
+AD  - Utah State University, United States of America; Harvard University, United 
+      States of America.
+FAU - Woolley, Mercedes G
+AU  - Woolley MG
+AD  - Utah State University, United States of America.
+FAU - Bowers, Emily M
+AU  - Bowers EM
+AD  - Utah State University, United States of America.
+FAU - Donahue, Marissa L
+AU  - Donahue ML
+AD  - Utah State University, United States of America.
+FAU - Velasquez, Doris
+AU  - Velasquez D
+AD  - Utah State University, United States of America.
+FAU - Ortiz, Diana
+AU  - Ortiz D
+AD  - Utah State University, United States of America.
+FAU - Capel, Leila K
+AU  - Capel LK
+AD  - Utah State University, United States of America.
+FAU - San Miguel, Guadalupe G
+AU  - San Miguel GG
+AD  - Utah State University, United States of America.
+LA  - eng
+PT  - Comparative Study
+PT  - Journal Article
+PT  - Randomized Controlled Trial
+DEP - 20251009
+PL  - Netherlands
+TA  - J Affect Disord
+JT  - Journal of affective disorders
+JID - 7906073
+RN  - misophonia
+SB  - IM
+MH  - Humans
+MH  - Male
+MH  - Female
+MH  - Adult
+MH  - *Relaxation Therapy/methods
+MH  - *Acceptance and Commitment Therapy/methods
+MH  - Middle Aged
+MH  - Treatment Outcome
+MH  - Hearing Disorders
+OTO - NOTNLM
+OT  - Acceptance and commitment therapy
+OT  - Adults
+OT  - Misophonia
+OT  - Progressive relaxation training
+OT  - Randomized control trial
+OT  - Treatment
+COIS- Declaration of competing interest This project was supported by a grant from the 
+      Misophonia Research Fund. Dr. Twohig receives royalties from New Harbinger, 
+      Oxford University Press, and Praxis CET. Dr. Petersen receives royalties from 
+      Oxford University Press. There are no other conflicts of interest to report.
+EDAT- 2025/10/12 00:33
+MHDA- 2025/11/12 23:29
+CRDT- 2025/10/11 19:33
+PHST- 2025/07/02 00:00 [received]
+PHST- 2025/08/25 00:00 [revised]
+PHST- 2025/10/05 00:00 [accepted]
+PHST- 2025/11/12 23:29 [medline]
+PHST- 2025/10/12 00:33 [pubmed]
+PHST- 2025/10/11 19:33 [entrez]
+AID - S0165-0327(25)01808-7 [pii]
+AID - 10.1016/j.jad.2025.120366 [doi]
+PST - ppublish
+SO  - J Affect Disord. 2026 Jan 15;393(Pt B):120366. doi: 10.1016/j.jad.2025.120366. 
+      Epub 2025 Oct 9.
+
+PMID- 41278981
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20251204
+LR  - 20251205
+IS  - 2692-8205 (Electronic)
+IS  - 2692-8205 (Linking)
+DP  - 2025 Oct 6
+TI  - Preselection CD4(+)CD8(+) thymocytes modulate TCR responsiveness following TCRβ 
+      selection.
+LID - 2025.10.03.680384 [pii]
+LID - 10.1101/2025.10.03.680384 [doi]
+AB  - Modulation of TCR sensitivity during positive selection is critical to avoid 
+      negative selection and direct thymocytes into their appropriate lineage. 
+      Thymocytes just prior to positive selection (preselection) are highly responsive 
+      to low affinity self-ligands and are also actively rearranging their TCRα locus 
+      as they await a positive selection signal. Preselection DP thymocytes were 
+      thought to be relatively homogeneous and TCR modulation during this stage had not 
+      been previously described. Here we provide evidence for progressive gene 
+      expression changes within the preselection DP thymocyte population that 
+      correlates with a gradual loss of TCR responsiveness and a defect in upregulating 
+      TCR target genes associated with the CD4 fate. We relate these observations to 
+      the link between positive selection and T cell lineage commitment.
+FAU - Kim, Esther Jeong Yoon
+AU  - Kim EJY
+AUID- ORCID: 0000-0003-4436-3826
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+FAU - Aylard, Dominik A
+AU  - Aylard DA
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+AD  - Present address: Gladstone Institutes, Gladstone Infectious Disease Institute, 
+      San Francisco, California, USA.
+FAU - Steier, Zoë
+AU  - Steier Z
+AUID- ORCID: 0000-0003-1488-7995
+AD  - Massachusetts Institute of Technology, Institute for Medical Engineering and 
+      Science, Cambridge, MA, USA.
+AD  - Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+AD  - Ragon Institute of MGH, MIT, and Harvard, Cambridge, MA, USA.
+FAU - Ortiz, Daisy
+AU  - Ortiz D
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+FAU - Choi, Jean
+AU  - Choi J
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+FAU - Chen, Stephanie
+AU  - Chen S
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+FAU - Streets, Aaron
+AU  - Streets A
+AUID- ORCID: 0000-0002-3909-8389
+AD  - University of California, Berkeley, Department of Bioengineering, Berkeley, CA, 
+      USA.
+AD  - University of California, Berkeley, Center for Computational Biology, Berkeley, 
+      CA, USA.
+AD  - University of California, Berkeley, Department of Electrical Engineering and 
+      Computer Sciences, Berkeley, CA, USA.
+AD  - Chan Zuckerberg Biohub - San Francisco, San Francisco, CA, USA.
+FAU - Yosef, Nir
+AU  - Yosef N
+AUID- ORCID: 0000-0001-9004-1225
+AD  - Weizmann Institute of Science, Department of Systems Immunology, Rehovot, Israel.
+FAU - Robey, Ellen A
+AU  - Robey EA
+AUID- ORCID: 0000-0002-3630-5266
+AD  - University of California, Berkeley, Division of Immunology and Molecular 
+      Medicine, Department of Molecular and Cell Biology, Berkeley, CA, USA.
+LA  - eng
+GR  - R01 AI064227/AI/NIAID NIH HHS/United States
+GR  - R24 AI145816/AI/NIAID NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20251006
+PL  - United States
+TA  - bioRxiv
+JT  - bioRxiv : the preprint server for biology
+JID - 101680187
+PMC - PMC12632616
+OTO - NOTNLM
+OT  - T cells
+OT  - cell differentiation
+OT  - signal transduction
+OT  - single-cell sequencing
+OT  - thymus
+COIS- Conflicts of interest The authors declare no conflicts of interest.
+EDAT- 2025/11/24 12:38
+MHDA- 2025/11/24 12:39
+PMCR- 2025/11/20
+CRDT- 2025/11/24 08:29
+PHST- 2025/11/24 12:38 [pubmed]
+PHST- 2025/11/24 12:39 [medline]
+PHST- 2025/11/24 08:29 [entrez]
+PHST- 2025/11/20 00:00 [pmc-release]
+AID - 2025.10.03.680384 [pii]
+AID - 10.1101/2025.10.03.680384 [doi]
+PST - epublish
+SO  - bioRxiv [Preprint]. 2025 Oct 6:2025.10.03.680384. doi: 10.1101/2025.10.03.680384.
+
+PMID- 41248477
+OWN - NLM
+STAT- Publisher
+LR  - 20251117
+IS  - 1533-0311 (Electronic)
+IS  - 0193-1091 (Linking)
+DP  - 2025 Nov 17
+TI  - Undifferentiated Melanoma Mimicking Pleomorphic Dermal Sarcoma: Two Additional 
+      Cases With Follow-Up Data and Short Literature Review.
+LID - 10.1097/DAD.0000000000003137 [doi]
+AB  - Melanoma is known to have a high prevalence of somatic mutations, leading to a 
+      wide range of clinical and histological variability. This genetic plasticity can 
+      result in the partial or total loss of typical diagnostic clinical and 
+      immunohistochemical features of melanoma. Undifferentiated melanoma (UM) and 
+      dedifferentiated melanoma (DM) pose a significant diagnostic challenge due to 
+      their histological atypia and the absence of conventional melanocytic markers, 
+      often making them indistinguishable from pleomorphic dermal sarcoma (PDS). 
+      Accurate differentiation, however, is critical as UM and DM, unlike PDS, display 
+      a higher metastatic potential. Molecular analysis plays a crucial role in 
+      accurate diagnosis, particularly through the detection of mutations such as BRAF 
+      and NRAS, which are rarely found in true sarcomas. We present 2 cases of primary 
+      cutaneous UM initially misdiagnosed as PDS and later reclassified based on 
+      molecular findings. A comprehensive review of the literature was performed of 
+      reported cases of primary cutaneous undifferentiated and DM. Timely diagnosis is 
+      vital to allow access to effective targeted therapies, such as immune checkpoint 
+      inhibitors and BRAF/MEK inhibitors, which have shown promising responses, 
+      suggesting that undifferentiated and DM respond similarly to conventional 
+      melanoma despite their atypical presentation.
+CI  - Copyright © 2025 Wolters Kluwer Health, Inc. All rights reserved.
+FAU - Benini, Alessandro
+AU  - Benini A
+AUID- ORCID: 0000-0002-2392-1481
+AD  - Department of Dermatology, Maggiore Hospital, University of Trieste, Trieste, 
+      Italy.
+FAU - Ortiz, Diana Carolina
+AU  - Ortiz DC
+AD  - Department of Dermatology, Maggiore Hospital, University of Trieste, Trieste, 
+      Italy.
+FAU - Sola, Simona
+AU  - Sola S
+AD  - Oncology Department, E.O. Ospedali Galliera Hospital, Genova, Italy.
+FAU - Chiodi, Stefano
+AU  - Chiodi S
+AD  - Plastic Surgery, E.O. Ospedali Galliera Hospital, Genova, Italy ; and.
+FAU - Defferrari, Carlotta
+AU  - Defferrari C
+AD  - Oncology Department, E.O. Ospedali Galliera Hospital, Genova, Italy.
+FAU - Massone, Cesare
+AU  - Massone C
+AD  - Dermatology Unit, Galliera Hospital, Genoa, Italy .
+LA  - eng
+PT  - Journal Article
+DEP - 20251117
+PL  - United States
+TA  - Am J Dermatopathol
+JT  - The American Journal of dermatopathology
+JID - 7911005
+SB  - IM
+OTO - NOTNLM
+OT  - dedifferentiated melanoma
+OT  - melanoma
+OT  - pleomorphic dermal sarcoma
+OT  - undifferentiated melanoma
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/11/17 18:27
+MHDA- 2025/11/17 18:27
+CRDT- 2025/11/17 16:42
+PHST- 2025/11/17 18:27 [pubmed]
+PHST- 2025/11/17 18:27 [medline]
+PHST- 2025/11/17 16:42 [entrez]
+AID - 00000372-990000000-00631 [pii]
+AID - 10.1097/DAD.0000000000003137 [doi]
+PST - aheadofprint
+SO  - Am J Dermatopathol. 2025 Nov 17. doi: 10.1097/DAD.0000000000003137.
+
+PMID- 41286528
+OWN - NLM
+STAT- Publisher
+LR  - 20251125
+IS  - 2509-8020 (Electronic)
+IS  - 2509-8020 (Linking)
+DP  - 2025 Nov 25
+TI  - Older injured adults reported sleep disturbances: a cross-sectional study.
+LID - 10.1186/s41687-025-00974-2 [doi]
+FAU - Azar, Chris
+AU  - Azar C
+AD  - Department of Medicine, Division of General Internal Medicine and Geriatrics, 
+      Indiana University School of Medicine, Indianapolis, IN, USA.
+AD  - Center for Health Innovation and Implementation Science, Indiana University 
+      School of Medicine, Indianapolis, IN, USA.
+FAU - Barboi, Cristina
+AU  - Barboi C
+AUID- ORCID: 0000-0002-8356-7285
+AD  - Department of Anesthesiology, Indiana University School of Medicine, 
+      Indianapolis, IN, USA. cbarboi@iu.edu.
+FAU - Perkins, Anthony
+AU  - Perkins A
+AD  - Department of Biostatistics and Health Data Science, Indiana University School of 
+      Medicine, Indianapolis, IN, USA.
+FAU - Ortiz, Damaris
+AU  - Ortiz D
+AD  - Department of Surgery, Indiana University School of Medicine, Indianapolis, IN, 
+      USA.
+FAU - Zarzaur, Ben L
+AU  - Zarzaur BL
+AD  - Department of Surgery, University of Wisconsin School of Medicine and Public 
+      Health, Madison, WI, USA.
+FAU - Alhader, Abdelfattah
+AU  - Alhader A
+AD  - Department of Medicine, Division of General Internal Medicine and Geriatrics, 
+      Indiana University School of Medicine, Indianapolis, IN, USA.
+AD  - Department of Physiology and Biochemistry, Faculty of Medicine, Jordan University 
+      of Science and Technology, P.O. Box 3030, Irbid, 22110, Jordan.
+AD  - Center for Health Innovation and Implementation Science, Indiana University 
+      School of Medicine, Indianapolis, IN, USA.
+FAU - Boustani, Malaz A
+AU  - Boustani MA
+AD  - Department of Medicine, Division of General Internal Medicine and Geriatrics, 
+      Indiana University School of Medicine, Indianapolis, IN, USA.
+AD  - Center for Health Innovation and Implementation Science, Indiana University 
+      School of Medicine, Indianapolis, IN, USA.
+LA  - eng
+GR  - R01AG052493/AG/NIA NIH HHS/United States
+PT  - Journal Article
+DEP - 20251125
+PL  - Germany
+TA  - J Patient Rep Outcomes
+JT  - Journal of patient-reported outcomes
+JID - 101722688
+SB  - IM
+OTO - NOTNLM
+OT  - Post traumatic stress disorder
+OT  - Sleep disturbances
+OT  - Traumatic injury
+COIS- Declarations. Ethics approval and consent to participate: The Indiana University 
+      Institutional Review Board approved the study (IRB #1612690852). Consent for 
+      publication: N/A. Competing interests: Dr. Boustani serves as a chief scientific 
+      officer and co-founder of BlueAgilis; the chief health officer of DigiCare 
+      Realized, Inc.; and the chief health officer of Mozyne Health, Inc. He has an 
+      equity interest in Blue Agilis, Inc.; DigiCare Realized, Inc.; and Mozyne Health, 
+      Inc. He sold his equity in Preferred Population Health Management LLC and 
+      MyShift, Inc. (formerly RestUp, LLC). He serves as an advisory board member or 
+      consultant for Eli Lilly and Co., Eisai, Inc., Merck & Co., Inc., Biogen Inc., 
+      and Genentech Inc. Indiana University has reviewed these conflicts and have been 
+      appropriately managed to maintain objectivity.
+EDAT- 2025/11/25 06:27
+MHDA- 2025/11/25 06:27
+CRDT- 2025/11/25 02:38
+PHST- 2025/03/01 00:00 [received]
+PHST- 2025/11/12 00:00 [accepted]
+PHST- 2025/11/25 06:27 [medline]
+PHST- 2025/11/25 06:27 [pubmed]
+PHST- 2025/11/25 02:38 [entrez]
+AID - 10.1186/s41687-025-00974-2 [pii]
+AID - 10.1186/s41687-025-00974-2 [doi]
+PST - aheadofprint
+SO  - J Patient Rep Outcomes. 2025 Nov 25. doi: 10.1186/s41687-025-00974-2.
+
+PMID- 41319934
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251209
+LR  - 20251209
+IS  - 1879-3169 (Electronic)
+IS  - 0378-4274 (Linking)
+VI  - 414
+DP  - 2025 Dec
+TI  - Comprehensive estrogenicity assessment of 4-methylbenzophenone via in vivo, in 
+      vitro, and in silico approaches within an integrated testing strategy framework.
+PG  - 111784
+LID - S0378-4274(25)02730-4 [pii]
+LID - 10.1016/j.toxlet.2025.111784 [doi]
+AB  - 4-Methylbenzophenone (4-MBP) is extensively used as a photoinitiator in 
+      ultraviolet-cured printing inks and food packaging. This study comprehensively 
+      evaluated its estrogenic activity using an Integrated Testing Strategy (ITS) 
+      incorporating in vivo, in vitro, and in silico methodologies. Repeated oral 
+      administration of 4-MBP at 300 mg/kg (lowest observed effect concentration, LOEC) 
+      in ovariectomized rats significantly increased relative uterine weight 
+      (0.11 ± 0.01 % vs. 0.05 ± 0.00 % in controls) and serum estradiol levels elevated 
+      serum estradiol levels (4-fold over vehicle control). Histological analysis 
+      confirmed estrogenic alterations, including epithelial thickening, glandular 
+      degeneration, and stromal inflammation. Although estrogen receptor α (ERα) 
+      expression remained unchanged, aromatase (CYP19) was significantly upregulated in 
+      uterine tissue, suggesting that enhanced estrogen biosynthesis plays a key role 
+      in the effects elicited by 4-MBP. In vitro assays showed that 4-MBP activated ER 
+      transcription in HeLa9903 cells with a maximum relative proliferative capacity 
+      (RPCmax) of about 200 % compared with 1 nM 17β-estradiol, and significantly 
+      induced MCF-7 cell proliferation at 10⁻⁵ M, coinciding with peak CYP19 mRNA 
+      expression. CYP19 expression was also increased at the mRNA and protein levels, 
+      and evidence of post-transcriptional regulation was observed at higher 
+      concentrations (10 µM). In silico molecular docking and dynamic simulations 
+      corroborated these findings demonstrating strong binding affinities of 4-MBP to 
+      ERα (docking score as low as -8.7 kcal/mol) and ERβ. Our results indicate that 
+      4-MBP exerts estrogenic effects by elevating estrogen synthesis and inducing 
+      direct ER transcriptional activation. These findings highlight the utility of ITS 
+      for evaluating endocrine-disrupting chemicals and emphasize the need for 
+      regulatory consideration of 4-MBP and structurally related compounds in consumer 
+      products.
+CI  - Copyright © 2025 The Authors. Published by Elsevier B.V. All rights reserved.
+FAU - Ortiz, Darlene Mae D
+AU  - Ortiz DMD
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, South Korea.
+FAU - Hoang, Ngoc Minh-Hong
+AU  - Hoang NM
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, South Korea.
+FAU - Lee, Handule
+AU  - Lee H
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, South Korea.
+FAU - Park, Kwangsik
+AU  - Park K
+AD  - College of Pharmacy, Dongduk Women's University, Seoul 02748, South Korea. 
+      Electronic address: kspark@dongduk.ac.kr.
+LA  - eng
+PT  - Journal Article
+DEP - 20251129
+PL  - Netherlands
+TA  - Toxicol Lett
+JT  - Toxicology letters
+JID - 7709027
+RN  - 0 (Benzophenones)
+RN  - 0 (Estrogen Receptor alpha)
+RN  - EC 1.14.14.1 (Aromatase)
+RN  - 4TI98Z838E (Estradiol)
+RN  - 0 (Estrogen Receptor beta)
+RN  - 0 (Estrogens)
+RN  - 0 (ESR1 protein, human)
+RN  - 0 (Endocrine Disruptors)
+SB  - IM
+MH  - Female
+MH  - Humans
+MH  - Animals
+MH  - *Benzophenones/toxicity
+MH  - *Uterus/drug effects/pathology/metabolism
+MH  - Estrogen Receptor alpha/metabolism/genetics
+MH  - Ovariectomy
+MH  - Aromatase/metabolism/genetics
+MH  - Cell Proliferation/drug effects
+MH  - MCF-7 Cells
+MH  - Molecular Docking Simulation
+MH  - Estradiol/blood
+MH  - HeLa Cells
+MH  - Rats
+MH  - Estrogen Receptor beta/metabolism/genetics
+MH  - *Estrogens/toxicity
+MH  - Computer Simulation
+MH  - Rats, Sprague-Dawley
+MH  - Organ Size/drug effects
+MH  - *Endocrine Disruptors/toxicity
+OTO - NOTNLM
+OT  - 4-MBP
+OT  - CYP19
+OT  - ER transcription
+OT  - Integrated testing strategy
+OT  - Uterotrophic activity
+COIS- Declaration of Competing Interest The authors declare that they have no competing 
+      financial interests or personal relationships that could have influenced the work 
+      reported in this paper.
+EDAT- 2025/12/01 00:30
+MHDA- 2025/12/10 01:47
+CRDT- 2025/11/30 19:13
+PHST- 2025/08/28 00:00 [received]
+PHST- 2025/11/18 00:00 [revised]
+PHST- 2025/11/27 00:00 [accepted]
+PHST- 2025/12/10 01:47 [medline]
+PHST- 2025/12/01 00:30 [pubmed]
+PHST- 2025/11/30 19:13 [entrez]
+AID - S0378-4274(25)02730-4 [pii]
+AID - 10.1016/j.toxlet.2025.111784 [doi]
+PST - ppublish
+SO  - Toxicol Lett. 2025 Dec;414:111784. doi: 10.1016/j.toxlet.2025.111784. Epub 2025 
+      Nov 29.
+
+PMID- 40967576
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251013
+LR  - 20251013
+IS  - 1879-3150 (Electronic)
+IS  - 0041-0101 (Linking)
+VI  - 267
+DP  - 2025 Nov
+TI  - First report of microcystin-producing benthic cyanobacteria in Mexican mountain 
+      rivers: polyphasic characterization and HPLC toxin detection.
+PG  - 108585
+LID - S0041-0101(25)00360-5 [pii]
+LID - 10.1016/j.toxicon.2025.108585 [doi]
+AB  - The detection and characterization of cyanotoxins produced by benthic 
+      cyanobacteria in rivers is an understudied topic compared to cyanotoxins produced 
+      by planktonic cyanobacteria. Particularly, detection methods for 
+      cyanotoxin-producing species in Latin America and Mexico continue to focus 
+      primarily on microscopy, with relatively scarce molecular detection. Herein, we 
+      present the first study in Mexican rivers that identifies a population of the 
+      genus Tychonema as a producer of two variants of microcystins, MC-LR and MC-RR, 
+      through a polyphasic approach that includes the quantification of toxins by 
+      HPLC-UV. Likewise, two populations of Nostoc and Microcoleus were identified and, 
+      based on the identification of the anaC and mcyE genes via PCR, may be producers 
+      of anatoxins and microcystins, respectively; however, this production could not 
+      be confirmed in the HPLC-UV analysis. Active microcystins production was observed 
+      in eutrophic environments, while potential production was recorded in populations 
+      in oligotrophic environments. Therefore, the presence of producing strains in 
+      both types of environment cannot be ruled out. We propose that toxin production 
+      could be a mechanism of competition against other microorganisms that make up 
+      benthic mats, rather than a direct response to eutrophication. We also found that 
+      the percent coverage of toxic cyanobacterial mats is not always a reliable 
+      indicator of the amount of toxin produced. Microcoleus sp. showed a higher 
+      percent coverage in the river but was not toxic, while Tychonema sp. Produced 
+      significant amounts of MC-LR and MC-RR under the same culture conditions despite 
+      less coverage in the river. We strongly recommend the implementation of multiple 
+      techniques and methods for identifying populations of toxin-producing benthic 
+      cyanobacteria (CyanoHAMs) in Mexican rivers in order to validate the results and 
+      develop a prevention plan against their associated risks.
+CI  - Copyright © 2025 The Authors. Published by Elsevier Ltd.. All rights reserved.
+FAU - Márquez-Santamaria, Kenia
+AU  - Márquez-Santamaria K
+AD  - Posgrado en Ciencias del Mar y Limnología, Universidad Nacional Autónoma de 
+      México, Av. Universidad 3000, Ciudad Universitaria Coyoacán, C.P. 04510, Ciudad 
+      de México, Mexico; Departamento de Ecología y Recursos Naturales, Facultad de 
+      Ciencias, Universidad Nacional Autónoma de México, Av. Universidad 3000, Ciudad 
+      Universitaria Coyoacán, C.P. 04510, Ciudad de México, Mexico.
+FAU - Carmona-Jiménez, Javier
+AU  - Carmona-Jiménez J
+AD  - Departamento de Ecología y Recursos Naturales, Facultad de Ciencias, Universidad 
+      Nacional Autónoma de México, Av. Universidad 3000, Ciudad Universitaria Coyoacán, 
+      C.P. 04510, Ciudad de México, Mexico.
+FAU - Caro-Borrero, Angela
+AU  - Caro-Borrero A
+AD  - Departamento de Ecología y Recursos Naturales, Facultad de Ciencias, Universidad 
+      Nacional Autónoma de México, Av. Universidad 3000, Ciudad Universitaria Coyoacán, 
+      C.P. 04510, Ciudad de México, Mexico. Electronic address: 
+      angelacaro@ciencias.unam.mx.
+FAU - Becerra-Absalón, Itzel
+AU  - Becerra-Absalón I
+AD  - Departamento de Biología Comparada, Facultad de Ciencias, Universidad Nacional 
+      Autónoma de México, Av. Universidad 3000, Ciudad Universitaria Coyoacán, C.P. 
+      04510, Ciudad de México, Mexico.
+FAU - Munoz, Macarena
+AU  - Munoz M
+AD  - Departamento de Ingeniería Química, Facultad de Ciencias, Universidad Autónoma de 
+      Madrid, Madrid, Spain.
+FAU - Ortiz, David
+AU  - Ortiz D
+AD  - Departamento de Ingeniería Química, Facultad de Ciencias, Universidad Autónoma de 
+      Madrid, Madrid, Spain.
+FAU - Perona Urizar, Elvira
+AU  - Perona Urizar E
+AD  - Departamento de Biología, Universidad Autónoma de Madrid, Madrid, Spain.
+LA  - eng
+PT  - Journal Article
+DEP - 20250916
+PL  - England
+TA  - Toxicon
+JT  - Toxicon : official journal of the International Society on Toxinology
+JID - 1307333
+RN  - 0 (Microcystins)
+RN  - 0 (Bacterial Toxins)
+SB  - IM
+MH  - *Microcystins/analysis
+MH  - *Cyanobacteria/metabolism/genetics/isolation & purification
+MH  - Mexico
+MH  - Chromatography, High Pressure Liquid
+MH  - *Rivers/microbiology
+MH  - *Bacterial Toxins/analysis
+OTO - NOTNLM
+OT  - Benthic cyanobacteria
+OT  - Cyanotoxins
+OT  - HPLC-UV
+OT  - Polyphasic approach
+OT  - Rivers
+COIS- Declaration of competing interest The authors declare the following financial 
+      interests/personal relationships which may be considered as potential competing 
+      interests: Elvira Perona reports financial support was provided by Ibero-American 
+      Program of Science and Technology for Development. Javier Carmona Jimenez reports 
+      financial support was provided by Ibero-American Program of Science and 
+      Technology for Development. Angela Caro Borrero reports financial support was 
+      provided by Ibero-American Program of Science and Technology for Development. 
+      David Ortiz Suarez reports financial support was provided by Ibero-American 
+      Program of Science and Technology for Development. Macarena Munoz reports 
+      financial support was provided by Ibero-American Science and Technology Program 
+      for Development. If there are other authors, they declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2025/09/19 00:36
+MHDA- 2025/10/13 06:28
+CRDT- 2025/09/18 19:16
+PHST- 2025/01/08 00:00 [received]
+PHST- 2025/08/26 00:00 [revised]
+PHST- 2025/09/15 00:00 [accepted]
+PHST- 2025/10/13 06:28 [medline]
+PHST- 2025/09/19 00:36 [pubmed]
+PHST- 2025/09/18 19:16 [entrez]
+AID - S0041-0101(25)00360-5 [pii]
+AID - 10.1016/j.toxicon.2025.108585 [doi]
+PST - ppublish
+SO  - Toxicon. 2025 Nov;267:108585. doi: 10.1016/j.toxicon.2025.108585. Epub 2025 Sep 
+      16.
+
+PMID- 41442496
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251224
+LR  - 20251226
+IS  - 1537-1719 (Electronic)
+IS  - 0737-4038 (Print)
+IS  - 0737-4038 (Linking)
+VI  - 42
+IP  - 12
+DP  - 2025 Nov 28
+TI  - Recombination Suppression Drives Expansion of the Drosophila Dot Chromosome.
+LID - 10.1093/molbev/msaf304 [doi]
+LID - msaf304
+AB  - Genome size varies widely, even among closely related species, yet much less is 
+      known about chromosome size variation. Here we use the fourth chromosome of 
+      Drosophila, also known as the "Muller F element" or "dot chromosome", as a model 
+      to investigate chromosome-specific size expansion. The F element of most 
+      Drosophila species is small (∼1.3 Mb) and almost entirely heterochromatic, yet 
+      harbors approximately 80 protein-coding genes. Here, we study D. kikkawai, D. 
+      takahashii, D. ananassae, and D. bipectinata, whose F elements are 2- to 15-fold 
+      larger in size compared to D. melanogaster. Through manual gene curation and 
+      comparative genomic analysis, we find that their F elements have expanded 
+      primarily via accumulation of transposable elements (TEs) in introns and 
+      intergenic regions. Natural selection appears less efficient on these expanded F 
+      elements: they have smaller effective population sizes and their genes exhibit 
+      reduced usage of optimal codons, compared to D. melanogaster. We propose that F 
+      element size variation is driven by differences in F element recombination rates. 
+      The ultra-long (∼20 Mb) F elements of D. ananassae and D. bipectinata display 
+      high rates of rearrangement and sequence evolution and exhibit independent 
+      TE-driven expansions. Our results suggest that F elements of most Drosophila 
+      species likely recombine enough to prevent size expansion, while F element 
+      recombination in D. ananassae and D. bipectinata is either absent or rare enough 
+      to allow TEs and other deleterious mutations to accumulate via Muller's ratchet; 
+      thus, these chromosomes evolve more like a Y chromosome than a typical Drosophila 
+      F element.
+CI  - © The Author(s) 2025. Published by Oxford University Press on behalf of Society 
+      for Molecular Biology and Evolution.
+FAU - Stanek, Timothy J
+AU  - Stanek TJ
+AUID- ORCID: 0000-0001-9192-4978
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+FAU - Leung, Wilson
+AU  - Leung W
+AUID- ORCID: 0000-0002-1371-1915
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+FAU - Shaffer, Christopher D
+AU  - Shaffer CD
+AUID- ORCID: 0000-0001-7676-4347
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+CN  - Genomics Education Partnership
+FAU - Olaveja, Ishtar
+AU  - Olaveja I
+AUID- ORCID: 0009-0003-8359-3920
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Laughlin, Annabelle
+AU  - Laughlin A
+AUID- ORCID: 0009-0003-6978-1263
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Hester, Jaquelyn
+AU  - Hester J
+AUID- ORCID: 0009-0004-3567-4854
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Garrido, Darwin
+AU  - Garrido D
+AUID- ORCID: 0009-0005-6713-6097
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Oh, Emily K
+AU  - Oh EK
+AUID- ORCID: 0009-0002-6317-4473
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Volski, Maria
+AU  - Volski M
+AUID- ORCID: 0000-0001-9619-5946
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Panda, Nistha
+AU  - Panda N
+AUID- ORCID: 0000-0002-5214-4474
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Mo, Mia
+AU  - Mo M
+AUID- ORCID: 0009-0008-8995-5028
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Cordes, Ethan
+AU  - Cordes E
+AUID- ORCID: 0009-0007-3039-1523
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+FAU - Dalling, Martin
+AU  - Dalling M
+AUID- ORCID: 0009-0004-7148-8709
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Kershaw, Kacie
+AU  - Kershaw K
+AUID- ORCID: 0009-0005-7128-8325
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+AD  - Department of Biology, Saint Joseph's University, Philadelphia, PA, USA.
+FAU - Arnott, Malcolm
+AU  - Arnott M
+AUID- ORCID: 0009-0001-9230-6597
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+AD  - Department of Biology, Lewis & Clark College, Portland, OR, USA.
+FAU - Daly, Stephen
+AU  - Daly S
+AUID- ORCID: 0009-0007-8185-3142
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Valenzuela, Silvia Garcia
+AU  - Valenzuela SG
+AUID- ORCID: 0009-0003-2289-8106
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Thompson, Paige
+AU  - Thompson P
+AUID- ORCID: 0009-0001-7038-9176
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Hastert, Kayla L
+AU  - Hastert KL
+AUID- ORCID: 0009-0002-1071-5184
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Sabb, Destiny
+AU  - Sabb D
+AUID- ORCID: 0009-0009-2239-7444
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Karpinski, Kathryn
+AU  - Karpinski K
+AUID- ORCID: 0009-0002-1408-3006
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+AD  - Department of Biology, Saint Joseph's University, Philadelphia, PA, USA.
+FAU - Arora, Meher Naaz
+AU  - Arora MN
+AUID- ORCID: 0009-0009-0553-9586
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+FAU - Rius, Nicholas
+AU  - Rius N
+AUID- ORCID: 0009-0003-3481-8724
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - LoBello, Larissa
+AU  - LoBello L
+AUID- ORCID: 0000-0003-1238-5019
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Jaramillo, Sebastian
+AU  - Jaramillo S
+AUID- ORCID: 0009-0006-8662-4288
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Sonavane, Omkar
+AU  - Sonavane O
+AUID- ORCID: 0009-0008-1632-9069
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Herrmann, Alice
+AU  - Herrmann A
+AUID- ORCID: 0009-0008-3600-3787
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Reed, Laura K
+AU  - Reed LK
+AUID- ORCID: 0000-0002-4381-494X
+AD  - Department of Biological Sciences, The University of Alabama, Tuscaloosa, AL, 
+      USA.
+FAU - Elgin, Sarah C R
+AU  - Elgin SCR
+AUID- ORCID: 0000-0002-5176-2510
+AD  - Department of Biology, Washington University in St. Louis, St. Louis, MO, USA.
+FAU - Arrigo, Cindy
+AU  - Arrigo C
+AUID- ORCID: 0009-0005-4741-642X
+AD  - Department of Biology, New Jersey City University, Jersey City, NJ, USA.
+FAU - Ellison, Christopher E
+AU  - Ellison CE
+AUID- ORCID: 0000-0002-0350-0962
+AD  - Department of Genetics, Human Genetics Institute of New Jersey, Rutgers 
+      University, Piscataway, NJ, USA.
+LA  - eng
+GR  - 2114661/National Science Foundation/
+GR  - 1915544/National Science Foundation/
+GR  - R01GM130698/NH/NIH HHS/United States
+GR  - R35GM152168/NH/NIH HHS/United States
+GR  - K12GM093854/NH/NIH HHS/United States
+GR  - R25GM130517/NH/NIH HHS/United States
+PT  - Journal Article
+PL  - United States
+TA  - Mol Biol Evol
+JT  - Molecular biology and evolution
+JID - 8501455
+RN  - 0 (DNA Transposable Elements)
+SB  - IM
+MH  - Animals
+MH  - *Drosophila/genetics
+MH  - *Recombination, Genetic
+MH  - DNA Transposable Elements/genetics
+MH  - *Chromosomes, Insect/genetics
+MH  - Evolution, Molecular
+MH  - Selection, Genetic
+MH  - Genome Size
+MH  - Drosophila melanogaster/genetics
+PMC - PMC12728734
+OTO - NOTNLM
+OT  - Drosophila
+OT  - genome size
+OT  - heterochromatin
+FIR - Kleinschmit, Adam J
+IR  - Kleinschmit AJ
+FIR - Mix, Jose
+IR  - Mix J
+FIR - Starkey, Julie
+IR  - Starkey J
+FIR - Ogden, Sam
+IR  - Ogden S
+FIR - Robic, Srebrenka
+IR  - Robic S
+FIR - Roman, Diana
+IR  - Roman D
+FIR - Candler, Jamie
+IR  - Candler J
+FIR - Ellis, Kate C
+IR  - Ellis KC
+FIR - Bugay, Mahal
+IR  - Bugay M
+FIR - LaMore, Paige
+IR  - LaMore P
+FIR - Wiltz, Zoie
+IR  - Wiltz Z
+FIR - Dennis, Daija
+IR  - Dennis D
+FIR - Saville, Ken J
+IR  - Saville KJ
+FIR - Martinez, Alyvia M
+IR  - Martinez AM
+FIR - Wooley, Angelique
+IR  - Wooley A
+FIR - Ruger, Breh L K
+IR  - Ruger BLK
+FIR - Edwards, Rayna
+IR  - Edwards R
+FIR - Croonquist, Paula
+IR  - Croonquist P
+FIR - Stevison, Laurie S
+IR  - Stevison LS
+FIR - Pietruska, Andrea
+IR  - Pietruska A
+FIR - Schneider, Cassidy N
+IR  - Schneider CN
+FIR - McGuire Sams, Cierla V
+IR  - McGuire Sams CV
+FIR - Boyer-Millander, Faith J
+IR  - Boyer-Millander FJ
+FIR - Barry, Jacqueline L
+IR  - Barry JL
+FIR - Skelton, Kyndall P
+IR  - Skelton KP
+FIR - Glover, Sheniqua R
+IR  - Glover SR
+FIR - LoBue, Troy M
+IR  - LoBue TM
+FIR - Rahman, Mohammad Sujaur
+IR  - Rahman MS
+FIR - Tansie, Stephen
+IR  - Tansie S
+FIR - Estrada, Alma Rodriguez
+IR  - Estrada AR
+FIR - Pope, Jessica L
+IR  - Pope JL
+FIR - Leifheit, Malia E
+IR  - Leifheit ME
+FIR - Arsham, Andrew M
+IR  - Arsham AM
+FIR - Smiley, Adam T
+IR  - Smiley AT
+FIR - Sodeinde, Afeez
+IR  - Sodeinde A
+FIR - Parenteau, Megan
+IR  - Parenteau M
+FIR - Huber, Robyn
+IR  - Huber R
+FIR - Tye, Spencer
+IR  - Tye S
+FIR - McClellan, Amie J
+IR  - McClellan AJ
+FIR - Mrittika, Aahir
+IR  - Mrittika A
+FIR - Seres, Atlas
+IR  - Seres A
+FIR - Altamirano, Azlin
+IR  - Altamirano A
+FIR - Ocasio, Brandi
+IR  - Ocasio B
+FIR - Chery, Destiny-Rose
+IR  - Chery DR
+FIR - Danylin, Emma V
+IR  - Danylin EV
+FIR - Munir, Fazeen
+IR  - Munir F
+FIR - Leonard, Gates
+IR  - Leonard G
+FIR - Byrne, Griffin
+IR  - Byrne G
+FIR - Sanger, Harrison A B
+IR  - Sanger HAB
+FIR - MacMullen, Holly J
+IR  - MacMullen HJ
+FIR - Mijatoviƒá, Jelena
+IR  - Mijatoviƒá J
+FIR - Cardenas, Jesus
+IR  - Cardenas J
+FIR - Jackson, Jordyn S
+IR  - Jackson JS
+FIR - Kalinowski, Jupiter C
+IR  - Kalinowski JC
+FIR - Beck-Kjer, Maya I
+IR  - Beck-Kjer MI
+FIR - Chiossone, Olivia
+IR  - Chiossone O
+FIR - Mehak, Samreen
+IR  - Mehak S
+FIR - Ciavoi, Sergiu-Mihai
+IR  - Ciavoi SM
+FIR - Shah, Shashvat
+IR  - Shah S
+FIR - Evans, Thomas
+IR  - Evans T
+FIR - Donovan, Willa
+IR  - Donovan W
+FIR - Fundi, Yasmine
+IR  - Fundi Y
+FIR - Paliulis, Leocadia V
+IR  - Paliulis LV
+FIR - Lenard, Ali
+IR  - Lenard A
+FIR - Peeples, Alyssa
+IR  - Peeples A
+FIR - Silverstein, Carl
+IR  - Silverstein C
+FIR - Irvine, Carly
+IR  - Irvine C
+FIR - Wellington, Drew
+IR  - Wellington D
+FIR - Sartori, Emily
+IR  - Sartori E
+FIR - Barton, Macy
+IR  - Barton M
+FIR - Keeney, Megan
+IR  - Keeney M
+FIR - Ritter, Megan
+IR  - Ritter M
+FIR - McCarter, Melissa
+IR  - McCarter M
+FIR - Rooney, Rebecca
+IR  - Rooney R
+FIR - Mahaney, Zachary
+IR  - Mahaney Z
+FIR - Revie, Dennis
+IR  - Revie D
+FIR - Cranston, Cory
+IR  - Cranston C
+FIR - Hovhanessian, Gregory
+IR  - Hovhanessian G
+FIR - Bui, Nicholas Edward
+IR  - Bui NE
+FIR - Garcia, Valeria
+IR  - Garcia V
+FIR - Goodman, Anya L
+IR  - Goodman AL
+FIR - Malmberg, Allison F
+IR  - Malmberg AF
+FIR - Dang, Christina N
+IR  - Dang CN
+FIR - Gonzalez, Priscilla M
+IR  - Gonzalez PM
+FIR - Sreenivasan, Aparna
+IR  - Sreenivasan A
+FIR - Malone, Cindy S
+IR  - Malone CS
+FIR - Mintlow, Chloe N
+IR  - Mintlow CN
+FIR - Malone, Lauren R
+IR  - Malone LR
+FIR - Zare, Roksana
+IR  - Zare R
+FIR - Youngblom, Jim
+IR  - Youngblom J
+FIR - Hobbie, Joseph J
+IR  - Hobbie JJ
+FIR - Karimi, Arezu
+IR  - Karimi A
+FIR - Mendez, Carlos Quiroz
+IR  - Mendez CQ
+FIR - King, Chelsey
+IR  - King C
+FIR - Giang, Christy
+IR  - Giang C
+FIR - Fondse, Cody M
+IR  - Fondse CM
+FIR - Hermiz, Daniel
+IR  - Hermiz D
+FIR - Barragan, Daniela L
+IR  - Barragan DL
+FIR - Lipata, Den
+IR  - Lipata D
+FIR - Cervantes, Elaiah
+IR  - Cervantes E
+FIR - Dawson, Ethan M B
+IR  - Dawson EMB
+FIR - Rasmus, Francesca Danielle
+IR  - Rasmus FD
+FIR - Bozzo, Garrett
+IR  - Bozzo G
+FIR - Moreno, Jacqueline
+IR  - Moreno J
+FIR - Cantellano, Jazmine
+IR  - Cantellano J
+FIR - Mahoney, Jena Christine
+IR  - Mahoney JC
+FIR - Aguilera, Julia
+IR  - Aguilera J
+FIR - Alcantar, Luis A
+IR  - Alcantar LA
+FIR - Ortega, Madison S
+IR  - Ortega MS
+FIR - Ayala, Manuel A
+IR  - Ayala MA
+FIR - Anaya, Marissa I
+IR  - Anaya MI
+FIR - Reynoso, Melanie M
+IR  - Reynoso MM
+FIR - Virk, Navdeep
+IR  - Virk N
+FIR - Evans, Reno
+IR  - Evans R
+FIR - Sotelo, Sharo Noemi
+IR  - Sotelo SN
+FIR - Chavez, Taryn M
+IR  - Chavez TM
+FIR - Gunderson, Theron
+IR  - Gunderson T
+FIR - Miller, Wesley A
+IR  - Miller WA
+FIR - Mehrazar, Yasamin
+IR  - Mehrazar Y
+FIR - Chituras, Zachary
+IR  - Chituras Z
+FIR - Almeida, Ana M R
+IR  - Almeida AMR
+FIR - Cauwels, Austin
+IR  - Cauwels A
+FIR - Dinh, Duy
+IR  - Dinh D
+FIR - Bouffard, Grant
+IR  - Bouffard G
+FIR - Delgado, Maximiliano A
+IR  - Delgado MA
+FIR - Kokan, Nighat P
+IR  - Kokan NP
+FIR - Nuñez Martinez, Alma D
+IR  - Nuñez Martinez AD
+FIR - Lane, Amber N C
+IR  - Lane ANC
+FIR - Rheder, Bianca-Kim
+IR  - Rheder BK
+FIR - Huntington, Elizabeth G
+IR  - Huntington EG
+FIR - Benzon, Frederik
+IR  - Benzon F
+FIR - Abu Shawish, Hiba M
+IR  - Abu Shawish HM
+FIR - López, Isabella
+IR  - López I
+FIR - Mazaba, Jose Lizarraga
+IR  - Mazaba JL
+FIR - Shazi, Kwanda N
+IR  - Shazi KN
+FIR - McDonald, MacKenzie L
+IR  - McDonald ML
+FIR - Gace, Maëlle
+IR  - Gace M
+FIR - Barnes, Megan
+IR  - Barnes M
+FIR - Griffin, Meggie
+IR  - Griffin M
+FIR - Perez, Natalie
+IR  - Perez N
+FIR - Hozzian, Nicole
+IR  - Hozzian N
+FIR - Rooney, Raven
+IR  - Rooney R
+FIR - Iyar, Regina-Jilta
+IR  - Iyar RJ
+FIR - Valenti, Sophia
+IR  - Valenti S
+FIR - Frey, Taylor
+IR  - Frey T
+FIR - Grisar, Tyler M
+IR  - Grisar TM
+FIR - Nance, Holly
+IR  - Nance H
+FIR - Mojica, Naomi R
+IR  - Mojica NR
+FIR - Hastert, Kayla L
+IR  - Hastert KL
+FIR - Sawa, Alexa
+IR  - Sawa A
+FIR - Sarabia, Brennen
+IR  - Sarabia B
+FIR - Felix, Briana
+IR  - Felix B
+FIR - Barnett, Christian
+IR  - Barnett C
+FIR - Godínez, Christina
+IR  - Godínez C
+FIR - Mai, Jenny
+IR  - Mai J
+FIR - Rivera, Jamal
+IR  - Rivera J
+FIR - Barrios, Jason
+IR  - Barrios J
+FIR - Mederos, Jocelyn
+IR  - Mederos J
+FIR - Lim, Lyeng
+IR  - Lim L
+FIR - Lomibao, Mykka
+IR  - Lomibao M
+FIR - Putter, Natasha M
+IR  - Putter NM
+FIR - Chiquito, Omar Karin Osorio
+IR  - Chiquito OKO
+FIR - Macuixtle-Castro, Samantha
+IR  - Macuixtle-Castro S
+FIR - Bogner, Shane
+IR  - Bogner S
+FIR - Lopez-Arcos, Xitlaly
+IR  - Lopez-Arcos X
+FIR - Lozano, Melissa
+IR  - Lozano M
+FIR - Aviña, Anamarina
+IR  - Aviña A
+FIR - Carrick-Gonzales, Anastacia
+IR  - Carrick-Gonzales A
+FIR - Cayabyab, Anson
+IR  - Cayabyab A
+FIR - Garcia R, Carlos
+IR  - Garcia R C
+FIR - Susanto, Christian
+IR  - Susanto C
+FIR - Rios, Cristal A
+IR  - Rios CA
+FIR - Calderon, Emily M
+IR  - Calderon EM
+FIR - Verdugo, Esteban Alejandro
+IR  - Verdugo EA
+FIR - Sandoval, Evelyn D
+IR  - Sandoval ED
+FIR - Cruz, Fatima V
+IR  - Cruz FV
+FIR - Holliday, Gianna
+IR  - Holliday G
+FIR - Contreras, Gisselle
+IR  - Contreras G
+FIR - Figueroa, Hayde
+IR  - Figueroa H
+FIR - Santiana, Helena
+IR  - Santiana H
+FIR - Leon, Jessica
+IR  - Leon J
+FIR - Gonzalez, Julian P
+IR  - Gonzalez JP
+FIR - Encino, Kevin A
+IR  - Encino KA
+FIR - Pimentel, Leslie
+IR  - Pimentel L
+FIR - Sanchez, Malia
+IR  - Sanchez M
+FIR - Hernandez, Marlene
+IR  - Hernandez M
+FIR - Zarate, Marta
+IR  - Zarate M
+FIR - Alcaraz-Lopez, Mayra
+IR  - Alcaraz-Lopez M
+FIR - Peters, Moriah
+IR  - Peters M
+FIR - Carrasco, Norma Aleman
+IR  - Carrasco NA
+FIR - Jaber, Nurreldeen
+IR  - Jaber N
+FIR - Gerhardt, Paul C
+IR  - Gerhardt PC
+FIR - Abdoli, Reza
+IR  - Abdoli R
+FIR - Chavez-Lara, Rogelio
+IR  - Chavez-Lara R
+FIR - Wanless, Ryan J
+IR  - Wanless RJ
+FIR - Peña, Vanessa
+IR  - Peña V
+FIR - Cross, Vaughan N
+IR  - Cross VN
+FIR - Dominguez, Viviana A
+IR  - Dominguez VA
+FIR - Beck, Joanna
+IR  - Beck J
+FIR - Diaz, Sabrina A
+IR  - Diaz SA
+FIR - Quinones, Alexiana Narcisse
+IR  - Quinones AN
+FIR - Galindo Daza, Angel C
+IR  - Galindo Daza AC
+FIR - Bouchard, Jeremy
+IR  - Bouchard J
+FIR - Daniels, Johnathan
+IR  - Daniels J
+FIR - Rojas, Joshua Isaiah
+IR  - Rojas JI
+FIR - Perez, Exequiel Nuno
+IR  - Perez EN
+FIR - Paquette, Holly
+IR  - Paquette H
+FIR - Tritle, Makayla D
+IR  - Tritle MD
+FIR - Rogers, Amaya E
+IR  - Rogers AE
+FIR - Mikus, Aubrey K
+IR  - Mikus AK
+FIR - Edwards, Nathaniel
+IR  - Edwards N
+FIR - Thomsen, Shea E
+IR  - Thomsen SE
+FIR - Desjardin, Jessica N
+IR  - Desjardin JN
+FIR - Juarez, Yeraldin M
+IR  - Juarez YM
+FIR - Ambriz, Adilene
+IR  - Ambriz A
+FIR - Scarpetta, Isabella Gutierrez
+IR  - Scarpetta IG
+FIR - Welk, Kenzi
+IR  - Welk K
+FIR - LaFollette, Alexandra
+IR  - LaFollette A
+FIR - Merrill, Catherine
+IR  - Merrill C
+FIR - Safadi-Chamberlain, Farida
+IR  - Safadi-Chamberlain F
+FIR - Funk, Matthew
+IR  - Funk M
+FIR - Sparrow, Sarah
+IR  - Sparrow S
+FIR - Liman, Aldy
+IR  - Liman A
+FIR - Tonsager, Andrew J
+IR  - Tonsager AJ
+FIR - Galindo, Gabriel
+IR  - Galindo G
+FIR - Tonsager, Drew
+IR  - Tonsager D
+FIR - Spokony, Rebecca F
+IR  - Spokony RF
+FIR - Mazo, Yuliya
+IR  - Mazo Y
+FIR - McNeil, Gerard P
+IR  - McNeil GP
+FIR - Gordon, Candice
+IR  - Gordon C
+FIR - Khandakar, Ibrahim
+IR  - Khandakar I
+FIR - Patel, Konark
+IR  - Patel K
+FIR - Flanighan, Melissa A
+IR  - Flanighan MA
+FIR - Patel, Pinal
+IR  - Patel P
+FIR - Gilliland, William
+IR  - Gilliland W
+FIR - Quattrochi, Dominic
+IR  - Quattrochi D
+FIR - Blackburn, Eli
+IR  - Blackburn E
+FIR - Frierson, Jack E
+IR  - Frierson JE
+FIR - Pendleton, Langston
+IR  - Pendleton L
+FIR - Markey, Sean
+IR  - Markey S
+FIR - Zygowski, Sophia
+IR  - Zygowski S
+FIR - Consalvo, Angelina M
+IR  - Consalvo AM
+FIR - Werderitch, Peter
+IR  - Werderitch P
+FIR - Staub, Kristin C
+IR  - Staub KC
+FIR - Howard, Alisha
+IR  - Howard A
+FIR - Bengs, Bethany D
+IR  - Bengs BD
+FIR - Eaton, Cale
+IR  - Eaton C
+FIR - Cao, Dakota
+IR  - Cao D
+FIR - Lyon, Dawsyn D
+IR  - Lyon DD
+FIR - King, Gabriela
+IR  - King G
+FIR - Harjo, Ghastin I
+IR  - Harjo GI
+FIR - Odell, Jordan
+IR  - Odell J
+FIR - Gann, Lauren
+IR  - Gann L
+FIR - HerrNeckar, Lauren
+IR  - HerrNeckar L
+FIR - Porter, Savannah
+IR  - Porter S
+FIR - Ramirez, Lucy V
+IR  - Ramirez LV
+FIR - Sexton, Macey
+IR  - Sexton M
+FIR - Grigg, Madison M
+IR  - Grigg MM
+FIR - Storch, Reia
+IR  - Storch R
+FIR - Owen, Zoie G
+IR  - Owen ZG
+FIR - Woodward, Elijah L
+IR  - Woodward EL
+FIR - Underwood, Landen T
+IR  - Underwood LT
+FIR - Woodward, Luke M D
+IR  - Woodward LMD
+FIR - Siegle, Reese H
+IR  - Siegle RH
+FIR - Rawls, Kaylyn
+IR  - Rawls K
+FIR - Rowsey, Kaylyn
+IR  - Rowsey K
+FIR - Lyons, Madisyn
+IR  - Lyons M
+FIR - Arriaga, Alejandro A
+IR  - Arriaga AA
+FIR - Eggleston, Clifton
+IR  - Eggleston C
+FIR - Housley, Johnathan
+IR  - Housley J
+FIR - Lewis-Kiddie, Megan R
+IR  - Lewis-Kiddie MR
+FIR - Draper, Michael
+IR  - Draper M
+FIR - Duncan, Andrew L
+IR  - Duncan AL
+FIR - Presgrove, Ethan S
+IR  - Presgrove ES
+FIR - Dudley, Leah S
+IR  - Dudley LS
+FIR - McHugh-Williams, Marissa
+IR  - McHugh-Williams M
+FIR - Alvarez, Savannah
+IR  - Alvarez S
+FIR - Watters, Miriam G
+IR  - Watters MG
+FIR - Watters, Olivia M
+IR  - Watters OM
+FIR - Laakso, Meg M
+IR  - Laakso MM
+FIR - Wright, Elizabeth Renée
+IR  - Wright ER
+FIR - Kim, Liselle
+IR  - Kim L
+FIR - Bishop, Morgan E
+IR  - Bishop ME
+FIR - Winston, Summer C
+IR  - Winston SC
+FIR - Cradduck, Matthew W
+IR  - Cradduck MW
+FIR - Samuel, Kenneth
+IR  - Samuel K
+FIR - Stager, Britta K
+IR  - Stager BK
+FIR - Peyton, Christa
+IR  - Peyton C
+FIR - Bahr, Lauren
+IR  - Bahr L
+FIR - Ford, Tara E
+IR  - Ford TE
+FIR - Stenby, Katherine
+IR  - Stenby K
+FIR - Solomon, Robin S
+IR  - Solomon RS
+FIR - Druid, Stephanie D
+IR  - Druid SD
+FIR - Page, Shallee T
+IR  - Page ST
+FIR - Hughes, Joshua D
+IR  - Hughes JD
+FIR - Haynes, Justin A
+IR  - Haynes JA
+FIR - Rua, Antonio J
+IR  - Rua AJ
+FIR - Bennett, Evan N
+IR  - Bennett EN
+FIR - Andreozzi, Karyn
+IR  - Andreozzi K
+FIR - Manier, Mollie
+IR  - Manier M
+FIR - Singh, Sheel
+IR  - Singh S
+FIR - Burg, Martin G
+IR  - Burg MG
+FIR - Godfrey, Alexis N
+IR  - Godfrey AN
+FIR - Moy, Amanda
+IR  - Moy A
+FIR - Bury, Asher W
+IR  - Bury AW
+FIR - Korenek, Katrena A
+IR  - Korenek KA
+FIR - Grooters, Kayla E
+IR  - Grooters KE
+FIR - Pellizzari, Michael A
+IR  - Pellizzari MA
+FIR - Martin, Olivia
+IR  - Martin O
+FIR - Loggins, Phoenix R
+IR  - Loggins PR
+FIR - Stoudt, Rachel L
+IR  - Stoudt RL
+FIR - Alnaji, Sarah Z
+IR  - Alnaji SZ
+FIR - VanderWeide, Steven
+IR  - VanderWeide S
+FIR - Hon, Win Si
+IR  - Hon WS
+FIR - Cave, Camille R
+IR  - Cave CR
+FIR - Wassink, Jonathan
+IR  - Wassink J
+FIR - Gruppen, Adam R
+IR  - Gruppen AR
+FIR - Kedziorek, Emily
+IR  - Kedziorek E
+FIR - Miller, Madison M
+IR  - Miller MM
+FIR - Duce, Lillian
+IR  - Duce L
+FIR - Allen, Anna K
+IR  - Allen AK
+FIR - Michaux, Amari S
+IR  - Michaux AS
+FIR - Adegboye, Comfort Y
+IR  - Adegboye CY
+FIR - Lindsey, Najjah K
+IR  - Lindsey NK
+FIR - Ayankunbi, Racheal
+IR  - Ayankunbi R
+FIR - Hodges, Shelby H
+IR  - Hodges SH
+FIR - Britton, Jordyn
+IR  - Britton J
+FIR - JnBaptiste, Denver
+IR  - JnBaptiste D
+FIR - Savage, Mykal A
+IR  - Savage MA
+FIR - Lisanza, Vivian M
+IR  - Lisanza VM
+FIR - Ugoaru, Caroline
+IR  - Ugoaru C
+FIR - Van Stry, Melanie
+IR  - Van Stry M
+FIR - Velazquez-Ulloa, Norma
+IR  - Velazquez-Ulloa N
+FIR - Tellinghusen, Blake
+IR  - Tellinghusen B
+FIR - Kolb, Elizabeth
+IR  - Kolb E
+FIR - Choza, Juliana
+IR  - Choza J
+FIR - Arnott, Malcolm
+IR  - Arnott M
+FIR - Alper, Samuel R
+IR  - Alper SR
+FIR - Zimmerman, Samantha
+IR  - Zimmerman S
+FIR - Lam, Vy
+IR  - Lam V
+FIR - Jaffe, Xena
+IR  - Jaffe X
+FIR - Howell, Carina E
+IR  - Howell CE
+FIR - Martin, Ashley P
+IR  - Martin AP
+FIR - Cosklo, Bryn S
+IR  - Cosklo BS
+FIR - Stanton, Erin S
+IR  - Stanton ES
+FIR - Rainey, Howard N
+IR  - Rainey HN
+FIR - Jones, Katie E
+IR  - Jones KE
+FIR - Harter, Lauren N
+IR  - Harter LN
+FIR - Jemc, Jennifer C
+IR  - Jemc JC
+FIR - Kothawala, Aishah
+IR  - Kothawala A
+FIR - Kirincic, Andrea M
+IR  - Kirincic AM
+FIR - Severude, Cale
+IR  - Severude C
+FIR - Chaikin, Claire A
+IR  - Chaikin CA
+FIR - Arafeh, Dinah
+IR  - Arafeh D
+FIR - Bucciferro, Isabella
+IR  - Bucciferro I
+FIR - Kessler, Jamie
+IR  - Kessler J
+FIR - Ruan, Joyce
+IR  - Ruan J
+FIR - Senkow, Karolina J
+IR  - Senkow KJ
+FIR - Tinawi, Lana
+IR  - Tinawi L
+FIR - Deane, Lucy
+IR  - Deane L
+FIR - Saylor, Nicole R
+IR  - Saylor NR
+FIR - Sulit, Pauline Antoinette
+IR  - Sulit PA
+FIR - Patel, Priyali N
+IR  - Patel PN
+FIR - Patel, Trisha
+IR  - Patel T
+FIR - Hodkiewicz, Victoria
+IR  - Hodkiewicz V
+FIR - Kennerly, Gabriella
+IR  - Kennerly G
+FIR - Parrish, Susan
+IR  - Parrish S
+FIR - Penaso-Stinson, Kristel S
+IR  - Penaso-Stinson KS
+FIR - McLeod, Sanjile
+IR  - McLeod S
+FIR - Nsangou, Ashly
+IR  - Nsangou A
+FIR - Rozanski, Brandon L
+IR  - Rozanski BL
+FIR - Myung, Brianna S
+IR  - Myung BS
+FIR - Howard, Caitlyn S
+IR  - Howard CS
+FIR - Brown, Christian Louis
+IR  - Brown CL
+FIR - Hostetler, Cooper A
+IR  - Hostetler CA
+FIR - Maranto, Devon A
+IR  - Maranto DA
+FIR - Von Bergen, Eric
+IR  - Von Bergen E
+FIR - Hostetler, Jade Enright
+IR  - Hostetler JE
+FIR - Holechek, Jake
+IR  - Holechek J
+FIR - Urquizo, Kathalyn
+IR  - Urquizo K
+FIR - Holland, Katie L
+IR  - Holland KL
+FIR - Horton, Katherine
+IR  - Horton K
+FIR - Webster, Kevin
+IR  - Webster K
+FIR - Wells, Lauren A
+IR  - Wells LA
+FIR - Lemke, Michael C
+IR  - Lemke MC
+FIR - Woodson, Nikki E
+IR  - Woodson NE
+FIR - Fair, Peyton Taylor
+IR  - Fair PT
+FIR - Hilleary, Randall
+IR  - Hilleary R
+FIR - Long, Samantha
+IR  - Long S
+FIR - Kim, Su Ji
+IR  - Kim SJ
+FIR - Mitchell, Liz
+IR  - Mitchell L
+FIR - Dubowsky, Sondra
+IR  - Dubowsky S
+FIR - Stanga, John
+IR  - Stanga J
+FIR - Earwood, Emily
+IR  - Earwood E
+FIR - Esther Adewumi, A
+IR  - Esther Adewumi A
+FIR - Patil, Manasi
+IR  - Patil M
+FIR - Patel, Mitt
+IR  - Patel M
+FIR - Moore, Alaina B
+IR  - Moore AB
+FIR - Beaullieu, Robert A
+IR  - Beaullieu RA
+FIR - Dockus, Allison Jones
+IR  - Dockus AJ
+FIR - Pickett, Amari
+IR  - Pickett A
+FIR - Nguyen, Amy
+IR  - Nguyen A
+FIR - Seich, Anakin S
+IR  - Seich AS
+FIR - Nichols, Angel
+IR  - Nichols A
+FIR - Flores, Ariana M
+IR  - Flores AM
+FIR - Moorthy, Arsha
+IR  - Moorthy A
+FIR - Shankar, Arthi
+IR  - Shankar A
+FIR - Dama, Ashitha
+IR  - Dama A
+FIR - Nguyen, Ashley C
+IR  - Nguyen AC
+FIR - Erickson, Ashley N
+IR  - Erickson AN
+FIR - Penalbert, Ashley N
+IR  - Penalbert AN
+FIR - Wilkinson, Audene B
+IR  - Wilkinson AB
+FIR - Widmier, Audrey A
+IR  - Widmier AA
+FIR - Gillis, Brooke H
+IR  - Gillis BH
+FIR - Hardin, Bryana Whitaker
+IR  - Hardin BW
+FIR - Rhyne, Caleb
+IR  - Rhyne C
+FIR - Salgarkar, Chirayu M
+IR  - Salgarkar CM
+FIR - Newsom, Claudia Quinn
+IR  - Newsom CQ
+FIR - Mauldin, Cody W
+IR  - Mauldin CW
+FIR - Ellis, Dakota R
+IR  - Ellis DR
+FIR - Vu, Dang H
+IR  - Vu DH
+FIR - Pham, Daniel
+IR  - Pham D
+FIR - Patel, Dhaval K
+IR  - Patel DK
+FIR - Tejera-Berrios, Diana
+IR  - Tejera-Berrios D
+FIR - Patel, Dipesh M
+IR  - Patel DM
+FIR - Adamczyk, Emily R
+IR  - Adamczyk ER
+FIR - Bacallao, Emily
+IR  - Bacallao E
+FIR - Sims, Emily M
+IR  - Sims EM
+FIR - Thomas, Erika M
+IR  - Thomas EM
+FIR - Mudireddy, Gautham
+IR  - Mudireddy G
+FIR - Wilson, Haley
+IR  - Wilson H
+FIR - Jackson, Hannah
+IR  - Jackson H
+FIR - Hargrove, Jade A
+IR  - Hargrove JA
+FIR - Jules, Jahni E
+IR  - Jules JE
+FIR - Wiley, Jaleisa L
+IR  - Wiley JL
+FIR - Ryans, Janiah N
+IR  - Ryans JN
+FIR - Patel, Jay A
+IR  - Patel JA
+FIR - Harrison, Jendaya
+IR  - Harrison J
+FIR - Vo, Jennifer
+IR  - Vo J
+FIR - Park, Ji Won
+IR  - Park JW
+FIR - Rodriguez, Jillian
+IR  - Rodriguez J
+FIR - Pruitt, Jordan K
+IR  - Pruitt JK
+FIR - Morris, Jordan
+IR  - Morris J
+FIR - Thorpe, Joshua W
+IR  - Thorpe JW
+FIR - Franklin, Katheryn P
+IR  - Franklin KP
+FIR - Rhyne, Kayla G
+IR  - Rhyne KG
+FIR - Bargeron, Kaylee
+IR  - Bargeron K
+FIR - Bakrin, Kemi
+IR  - Bakrin K
+FIR - Cruz, Kim Dela
+IR  - Cruz KD
+FIR - Mohan, Krithika
+IR  - Mohan K
+FIR - Patel, Krupa Pravin
+IR  - Patel KP
+FIR - Campbell, LaKaiya C
+IR  - Campbell LC
+FIR - Jakobs, Lakshme
+IR  - Jakobs L
+FIR - McEntyre, Lauren
+IR  - McEntyre L
+FIR - Torres, Lauren V
+IR  - Torres LV
+FIR - Yin, Lawrence
+IR  - Yin L
+FIR - Allen-Adkins, Savannah L
+IR  - Allen-Adkins SL
+FIR - Bickerstaff, Lucille
+IR  - Bickerstaff L
+FIR - Jiménez, Luis
+IR  - Jiménez L
+FIR - Patel, Mahi B
+IR  - Patel MB
+FIR - Patrawala, Mahjabin
+IR  - Patrawala M
+FIR - Stamey, Mary Catherine
+IR  - Stamey MC
+FIR - Ekezie, Mary-Angel
+IR  - Ekezie MA
+FIR - Wagner, Melanie L
+IR  - Wagner ML
+FIR - Chen, Michael
+IR  - Chen M
+FIR - Baker, Miracle J
+IR  - Baker MJ
+FIR - Rahman, Misbah
+IR  - Rahman M
+FIR - Zanolli, Mykenzie
+IR  - Zanolli M
+FIR - Swackard, Nichole
+IR  - Swackard N
+FIR - Patel, Nithee
+IR  - Patel N
+FIR - Swain, Nolan D
+IR  - Swain ND
+FIR - Kelley, Nyiah A
+IR  - Kelley NA
+FIR - Penela, Olivia G
+IR  - Penela OG
+FIR - Patel, Param P
+IR  - Patel PP
+FIR - Jamieson, Payton
+IR  - Jamieson P
+FIR - Hricik, Quin
+IR  - Hricik Q
+FIR - Surani, Roha
+IR  - Surani R
+FIR - Livinus, Rose Catherine
+IR  - Livinus RC
+FIR - Ali, Sahar Anis
+IR  - Ali SA
+FIR - Malik, Samad
+IR  - Malik S
+FIR - Davila Severiano, Sara J
+IR  - Davila Severiano SJ
+FIR - Drummond, Sarah
+IR  - Drummond S
+FIR - Monteiro, Sarah
+IR  - Monteiro S
+FIR - Virani, Sarina Amin
+IR  - Virani SA
+FIR - Bhurgri, Sumer
+IR  - Bhurgri S
+FIR - Kemp, Sutton C
+IR  - Kemp SC
+FIR - Irwin, Taylor M
+IR  - Irwin TM
+FIR - Fraley, Tiffanie
+IR  - Fraley T
+FIR - Burner, Tionna D
+IR  - Burner TD
+FIR - Calhoun, Virginia A
+IR  - Calhoun VA
+FIR - Smith, William A
+IR  - Smith WA
+FIR - Smith, Xandria T
+IR  - Smith XT
+FIR - Waters, Ashley
+IR  - Waters A
+FIR - Patel, Bhumi R
+IR  - Patel BR
+FIR - Hale, Christina
+IR  - Hale C
+FIR - Belay, Ezra
+IR  - Belay E
+FIR - Baker, Logan
+IR  - Baker L
+FIR - Harmon, Kellie
+IR  - Harmon K
+FIR - Jabin, Farhana A
+IR  - Jabin FA
+FIR - Patel, Akash J
+IR  - Patel AJ
+FIR - Joiner, Alaina G D
+IR  - Joiner AGD
+FIR - Pomyanovska, Anastasiya
+IR  - Pomyanovska A
+FIR - Fletcher, Angeleesa
+IR  - Fletcher A
+FIR - Clements, Carcy C
+IR  - Clements CC
+FIR - Ledford, Jalynn M
+IR  - Ledford JM
+FIR - Patel, Kush
+IR  - Patel K
+FIR - Hunt, Lila
+IR  - Hunt L
+FIR - Friend, Makenzie
+IR  - Friend M
+FIR - Vidmar, Parker
+IR  - Vidmar P
+FIR - Sarvaiya, Ritij
+IR  - Sarvaiya R
+FIR - Vo, Tran M
+IR  - Vo TM
+FIR - Easterling, Marcus
+IR  - Easterling M
+FIR - Foulk, Michael S
+IR  - Foulk MS
+FIR - Shumsky, Alexandria A
+IR  - Shumsky AA
+FIR - LaPietra, Alexandria
+IR  - LaPietra A
+FIR - Bakowski, Alison
+IR  - Bakowski A
+FIR - Beyler, Angela
+IR  - Beyler A
+FIR - Clouse, Arianna K
+IR  - Clouse AK
+FIR - Harvey, Ashlyn L
+IR  - Harvey AL
+FIR - Bianchi, Ava
+IR  - Bianchi A
+FIR - Lanham, Avery L
+IR  - Lanham AL
+FIR - Werner, Bailee D
+IR  - Werner BD
+FIR - Calvin, Brenden J
+IR  - Calvin BJ
+FIR - Lehotsky, Brenna M
+IR  - Lehotsky BM
+FIR - Klein, Catherine A
+IR  - Klein CA
+FIR - Herrmann, Chloe M
+IR  - Herrmann CM
+FIR - Olson, Collin J
+IR  - Olson CJ
+FIR - Bechtold, Corinne
+IR  - Bechtold C
+FIR - Cranston, Delaney
+IR  - Cranston D
+FIR - Cunningham, Elisabeth
+IR  - Cunningham E
+FIR - Nestor, Elizabeth J
+IR  - Nestor EJ
+FIR - Miller, Elizabeth
+IR  - Miller E
+FIR - Howard, Elizabeth
+IR  - Howard E
+FIR - Kalchthaler, Ellie E
+IR  - Kalchthaler EE
+FIR - Steppic, Gabrielle
+IR  - Steppic G
+FIR - Poleto, Grace C
+IR  - Poleto GC
+FIR - Crounse, Grace
+IR  - Crounse G
+FIR - Gregoire, Grace J
+IR  - Gregoire GJ
+FIR - Bojczuk, Hannah
+IR  - Bojczuk H
+FIR - Petrick, Hayden E
+IR  - Petrick HE
+FIR - Towne, Haydn D
+IR  - Towne HD
+FIR - Mirenna, Jacey D
+IR  - Mirenna JD
+FIR - Carter, Jack
+IR  - Carter J
+FIR - Thomas, Jacklyn N
+IR  - Thomas JN
+FIR - Rettger, Jason E
+IR  - Rettger JE
+FIR - Cavalieri, Jenna R
+IR  - Cavalieri JR
+FIR - Kantor, James F
+IR  - Kantor JF
+FIR - Sala, Joseph M
+IR  - Sala JM
+FIR - Caliel, Joseph S
+IR  - Caliel JS
+FIR - Karafa, Joseph S
+IR  - Karafa JS
+FIR - Bablak, Juliana M
+IR  - Bablak JM
+FIR - Ucciardo, Julianna E
+IR  - Ucciardo JE
+FIR - Johnstone, Julianne J
+IR  - Johnstone JJ
+FIR - Stroscio, Kaitlyn
+IR  - Stroscio K
+FIR - Schoonover, Kaitlyn
+IR  - Schoonover K
+FIR - Goodenow, Katie E
+IR  - Goodenow KE
+FIR - Nelson, Catherine S
+IR  - Nelson CS
+FIR - Britton, Katrina E
+IR  - Britton KE
+FIR - Crist, Kloey R
+IR  - Crist KR
+FIR - Croucher, Kristina M
+IR  - Croucher KM
+FIR - Morris, Lauren M
+IR  - Morris LM
+FIR - Klare, Lauren P
+IR  - Klare LP
+FIR - Wagner, Lauren T
+IR  - Wagner LT
+FIR - Frederick, Leah A
+IR  - Frederick LA
+FIR - Paul, Leah
+IR  - Paul L
+FIR - Hricovec, Macie E
+IR  - Hricovec ME
+FIR - Murray, Mackenzie
+IR  - Murray M
+FIR - Crighton, Madison N
+IR  - Crighton MN
+FIR - Wagner-Olivo, Madison
+IR  - Wagner-Olivo M
+FIR - Ryan, Makenzie
+IR  - Ryan M
+FIR - Parks, Marielle
+IR  - Parks M
+FIR - Kelley, McKenna L
+IR  - Kelley ML
+FIR - Chimera, Megan E
+IR  - Chimera ME
+FIR - Kantz, Megan L
+IR  - Kantz ML
+FIR - Reese, Meghan A
+IR  - Reese MA
+FIR - Nasman, Meghan E
+IR  - Nasman ME
+FIR - Kitt, Meghan R
+IR  - Kitt MR
+FIR - Schramski, Mikaela K
+IR  - Schramski MK
+FIR - McCusker, Miranda N
+IR  - McCusker MN
+FIR - Graff, Natalie I
+IR  - Graff NI
+FIR - Rugelis, Nicholas R
+IR  - Rugelis NR
+FIR - Shaffer, Nolan D
+IR  - Shaffer ND
+FIR - Perry, O N
+IR  - Perry ON
+FIR - Harris, Olivia E
+IR  - Harris OE
+FIR - Pericak, Olivia M
+IR  - Pericak OM
+FIR - Maust, Paul J
+IR  - Maust PJ
+FIR - Dioguardi, Rachael R
+IR  - Dioguardi RR
+FIR - Kowalski, Rae Ann G
+IR  - Kowalski RAG
+FIR - Senior-Egana, Rafael E
+IR  - Senior-Egana RE
+FIR - Mills, Roland Z
+IR  - Mills RZ
+FIR - Bewley, Rosemary A
+IR  - Bewley RA
+FIR - Gardner, Ruthe
+IR  - Gardner R
+FIR - Wallace, Ryan J
+IR  - Wallace RJ
+FIR - Arena, Rylee M
+IR  - Arena RM
+FIR - Senik, Samantha L
+IR  - Senik SL
+FIR - Gregoire, Samantha R
+IR  - Gregoire SR
+FIR - Ochterski, Sara
+IR  - Ochterski S
+FIR - Spells, Sara
+IR  - Spells S
+FIR - Kelly, Sarah A
+IR  - Kelly SA
+FIR - McMaster, Sarah E
+IR  - McMaster SE
+FIR - Kopta-Sands, Shelby H
+IR  - Kopta-Sands SH
+FIR - Yates, Siniah D
+IR  - Yates SD
+FIR - Speciale, Skyler
+IR  - Speciale S
+FIR - Elder, Sydney V
+IR  - Elder SV
+FIR - Thomas, Teagan
+IR  - Thomas T
+FIR - Talone, Victoria I
+IR  - Talone VI
+FIR - Johnson, Trevor R
+IR  - Johnson TR
+FIR - Passmore, Tyler S
+IR  - Passmore TS
+FIR - Evans, Vanessa P
+IR  - Evans VP
+FIR - Miduri, Victoria R
+IR  - Miduri VR
+FIR - Marin, Sara
+IR  - Marin S
+FIR - Ficorilli, Ashley
+IR  - Ficorilli A
+FIR - Dickey, Emmalie G
+IR  - Dickey EG
+FIR - Krebs, Alexandria N
+IR  - Krebs AN
+FIR - Mensch, Hannah
+IR  - Mensch H
+FIR - Richmond, Jennifer
+IR  - Richmond J
+FIR - Botan, Alia
+IR  - Botan A
+FIR - Al Harbi, Basma
+IR  - Al Harbi B
+FIR - Godde, James S
+IR  - Godde JS
+FIR - Rein, Emily
+IR  - Rein E
+FIR - Peetz, Isabella R
+IR  - Peetz IR
+FIR - Kintigh, Jordan M
+IR  - Kintigh JM
+FIR - Meldrum, Madison M
+IR  - Meldrum MM
+FIR - Poirier, Sarah A
+IR  - Poirier SA
+FIR - Swift, Sophia S
+IR  - Swift SS
+FIR - Coffman, Taylor R
+IR  - Coffman TR
+FIR - Sidhu, Yuvraj S
+IR  - Sidhu YS
+FIR - Evans, Logan W
+IR  - Evans LW
+FIR - Chadderdon, Aspen B
+IR  - Chadderdon AB
+FIR - King, Julia C S
+IR  - King JCS
+FIR - Tovar Garcia, Alejandra B
+IR  - Tovar Garcia AB
+FIR - Merkhofer, Evan
+IR  - Merkhofer E
+FIR - Austin, Aaliyah J
+IR  - Austin AJ
+FIR - Mendelowski, Alina C
+IR  - Mendelowski AC
+FIR - Farley, Ashlin
+IR  - Farley A
+FIR - Lynch, Branden
+IR  - Lynch B
+FIR - Grady, Chris
+IR  - Grady C
+FIR - McCurry, Chris
+IR  - McCurry C
+FIR - Robinson, Eleanora
+IR  - Robinson E
+FIR - Cavanaugh, Jayda
+IR  - Cavanaugh J
+FIR - Zupko, Mackenzie
+IR  - Zupko M
+FIR - Conklin, MaryAnn R
+IR  - Conklin MR
+FIR - Lucarelli, Serena
+IR  - Lucarelli S
+FIR - Nesheiwat, Suzanne
+IR  - Nesheiwat S
+FIR - Viglietta, Paul
+IR  - Viglietta P
+FIR - Polanco, Isis K
+IR  - Polanco IK
+FIR - Israel, Nasayah
+IR  - Israel N
+FIR - Hark, Amy
+IR  - Hark A
+FIR - Vakalia, Anisa
+IR  - Vakalia A
+FIR - Suresh, Annu
+IR  - Suresh A
+FIR - Imran, Iffat
+IR  - Imran I
+FIR - Hanna, John
+IR  - Hanna J
+FIR - Harris, Lindsey
+IR  - Harris L
+FIR - Wiggley, Nathaniel
+IR  - Wiggley N
+FIR - Baron, Sydney J
+IR  - Baron SJ
+FIR - Arrigo, Cindy J
+IR  - Arrigo CJ
+FIR - Munoz, Amanda M
+IR  - Munoz AM
+FIR - Mokua, Cece
+IR  - Mokua C
+FIR - Garrido, Darwin
+IR  - Garrido D
+FIR - Chilin, Ebony V
+IR  - Chilin EV
+FIR - Mesa, Elam
+IR  - Mesa E
+FIR - Roman, Jasmine V
+IR  - Roman JV
+FIR - Jones, Marcel A
+IR  - Jones MA
+FIR - Gonzalez, Mark W
+IR  - Gonzalez MW
+FIR - Key, Molly
+IR  - Key M
+FIR - Belibrov, Robert G
+IR  - Belibrov RG
+FIR - Carangui, Verenice
+IR  - Carangui V
+FIR - Gonzales, Victoria
+IR  - Gonzales V
+FIR - Nikonorova, Inna A
+IR  - Nikonorova IA
+FIR - Smith, Mary A
+IR  - Smith MA
+FIR - Pearson, Kashenya M
+IR  - Pearson KM
+FIR - Ahmed, Faihaa
+IR  - Ahmed F
+FIR - Mans, Tamara L
+IR  - Mans TL
+FIR - Vuong, Nhi N T
+IR  - Vuong NNT
+FIR - Schmeichel, Karen L
+IR  - Schmeichel KL
+FIR - Alford, Lea M
+IR  - Alford LM
+FIR - Deckner, Zachery J
+IR  - Deckner ZJ
+FIR - Nowak, Alicia M
+IR  - Nowak AM
+FIR - Ikiror, Amo
+IR  - Ikiror A
+FIR - Daniels, Brianna L
+IR  - Daniels BL
+FIR - Achikasim, Chinaza O
+IR  - Achikasim CO
+FIR - Zavala, Citlali Gervacio
+IR  - Zavala CG
+FIR - Cohen, Daniel
+IR  - Cohen D
+FIR - Blige, Elijah K
+IR  - Blige EK
+FIR - Ruiz, Gladis C
+IR  - Ruiz GC
+FIR - Chavez, Jaely Z
+IR  - Chavez JZ
+FIR - Bradley, Keenyn I
+IR  - Bradley KI
+FIR - Wright, Leah C
+IR  - Wright LC
+FIR - Nwoke, Nnamdi C
+IR  - Nwoke NC
+FIR - Sato, Hana E
+IR  - Sato HE
+FIR - Elvir Bustillo, Alanys S
+IR  - Elvir Bustillo AS
+FIR - Siders, Jamie L
+IR  - Siders JL
+FIR - Maguire, Colin
+IR  - Maguire C
+FIR - Bline, Heather
+IR  - Bline H
+FIR - Tran, Kathleen
+IR  - Tran K
+FIR - Ramage, Victoria
+IR  - Ramage V
+FIR - Long, Lindsey J
+IR  - Long LJ
+FIR - McDonald, Michael Cole
+IR  - McDonald MC
+FIR - Prinz, Emmaline
+IR  - Prinz E
+FIR - Mihigo, Gaelle Umutoni
+IR  - Mihigo GU
+FIR - Henderson, Maddie
+IR  - Henderson M
+FIR - Tsotakos, Nik
+IR  - Tsotakos N
+FIR - Ahmed, Bakhshi R
+IR  - Ahmed BR
+FIR - Le, Darins C
+IR  - Le DC
+FIR - Brown, Joan H
+IR  - Brown JH
+FIR - Napasakorn, D
+IR  - Napasakorn D
+FIR - Fager, Taylor M
+IR  - Fager TM
+FIR - Smith, Mary Ann V
+IR  - Smith MAV
+FIR - Snyder, Alexis V
+IR  - Snyder AV
+FIR - Dyer, Jamie O
+IR  - Dyer JO
+FIR - Kalu, Angel A
+IR  - Kalu AA
+FIR - Caime, Giovanna M
+IR  - Caime GM
+FIR - Galligos, Benjamin
+IR  - Galligos B
+FIR - Colbert, Paige
+IR  - Colbert P
+FIR - Diaz, Sabrina L
+IR  - Diaz SL
+FIR - Ellison, Christopher E
+IR  - Ellison CE
+FIR - Torosin, Nicole S
+IR  - Torosin NS
+FIR - Stanek, Timothy J
+IR  - Stanek TJ
+FIR - Newcomer, Carly M
+IR  - Newcomer CM
+FIR - Zilinski, Franchesca M
+IR  - Zilinski FM
+FIR - Patel, Janvi C
+IR  - Patel JC
+FIR - Peterson, Jenna M
+IR  - Peterson JM
+FIR - Su, Kerry
+IR  - Su K
+FIR - Sam, Nicole L
+IR  - Sam NL
+FIR - Sonavane, Omkar
+IR  - Sonavane O
+FIR - Patel, Rajavi R
+IR  - Patel RR
+FIR - Nadeem, Syed Zain
+IR  - Nadeem SZ
+FIR - Zeng, Weijun
+IR  - Zeng W
+FIR - Conklin, Connor W
+IR  - Conklin CW
+FIR - Hester, Jaquelyn
+IR  - Hester J
+FIR - Volski, Maria
+IR  - Volski M
+FIR - Braverman, John M
+IR  - Braverman JM
+FIR - Fiandra, Alexina J
+IR  - Fiandra AJ
+FIR - Lutz, Caroline R
+IR  - Lutz CR
+FIR - Sayre, Emily K
+IR  - Sayre EK
+FIR - Picknally, Giavonna M
+IR  - Picknally GM
+FIR - Mehta, Harshal D
+IR  - Mehta HD
+FIR - Roba, Julianne Hunt
+IR  - Roba JH
+FIR - Kleinot, Julie A
+IR  - Kleinot JA
+FIR - Kershaw, Kacie
+IR  - Kershaw K
+FIR - Menshon, Kelsey J
+IR  - Menshon KJ
+FIR - Lutner, Krystin P
+IR  - Lutner KP
+FIR - Huynh, Long M
+IR  - Huynh LM
+FIR - Lee, Markcus A
+IR  - Lee MA
+FIR - Tran, Mi Kim
+IR  - Tran MK
+FIR - Paetkau, Don W
+IR  - Paetkau DW
+FIR - Nelson, Allison J
+IR  - Nelson AJ
+FIR - Oppman, Emily A
+IR  - Oppman EA
+FIR - Dalsgaard, Emily M
+IR  - Dalsgaard EM
+FIR - Albino, Georgia R
+IR  - Albino GR
+FIR - Shepherd, Heather A M
+IR  - Shepherd HAM
+FIR - Myers, Jordan H
+IR  - Myers JH
+FIR - Lown, Laurel A
+IR  - Lown LA
+FIR - Philbin, Mary
+IR  - Philbin M
+FIR - O'Shea, McKenna
+IR  - O'Shea M
+FIR - Jones, Rhiannon
+IR  - Jones R
+FIR - Salazar, Nicole
+IR  - Salazar N
+FIR - Gemenes, Kaila M
+IR  - Gemenes KM
+FIR - Giarla, Thomas C
+IR  - Giarla TC
+FIR - McIntyre, Aiyana L
+IR  - McIntyre AL
+FIR - Qari, Alaa A
+IR  - Qari AA
+FIR - Sullivan, Alexandria N
+IR  - Sullivan AN
+FIR - Perry, Allison J
+IR  - Perry AJ
+FIR - Femenella, Brianna M
+IR  - Femenella BM
+FIR - Wilkinson, Dakota E
+IR  - Wilkinson DE
+FIR - Khan, Eman R
+IR  - Khan ER
+FIR - Marticello, Emily M
+IR  - Marticello EM
+FIR - Casey, Hannah C
+IR  - Casey HC
+FIR - Nichter, Jaziah J
+IR  - Nichter JJ
+FIR - Griffin-Mitchell, Kyra
+IR  - Griffin-Mitchell K
+FIR - Britton, Madeline G
+IR  - Britton MG
+FIR - Schmidt, Makayla E
+IR  - Schmidt ME
+FIR - Kusche, Matthew P
+IR  - Kusche MP
+FIR - Haines, Moe
+IR  - Haines M
+FIR - Wilson, Morgan M
+IR  - Wilson MM
+FIR - Weis, Ryan G
+IR  - Weis RG
+FIR - Ramos, Sabrina E
+IR  - Ramos SE
+FIR - Marchese, Sara N
+IR  - Marchese SN
+FIR - Kusche, Sean M
+IR  - Kusche SM
+FIR - Johnson, Shianne P
+IR  - Johnson SP
+FIR - Sileo, Gregory
+IR  - Sileo G
+FIR - Hagearty, Hannah E
+IR  - Hagearty HE
+FIR - Tangorra, Julia L
+IR  - Tangorra JL
+FIR - Carleton, Macy E
+IR  - Carleton ME
+FIR - Boyapati, Nikith
+IR  - Boyapati N
+FIR - Logan, Sarah E
+IR  - Logan SE
+FIR - Nguyen, Vivienne P
+IR  - Nguyen VP
+FIR - Morris, William
+IR  - Morris W
+FIR - Hauser, Charles R
+IR  - Hauser CR
+FIR - Kaneubbe, Alexyss
+IR  - Kaneubbe A
+FIR - Ferstler, David J
+IR  - Ferstler DJ
+FIR - Sissoko, Dunja D
+IR  - Sissoko DD
+FIR - Tiplady, Evelyn
+IR  - Tiplady E
+FIR - Hurtado, Luisiana
+IR  - Hurtado L
+FIR - Vanderson, Miss
+IR  - Vanderson M
+FIR - Beck, Tara
+IR  - Beck T
+FIR - Harper, David G
+IR  - Harper DG
+FIR - Taylor, Erika Schwarz
+IR  - Taylor ES
+FIR - Ramirez, Daniel R
+IR  - Ramirez DR
+FIR - Hughes, Janae
+IR  - Hughes J
+FIR - Lopez, Kristyna
+IR  - Lopez K
+FIR - Gutierrez, Trent
+IR  - Gutierrez T
+FIR - Skerritt, Matthew R
+IR  - Skerritt MR
+FIR - Leonard, Anna L
+IR  - Leonard AL
+FIR - Armpriest, Bryan
+IR  - Armpriest B
+FIR - Jensen, Cameron L
+IR  - Jensen CL
+FIR - Walz, Kaitlyn
+IR  - Walz K
+FIR - Williams, Meisi
+IR  - Williams M
+FIR - Peck Justice, Sarah A
+IR  - Peck Justice SA
+FIR - Montgomery, Damon A
+IR  - Montgomery DA
+FIR - Reynolds, Grace
+IR  - Reynolds G
+FIR - Chang, Hailey
+IR  - Chang H
+FIR - Britt, Kayla A
+IR  - Britt KA
+FIR - Kehr, Landon
+IR  - Kehr L
+FIR - Hatcher, Rebecca
+IR  - Hatcher R
+FIR - Ranger, Sam L
+IR  - Ranger SL
+FIR - Watkins, Tia
+IR  - Watkins T
+FIR - Belachew, Yordanos S
+IR  - Belachew YS
+FIR - Jones, Amy
+IR  - Jones A
+FIR - Wong, Joyi
+IR  - Wong J
+FIR - Tran, Michael
+IR  - Tran M
+FIR - López-Roca Fernandez, Rosario C
+IR  - López-Roca Fernandez RC
+FIR - Hardin, Sabrina N
+IR  - Hardin SN
+FIR - Apawan, Ethan
+IR  - Apawan E
+FIR - Montes-Matias, Marie C
+IR  - Montes-Matias MC
+FIR - Patino, Justin M
+IR  - Patino JM
+FIR - Vélez, Arlin Feliciano
+IR  - Vélez AF
+FIR - Betancourt, Alicia Vélez
+IR  - Betancourt AV
+FIR - Santiago-Vázquez, Lory Z
+IR  - Santiago-Vázquez LZ
+FIR - Naredla, Kusuma
+IR  - Naredla K
+FIR - Lu, Minh-Sang
+IR  - Lu MS
+FIR - Chekuri, Poornavaishnavi
+IR  - Chekuri P
+FIR - Baghalian, Sheeva
+IR  - Baghalian S
+FIR - Surana, Tushar
+IR  - Surana T
+FIR - Pandey, Meghna
+IR  - Pandey M
+FIR - Santisteban, Maria S
+IR  - Santisteban MS
+FIR - Bonner-Wright, Aaron
+IR  - Bonner-Wright A
+FIR - Rockenbach, Allison S
+IR  - Rockenbach AS
+FIR - Hainer, Deionja M
+IR  - Hainer DM
+FIR - Chavis, Garrett D
+IR  - Chavis GD
+FIR - Wooters, Haleigh C
+IR  - Wooters HC
+FIR - Clayton, Hannah K
+IR  - Clayton HK
+FIR - Nguyen, Jessalyn
+IR  - Nguyen J
+FIR - Evans, Lisa
+IR  - Evans L
+FIR - Hinton, Timothy
+IR  - Hinton T
+FIR - Clark, Anita A
+IR  - Clark AA
+FIR - Baysa, Mariam Qambar
+IR  - Baysa MQ
+FIR - Love-Whitley, Mya N
+IR  - Love-Whitley MN
+FIR - Leatherman, Judith
+IR  - Leatherman J
+FIR - Anastas, Aidan
+IR  - Anastas A
+FIR - Nguyen, Emily K
+IR  - Nguyen EK
+FIR - Samuelson, Kaylah B
+IR  - Samuelson KB
+FIR - Xu, Purui
+IR  - Xu P
+FIR - Snell, Ashley
+IR  - Snell A
+FIR - Almaden, Edrak Faisal
+IR  - Almaden EF
+FIR - Arnhart, Justin
+IR  - Arnhart J
+FIR - Krueger, Katherine G
+IR  - Krueger KG
+FIR - Zhou, Leming
+IR  - Zhou L
+FIR - Galley, Andrew
+IR  - Galley A
+FIR - Custodio, Ángel O
+IR  - Custodio ÁO
+FIR - Jiménez-Rodríguez, Liza V
+IR  - Jiménez-Rodríguez LV
+FIR - Rivera, Ailyn Marie Rosado
+IR  - Rivera AMR
+FIR - Molina, Andrea A Ramírez
+IR  - Molina AAR
+FIR - Robles-Muñiz, Angel J
+IR  - Robles-Muñiz AJ
+FIR - Mulgado-Nieves, Angélica M
+IR  - Mulgado-Nieves AM
+FIR - Acevedo, Cyndia M Rodríguez
+IR  - Acevedo CMR
+FIR - Salcedo, Jomarys A Rodríguez
+IR  - Salcedo JAR
+FIR - Galloza, José A Chaparro
+IR  - Galloza JAC
+FIR - Núñez, Juliana M Freyre
+IR  - Núñez JMF
+FIR - González, Karla P Ayala
+IR  - González KPA
+FIR - López-Cardona, Lilliana M
+IR  - López-Cardona LM
+FIR - Rosa, Loriane S Baerga
+IR  - Rosa LSB
+FIR - Echevarría-Bonilla, Oswaldo L
+IR  - Echevarría-Bonilla OL
+FIR - Nazario, Yavier
+IR  - Nazario Y
+FIR - Ortiz, Diego E Villafañe
+IR  - Ortiz DEV
+FIR - Acevedo, Neichary Soto
+IR  - Acevedo NS
+FIR - Figueroa, Alahana M González
+IR  - Figueroa AMG
+FIR - Gonzalez-Hernandez, Andy J
+IR  - Gonzalez-Hernandez AJ
+FIR - Sandoval, Michelle Morales
+IR  - Sandoval MM
+FIR - Rosado-Rodríguez, Gualberto
+IR  - Rosado-Rodríguez G
+FIR - Rivera-Sánchez, Edmarie
+IR  - Rivera-Sánchez E
+FIR - Sanchez-Baerga, Fabiola N
+IR  - Sanchez-Baerga FN
+FIR - Del Valle Rodríguez, Jezeel
+IR  - Del Valle Rodríguez J
+FIR - Cruz, Jonell
+IR  - Cruz J
+FIR - Delgado-Vega, Karen N
+IR  - Delgado-Vega KN
+FIR - Rubin, Michael R
+IR  - Rubin MR
+FIR - Machuca-Alejandro, Alondra
+IR  - Machuca-Alejandro A
+FIR - Rodriguez-Colon, Fabiola
+IR  - Rodriguez-Colon F
+FIR - Cartagena-Santana, Grethel N
+IR  - Cartagena-Santana GN
+FIR - Dominguez-Vera, Mitzy G
+IR  - Dominguez-Vera MG
+FIR - Rolón, Natalia I Colón
+IR  - Rolón NIC
+FIR - Saez-Berrios, Yara T
+IR  - Saez-Berrios YT
+FIR - Garcia-Rodriguez, Alexandra
+IR  - Garcia-Rodriguez A
+FIR - Carrasquillo-Rodriguez, Edwin
+IR  - Carrasquillo-Rodriguez E
+FIR - Rivera-Rivas, Milaisa
+IR  - Rivera-Rivas M
+FIR - Rivera-Rolon, Miriam
+IR  - Rivera-Rolon M
+FIR - Lameiro, Alondra M Díaz
+IR  - Lameiro AMD
+FIR - Rodríguez, Laury A Valentín
+IR  - Rodríguez LAV
+FIR - Adam, Jacob D
+IR  - Adam JD
+FIR - Soto-Martínez, Ariana M
+IR  - Soto-Martínez AM
+FIR - Sosa, Gabriela L Lacourt
+IR  - Sosa GLL
+FIR - González-Rivera, Héctor M
+IR  - González-Rivera HM
+FIR - Acosta-León, Marco A
+IR  - Acosta-León MA
+FIR - Lugo-Méndez, Melanie E
+IR  - Lugo-Méndez ME
+FIR - Martínez-Cruzado, Juan Carlos
+IR  - Martínez-Cruzado JC
+FIR - Garcia, Alana M Quintero
+IR  - Garcia AMQ
+FIR - Rivera-López, Carlos F
+IR  - Rivera-López CF
+FIR - Morales-Carrasquillo, Deyna
+IR  - Morales-Carrasquillo D
+FIR - Pérez, Diego Avilés
+IR  - Pérez DA
+FIR - Carril, Ivianis Nieves
+IR  - Carril IN
+FIR - Banuchi, Jashira Babilonia
+IR  - Banuchi JB
+FIR - Maldonado-Santiago, Leigh A M
+IR  - Maldonado-Santiago LAM
+FIR - Vargas, Luis Fernando Galarza
+IR  - Vargas LFG
+FIR - Sanchez, Maria Cecilia Inigo
+IR  - Sanchez MCI
+FIR - Wiscovitch-Roque, Pamela
+IR  - Wiscovitch-Roque P
+FIR - Figueroa, Ricardo A Vargas
+IR  - Figueroa RAV
+FIR - González, Verónica N Rivera
+IR  - González VNR
+FIR - Padilla, Xaymaris Teruel
+IR  - Padilla XT
+FIR - Rivera, Bryan L X Arroyo
+IR  - Rivera BLXA
+FIR - Ayala, Diego Enrique Flores
+IR  - Ayala DEF
+FIR - Vélez, Ricardo Antonio Ruiz
+IR  - Vélez RAR
+FIR - Villabol, Sebastian J Borrero
+IR  - Villabol SJB
+FIR - Ruiz, Abigail
+IR  - Ruiz A
+FIR - Peña, Kleamcy Rivera
+IR  - Peña KR
+FIR - Tanner, Scott
+IR  - Tanner S
+FIR - Salciccioli, Britt
+IR  - Salciccioli B
+FIR - Wittke-Thompson, Jacqueline
+IR  - Wittke-Thompson J
+FIR - Bedard, James E J
+IR  - Bedard JEJ
+FIR - Goeres, Alison
+IR  - Goeres A
+FIR - Beeponee, Angela
+IR  - Beeponee A
+FIR - Tsoy, Anna
+IR  - Tsoy A
+FIR - LeComte, Avery
+IR  - LeComte A
+FIR - Ullyot, Brady
+IR  - Ullyot B
+FIR - Lanting, Cassidy
+IR  - Lanting C
+FIR - Gill, Davinder
+IR  - Gill D
+FIR - Braley, Eryn
+IR  - Braley E
+FIR - Gill, Hacina
+IR  - Gill H
+FIR - Gill, Heera K
+IR  - Gill HK
+FIR - Daveshar, Jessica
+IR  - Daveshar J
+FIR - Kurucz, Joshua
+IR  - Kurucz J
+FIR - Kotak, Kanika
+IR  - Kotak K
+FIR - Bartel, Krista
+IR  - Bartel K
+FIR - Son, Kyung Joo
+IR  - Son KJ
+FIR - González-Aguilar, Mariana N
+IR  - González-Aguilar MN
+FIR - Stephens, Mark A C
+IR  - Stephens MAC
+FIR - Stevens-Franko, Melanie
+IR  - Stevens-Franko M
+FIR - Lail, Opharsh
+IR  - Lail O
+FIR - Virk, Pearl K
+IR  - Virk PK
+FIR - Asadi, Pouria
+IR  - Asadi P
+FIR - Bagga, Riya
+IR  - Bagga R
+FIR - Jappy, Robertson B W
+IR  - Jappy RBW
+FIR - Chandhok, Sahil
+IR  - Chandhok S
+FIR - Payne, Samantha R
+IR  - Payne SR
+FIR - Azami, Samim
+IR  - Azami S
+FIR - Huynh, Tam
+IR  - Huynh T
+FIR - Nikaido-Landry, Taysia
+IR  - Nikaido-Landry T
+FIR - Fairley, Tegan
+IR  - Fairley T
+FIR - Tran, Trinh
+IR  - Tran T
+FIR - Sentell, Zachary T
+IR  - Sentell ZT
+FIR - Harry, Biyas
+IR  - Harry B
+FIR - Goshulak, Joel
+IR  - Goshulak J
+FIR - Dhanoa, Tegvir
+IR  - Dhanoa T
+FIR - Sandhu, Anahat
+IR  - Sandhu A
+FIR - Alfred, Avril D
+IR  - Alfred AD
+FIR - Welles, Cameron
+IR  - Welles C
+FIR - Lastoria, Gavyn C
+IR  - Lastoria GC
+FIR - Mann, Jasan
+IR  - Mann J
+FIR - Marusiak, Kathleen A
+IR  - Marusiak KA
+FIR - Jaraiseh, Laith
+IR  - Jaraiseh L
+FIR - Sekhon, Manreet Kaur
+IR  - Sekhon MK
+FIR - Sekhon, Simar Kaur
+IR  - Sekhon SK
+FIR - Hoogenboom, Sydney
+IR  - Hoogenboom S
+FIR - St-Martin, Isabelle
+IR  - St-Martin I
+FIR - Frey, Connor
+IR  - Frey C
+FIR - Gill, Sona K
+IR  - Gill SK
+FIR - Masic, Ajdin S
+IR  - Masic AS
+FIR - Klaer, Ajeet Singh
+IR  - Klaer AS
+FIR - MacAllister, Lauren D
+IR  - MacAllister LD
+FIR - Arad, Maor
+IR  - Arad M
+FIR - Goldbach, Ryan M
+IR  - Goldbach RM
+FIR - Draayers, Bernadette
+IR  - Draayers B
+FIR - Tuytel, Vanessa
+IR  - Tuytel V
+FIR - Tran, Trinh
+IR  - Tran T
+FIR - Griffiths, Brayden
+IR  - Griffiths B
+FIR - Dhahan, Jasdeep
+IR  - Dhahan J
+FIR - Ullyot, Brady K
+IR  - Ullyot BK
+FIR - Mann, Sukhanjote K
+IR  - Mann SK
+FIR - Price, Jim
+IR  - Price J
+FIR - Bradford, Chandler
+IR  - Bradford C
+FIR - Bellingham, Daniel
+IR  - Bellingham D
+FIR - Sauvageau, Julie
+IR  - Sauvageau J
+FIR - Brooke, Kaden
+IR  - Brooke K
+FIR - Tibbals, Korbon
+IR  - Tibbals K
+FIR - Stubbs, Landon
+IR  - Stubbs L
+FIR - Nagar, Lisa
+IR  - Nagar L
+FIR - Ellsworth, Max
+IR  - Ellsworth M
+FIR - Wynn, Paul R
+IR  - Wynn PR
+FIR - Dahal, Samir
+IR  - Dahal S
+FIR - Hoskins, Zackary R
+IR  - Hoskins ZR
+FIR - Rice, Andrew
+IR  - Rice A
+FIR - Shirts, Caitlin E
+IR  - Shirts CE
+FIR - Fung, Siaumin
+IR  - Fung S
+FIR - Mears, Alanna
+IR  - Mears A
+FIR - Wanamaker, Bianca K
+IR  - Wanamaker BK
+FIR - Gallo, Jessie K
+IR  - Gallo JK
+FIR - Kennell, Jennifer A
+IR  - Kennell JA
+FIR - Ambokadze, Salome
+IR  - Ambokadze S
+FIR - Chou, Trina L
+IR  - Chou TL
+FIR - Gomes, Veronica Cheryl
+IR  - Gomes VC
+FIR - Peters, Stephanie Toering
+IR  - Peters ST
+FIR - Kolker, Katheryn Opperman
+IR  - Kolker KO
+FIR - Skiba, Abigail Mokhtary
+IR  - Skiba AM
+FIR - Bernasqué, Antoine
+IR  - Bernasqué A
+FIR - Benson, Grace
+IR  - Benson G
+FIR - Vanness, Haley Melz
+IR  - Vanness HM
+FIR - Kemp, Madeline
+IR  - Kemp M
+FIR - Schuchmann, Madelyn
+IR  - Schuchmann M
+FIR - Arp, Nicholas L
+IR  - Arp NL
+FIR - McEnany, Shaelyn
+IR  - McEnany S
+FIR - Tashi, Tsering
+IR  - Tashi T
+FIR - Morey, Jenna
+IR  - Morey J
+FIR - Krogulski, Jenna
+IR  - Krogulski J
+FIR - Spolidoro, Lindsey
+IR  - Spolidoro L
+FIR - Letsche, Terry
+IR  - Letsche T
+FIR - Sadikot, Takrima
+IR  - Sadikot T
+FIR - Bajracharya, Alisha
+IR  - Bajracharya A
+FIR - White, Emily
+IR  - White E
+FIR - Nguyen, Khue
+IR  - Nguyen K
+FIR - Diaz, Laura Santander
+IR  - Diaz LS
+FIR - Connolly, Nikolas
+IR  - Connolly N
+FIR - Shrestha, Simran
+IR  - Shrestha S
+FIR - Zapata, Dawn L
+IR  - Zapata DL
+FIR - Granok, Howard
+IR  - Granok H
+FIR - Gazo, Alexander C
+IR  - Gazo AC
+FIR - Mathew, Anita
+IR  - Mathew A
+FIR - Pierce, Ashley R
+IR  - Pierce AR
+FIR - Warner, Benjamin C
+IR  - Warner BC
+FIR - Okuagu, Chioma C
+IR  - Okuagu CC
+FIR - Okedina, Esther
+IR  - Okedina E
+FIR - Bachman, Graham
+IR  - Bachman G
+FIR - Owen, Grant
+IR  - Owen G
+FIR - Jin, James M
+IR  - Jin JM
+FIR - Carter, Jasmine
+IR  - Carter J
+FIR - Bini, Jeanna L
+IR  - Bini JL
+FIR - Plaggenberg, Jessica N
+IR  - Plaggenberg JN
+FIR - Tu, Jessica
+IR  - Tu J
+FIR - Komlos, John A
+IR  - Komlos JA
+FIR - Schreiber, Keith A
+IR  - Schreiber KA
+FIR - Alvarado, Kelly K
+IR  - Alvarado KK
+FIR - Kerestes, Louis
+IR  - Kerestes L
+FIR - Monken, Madeline
+IR  - Monken M
+FIR - Conley, Mary
+IR  - Conley M
+FIR - Shaffer, Matthew
+IR  - Shaffer M
+FIR - Ladejola-Oginni, Morayo
+IR  - Ladejola-Oginni M
+FIR - Kramer, Riley
+IR  - Kramer R
+FIR - Lee, Sanghee
+IR  - Lee S
+FIR - Ge, Jiaxin
+IR  - Ge J
+FIR - Allaham, Shafiq Alsayed
+IR  - Allaham SA
+FIR - Yan, Zihan
+IR  - Yan Z
+FIR - Karahodzic, Amar
+IR  - Karahodzic A
+FIR - Kacey, Daniel W
+IR  - Kacey DW
+FIR - Purtell, Madison C
+IR  - Purtell MC
+FIR - Bhavsar, Sanjeevani
+IR  - Bhavsar S
+FIR - Elgin, Sarah C R
+IR  - Elgin SCR
+FIR - Shaffer, Christopher D
+IR  - Shaffer CD
+FIR - Gordon, Aaron
+IR  - Gordon A
+FIR - Wilkening, Alicia N
+IR  - Wilkening AN
+FIR - Herrmann, Alice
+IR  - Herrmann A
+FIR - Kwan, Amy
+IR  - Kwan A
+FIR - Felsheim, Brooke
+IR  - Felsheim B
+FIR - Hemauer, Christopher
+IR  - Hemauer C
+FIR - Shin, Sujung Crystal
+IR  - Shin SC
+FIR - Sams, Eleanor I
+IR  - Sams EI
+FIR - Youm, Elynna B
+IR  - Youm EB
+FIR - Zhu, Eric
+IR  - Zhu E
+FIR - Hurley, Erica
+IR  - Hurley E
+FIR - Cordes, Ethan
+IR  - Cordes E
+FIR - Chen, Frank Yongzhen
+IR  - Chen FY
+FIR - Chay, Hannah
+IR  - Chay H
+FIR - Shen, Haolin
+IR  - Shen H
+FIR - Zhong, Yi
+IR  - Zhong Y
+FIR - Chen, Jonathan W
+IR  - Chen JW
+FIR - Tsao, Jonathan R
+IR  - Tsao JR
+FIR - Shao, Katherine Q
+IR  - Shao KQ
+FIR - Hartigan, Kelly
+IR  - Hartigan K
+FIR - Vuppaladhadiam, Lahari
+IR  - Vuppaladhadiam L
+FIR - Renna, Lauren G
+IR  - Renna LG
+FIR - Liao, Shu
+IR  - Liao S
+FIR - Sung, LizAnn
+IR  - Sung L
+FIR - Connelly, Louis
+IR  - Connelly L
+FIR - Verma, Manasvi
+IR  - Verma M
+FIR - Taye, Marta
+IR  - Taye M
+FIR - Dalling, Martin
+IR  - Dalling M
+FIR - Charney, Molly F
+IR  - Charney MF
+FIR - Mousa, Muhammad
+IR  - Mousa M
+FIR - Panda, Nistha
+IR  - Panda N
+FIR - Mandava, Prasheil
+IR  - Mandava P
+FIR - Hogan, Reuben
+IR  - Hogan R
+FIR - Behnke, Rowan
+IR  - Behnke R
+FIR - Scharf, Russell
+IR  - Scharf R
+FIR - Kelner, Shoshana
+IR  - Kelner S
+FIR - TumSuden, Sophia
+IR  - TumSuden S
+FIR - Shashikumar, Sukruth A
+IR  - Shashikumar SA
+FIR - Westbrook, Thomas M
+IR  - Westbrook TM
+FIR - Mousa, Tuka
+IR  - Mousa T
+FIR - Goo, William
+IR  - Goo W
+FIR - Fu, Yuheng C
+IR  - Fu YC
+FIR - Kidd, Zachary
+IR  - Kidd Z
+FIR - Wakefield, Zachary Peters
+IR  - Wakefield ZP
+FIR - Leung, Wilson
+IR  - Leung W
+FIR - Bose, Indrani
+IR  - Bose I
+FIR - Hays, Shan
+IR  - Hays S
+FIR - Lopez, Alysia M
+IR  - Lopez AM
+FIR - Sutherland, Evan
+IR  - Sutherland E
+FIR - Bifano, Josie M
+IR  - Bifano JM
+FIR - Fisher, Kaeden J
+IR  - Fisher KJ
+FIR - DAquila, Kimberlee N
+IR  - DAquila KN
+FIR - Arneson, Reed
+IR  - Arneson R
+FIR - Ball, Regina
+IR  - Ball R
+FIR - Kadlec, Lisa
+IR  - Kadlec L
+FIR - Pollack, Justin
+IR  - Pollack J
+FIR - Stanski, Sarah
+IR  - Stanski S
+FIR - Alvarado H, Darling
+IR  - Alvarado H D
+FIR - Barnard, Daron
+IR  - Barnard D
+FIR - McCarthy, Conor
+IR  - McCarthy C
+FIR - Qureshi, Haroon
+IR  - Qureshi H
+FIR - Green, Madeleine
+IR  - Green M
+FIR - Metali, Redi
+IR  - Metali R
+EDAT- 2025/12/24 19:33
+MHDA- 2025/12/24 19:34
+PMCR- 2025/12/24
+CRDT- 2025/12/24 14:03
+PHST- 2025/08/20 00:00 [received]
+PHST- 2025/10/17 00:00 [revised]
+PHST- 2025/10/30 00:00 [accepted]
+PHST- 2025/12/24 19:34 [medline]
+PHST- 2025/12/24 19:33 [pubmed]
+PHST- 2025/12/24 14:03 [entrez]
+PHST- 2025/12/24 00:00 [pmc-release]
+AID - 8404132 [pii]
+AID - msaf304 [pii]
+AID - 10.1093/molbev/msaf304 [doi]
+PST - ppublish
+SO  - Mol Biol Evol. 2025 Nov 28;42(12):msaf304. doi: 10.1093/molbev/msaf304.
+
+PMID- 41163427
+OWN - NLM
+STAT- Publisher
+LR  - 20251030
+IS  - 1557-9700 (Electronic)
+IS  - 1075-2730 (Linking)
+DP  - 2025 Oct 30
+TI  - Changes in Police Contact After Admission to the Assertive Community Treatment 
+      With Police Integration Program.
+PG  - appips20250020
+LID - 10.1176/appi.ps.20250020 [doi]
+AB  - OBJECTIVE: The assertive community treatment (ACT) model has been shown to 
+      successfully reduce hospitalizations and increase quality of life for individuals 
+      living with severe mental illness (e.g., psychotic disorders or schizophrenia). 
+      Participation in ACT alone, however, does not decrease clients' contact with the 
+      criminal justice system. ACT with police integration (ACT-PI), a novel model that 
+      entails integrating police officers into existing ACT teams, is viewed by clients 
+      and staff as an acceptable method to reduce criminal encounters with unknown 
+      police officers. The aim of the study was to examine changes in multiple types of 
+      police encounters before and after admission to the program. METHODS: The authors 
+      collected data from 448 unique ACT-PI clients who had at least one police contact 
+      between 2008 and 2019. RESULTS: The number of overall police encounters 
+      significantly decreased, in particular for non-mental health-related occurrences. 
+      The number of mental health-related police encounters increased. These changes 
+      were especially evident among clients whom police identified by their race, 
+      suggesting that the ACT-PI program may have nuanced effects on outcomes for this 
+      group. CONCLUSIONS: These findings provide further support for the ACT-PI program 
+      as an effective method to reduce the criminalization of persons with severe 
+      mental illness and to shift remaining police responses toward mental 
+      health-related interventions.
+FAU - Morgan, Sean D
+AU  - Morgan SD
+AUID- ORCID: 0009-0009-1233-1046
+AD  - Department of Psychology, University of Victoria, Victoria, British Columbia, 
+      Canada.
+FAU - Ortiz, Drexler L
+AU  - Ortiz DL
+AD  - Department of Psychology, University of Victoria, Victoria, British Columbia, 
+      Canada.
+FAU - Woodin, Erica M
+AU  - Woodin EM
+AUID- ORCID: 0000-0003-3386-0552
+AD  - Department of Psychology, University of Victoria, Victoria, British Columbia, 
+      Canada.
+FAU - Costigan, Catherine L
+AU  - Costigan CL
+AUID- ORCID: 0000-0002-6586-960X
+AD  - Department of Psychology, University of Victoria, Victoria, British Columbia, 
+      Canada.
+LA  - eng
+PT  - Journal Article
+DEP - 20251030
+PL  - United States
+TA  - Psychiatr Serv
+JT  - Psychiatric services (Washington, D.C.)
+JID - 9502838
+SB  - IM
+OTO - NOTNLM
+OT  - Assertive Community Treatment
+OT  - Criminal Justice
+OT  - Police
+OT  - Severe Mental Illness
+COIS- The authors report no financial relationships with commercial interests.
+EDAT- 2025/10/30 06:29
+MHDA- 2025/10/30 06:29
+CRDT- 2025/10/30 03:03
+PHST- 2025/10/30 06:29 [medline]
+PHST- 2025/10/30 06:29 [pubmed]
+PHST- 2025/10/30 03:03 [entrez]
+AID - 10.1176/appi.ps.20250020 [doi]
+PST - aheadofprint
+SO  - Psychiatr Serv. 2025 Oct 30:appips20250020. doi: 10.1176/appi.ps.20250020.
